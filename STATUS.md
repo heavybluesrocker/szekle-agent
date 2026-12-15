@@ -1,0 +1,24 @@
+# SZEKLE — stan agenta
+
+_Aktualizacja: 2026-12-15 09:24 (czas PL) · algorytm v3_
+
+| Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
+|---|---|---|---|---|---|---|---|
+| **100.63 SZ** | 100.63 | 0.00 | +0.63 | +63.0% | 1W/0L/0V | 0.12 | -1.8% |
+
+## Dzisiejsza selekcja (2026-12-15)
+
+Mecze w oknie: 4 · ocenione selekcje: 28 · propozycje: 0
+
+## Zakłady (ostatnie 30)
+
+| | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
+|---|---|---|---|---|---|---|---|---|
+| ✅ | B0001 | eksploracyjny | Hull City – Tottenham Hotspur: **Poniżej 2.5 gola** @1.87 (2:0) | 1.87 | 0.57 | -7.2% | 1.00 | +0.63 |
+
+## Ostatnie zmiany algorytmu
+
+- **v3** (2026-12-15, nauka z historii): `blend.1x2` 0.15→0.075; `blend.ou` 0.225→0.213; `blend.ah` 0.125→0.062; `league_weight.D2` 0.0→0.86; `league_weight.F2` 0.0→0.52; `league_weight.D1` 2.0→0.29
+- **v2** (2026-12-14, nauka z historii): `model.half_life_days` 240→120; `model.shrink_k` 3.0→0.5; `blend.1x2` 0.3→0.15; `blend.ou` 0.3→0.225; `blend.ah` 0.25→0.125; `league_weight.B1` 1.0→0.0 …
+
+Szczegóły: [retrospektywa](journal/retrospektywa.md) · [komentarze agenta](journal/komentarz.md) · [changelog](journal/changelog.md) · pełny panel: `report.html` (pobierz i otwórz w przeglądarce)

@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SZEKLE — agent bukmacherski</title>
+<style>
+:root{--bg:#f6f6f4;--surface:#ffffff;--text:#191919;--muted:#666666;--line:#e3e3e0;--series:#257de0;--good:#0aac23;--bad:#dc3c3d}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--surface:#191919;--text:#efefef;--muted:#9c9c9c;--line:#333;--series:#338ced}}
+*{box-sizing:border-box} body{margin:0;font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text)}
+main{max-width:1180px;margin:0 auto;padding:24px} h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;margin:28px 0 10px}
+h3{font-size:14px;margin:18px 0 6px} h4{font-size:13px;margin:14px 0 4px}
+.muted{color:var(--muted)} .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kl{color:var(--muted);font-size:12px} .kv{font-size:22px;font-weight:600;margin:2px 0} .ks{color:var(--muted);font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px} th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500} td.num{text-align:right;font-variant-numeric:tabular-nums}
+code{font-size:12px} pre{font-size:12px;overflow:auto} ul{margin:4px 0 8px;padding-left:20px}
+.chartwrap{position:relative} svg{width:100%;height:auto;display:block}
+.line{fill:none;stroke:var(--series);stroke-width:2;stroke-linejoin:round} .grid{stroke:var(--line);stroke-width:1}
+.base{stroke:var(--muted);stroke-dasharray:4 4;stroke-width:1} .tick{fill:var(--muted);font-size:11px}
+.cross{stroke:var(--muted);stroke-width:1} .dot{fill:var(--series);stroke:var(--surface);stroke-width:2}
+.tip{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:12px;pointer-events:none;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px} @media(max-width:800px){.grid2{grid-template-columns:1fr}}
+.scroll{max-height:520px;overflow:auto}
+</style></head><body><main>
+<h1>SZEKLE — autonomiczny agent bukmacherski</h1>
+<div class="muted">Wirtualna waluta, start 100 SZ · aktualizacja 2026-12-15 09:24 · obserwator tylko patrzy</div>
+<h2>Stan</h2><div class="kpis"><div class='kpi'><div class='kl'>Kapitał</div><div class='kv'>100.63 SZ</div><div class='ks'>start 100 · gotówka 100.63</div></div><div class='kpi'><div class='kl'>Zysk</div><div class='kv'>+0.63 SZ</div><div class='ks'>ROI +63.0% · oczek. -0.07</div></div><div class='kpi'><div class='kl'>Bilans</div><div class='kv'>1W / 0L</div><div class='ks'>zwroty 0 · otwarte 0</div></div><div class='kpi'><div class='kl'>Podatek zapłacony</div><div class='kv'>0.12 SZ</div><div class='ks'>12% stawki + prowizja 2%</div></div><div class='kpi'><div class='kl'>CLV (średnie)</div><div class='kv'>-1.8%</div><div class='ks'>kurs wzięty vs zamknięcie</div></div><div class='kpi'><div class='kl'>Algorytm</div><div class='kv'>v3</div><div class='ks'>2 korekt</div></div></div>
+<h2>Kapitał w czasie</h2><div class="card">
+<div class="chartwrap">
+<svg id="eq" viewBox="0 0 760 240" role="img" aria-label="Kapitał agenta w czasie">
+<line x1='44' x2='748' y1='212.0' y2='212.0' class='grid'/><text x='38' y='216.0' class='tick' text-anchor='end'>98</text><line x1='44' x2='748' y1='162.0' y2='162.0' class='grid'/><text x='38' y='166.0' class='tick' text-anchor='end'>99</text><line x1='44' x2='748' y1='112.0' y2='112.0' class='grid'/><text x='38' y='116.0' class='tick' text-anchor='end'>100</text><line x1='44' x2='748' y1='62.0' y2='62.0' class='grid'/><text x='38' y='66.0' class='tick' text-anchor='end'>101</text><line x1='44' x2='748' y1='12.0' y2='12.0' class='grid'/><text x='38' y='16.0' class='tick' text-anchor='end'>103</text>
+<line x1="44" x2="748" y1="125.6" y2="125.6" class="base"/>
+<text x="746" y="119.6" class="tick" text-anchor="end">start 100</text>
+<path d="M44.0,125.6 L278.7,125.6 L513.3,98.4 L748.0,98.4" class="line"/>
+<line id="cross" y1="12" y2="212" class="cross" style="display:none"/>
+<circle id="dot" r="5" class="dot" style="display:none"/>
+<rect x="44" y="0" width="704" height="240" fill="transparent" id="hit"/>
+</svg>
+<div id="tip" class="tip" style="display:none"></div>
+</div>
+<script>
+(function(){
+ const d=[{"x": 44.0, "y": 125.60691144708414, "t": "2026-12-14 11:17", "v": 100.0, "e": "start"}, {"x": 278.66666666666663, "y": 125.60691144708414, "t": "2026-12-14 11:18", "v": 100.0, "e": "postawiono 1"}, {"x": 513.3333333333333, "y": 98.39308855291586, "t": "2026-12-15 08:07", "v": 100.63, "e": "rozliczono 1"}, {"x": 748.0, "y": 98.39308855291586, "t": "2026-12-15 08:08", "v": 100.63, "e": "postawiono 0"}]; const svg=document.getElementById('eq'), tip=document.getElementById('tip'),
+ cr=document.getElementById('cross'), dot=document.getElementById('dot');
+ svg.addEventListener('mousemove',ev=>{
+   const r=svg.getBoundingClientRect(); const x=(ev.clientX-r.left)*760/r.width;
+   let b=d[0]; for(const p of d) if(Math.abs(p.x-x)<Math.abs(b.x-x)) b=p;
+   cr.setAttribute('x1',b.x); cr.setAttribute('x2',b.x); cr.style.display='';
+   dot.setAttribute('cx',b.x); dot.setAttribute('cy',b.y); dot.style.display='';
+   tip.innerHTML='<b>'+b.v.toFixed(2)+' SZ</b><br>'+b.t+'<br><span class="muted">'+b.e+'</span>';
+   tip.style.display=''; tip.style.left=(b.x*r.width/760+12)+'px'; tip.style.top=(b.y*r.height/240-10)+'px';
+ });
+ svg.addEventListener('mouseleave',()=>{tip.style.display='none';cr.style.display='none';dot.style.display='none';});
+})();
+</script></div>
+<h2>Otwarte zakłady</h2><div class="card"><p class='muted'>Brak.</p></div>
+<h2>Dzisiejsza selekcja (2026-12-15)</h2>
+<div class="card"><p>Mecze w oknie: <b>4</b> · ocenione selekcje: <b>28</b> ·
+propozycje: <b>0</b> · próg opłacalności po opłatach: kurs × p ≥ <b>1.1364</b></p>
+<h3>Najbliżej progu (odrzucone)</h3><table><tr><th>Mecz</th><th>Typ</th><th>Kurs</th><th>p model</th><th>p rynek</th><th>p końcowe</th><th>EV po opł.</th><th>Powód odrzucenia</th></tr><tr><td>Barnsley – Milton Keynes Dons</td><td>2 — wygrana Milton Keynes Dons</td><td class='num'>2.1</td><td class='num'>0.56</td><td class='num'>0.46</td><td class='num'>0.46</td><td class='num'>-16.4%</td><td>EV -16.4% &lt; 4%</td></tr><tr><td>Colchester United – Port Vale</td><td>2 — wygrana Port Vale</td><td class='num'>2.2</td><td class='num'>0.39</td><td class='num'>0.44</td><td class='num'>0.44</td><td class='num'>-16.6%</td><td>EV -16.6% &lt; 4%</td></tr><tr><td>Doncaster Rovers – Oxford United</td><td>2 — wygrana Oxford United</td><td class='num'>2.2</td><td class='num'>0.52</td><td class='num'>0.44</td><td class='num'>0.44</td><td class='num'>-16.6%</td><td>EV -16.6% &lt; 4%</td></tr><tr><td>Barnsley – Milton Keynes Dons</td><td>Poniżej 3.5 gola</td><td class='num'>1.645</td><td class='num'>0.59</td><td class='num'>0.58</td><td class='num'>0.58</td><td class='num'>-16.8%</td><td>EV -16.8% &lt; 4%</td></tr><tr><td>Peterborough United – Notts County</td><td>1 — wygrana Peterborough United</td><td class='num'>2.3</td><td class='num'>0.32</td><td class='num'>0.41</td><td class='num'>0.41</td><td class='num'>-17.0%</td><td>EV -17.0% &lt; 4%</td></tr><tr><td>Peterborough United – Notts County</td><td>Handicap Notts County +0.5</td><td class='num'>1.588</td><td class='num'>0.68</td><td class='num'>0.60</td><td class='num'>0.60</td><td class='num'>-17.3%</td><td>EV -17.3% &lt; 4%</td></tr><tr><td>Doncaster Rovers – Oxford United</td><td>Powyżej 2.5 gola</td><td class='num'>1.645</td><td class='num'>0.57</td><td class='num'>0.57</td><td class='num'>0.57</td><td class='num'>-17.5%</td><td>EV -17.5% &lt; 4%</td></tr><tr><td>Doncaster Rovers – Oxford United</td><td>1 — wygrana Doncaster Rovers</td><td class='num'>3.05</td><td class='num'>0.23</td><td class='num'>0.31</td><td class='num'>0.31</td><td class='num'>-18.2%</td><td>EV -18.2% &lt; 4%</td></tr><tr><td>Peterborough United – Notts County</td><td>2 — wygrana Notts County</td><td class='num'>2.95</td><td class='num'>0.36</td><td class='num'>0.32</td><td class='num'>0.32</td><td class='num'>-18.3%</td><td>EV -18.3% &lt; 4%</td></tr><tr><td>Doncaster Rovers – Oxford United</td><td>Handicap Doncaster Rovers +0.5</td><td class='num'>1.645</td><td class='num'>0.48</td><td class='num'>0.57</td><td class='num'>0.57</td><td class='num'>-18.3%</td><td>EV -18.3% &lt; 4%</td></tr></table></div>
+<h2>Rozliczone zakłady</h2><div class="card scroll"><table><tr><th>ID</th><th>Typ</th><th>Zdarzenie</th><th>Kurs</th><th>p</th><th>EV po opł.</th><th>Stawka</th><th>Podatek</th><th>Możl. wypłata</th><th>Status</th><th>Wynik SZ</th></tr><tr><td>B0001<br><span class='muted'>v2</span></td><td>eksploracyjny</td><td>Hull City – Tottenham Hotspur <span class='muted'>2026-12-14 20:00 UTC</span><br><b>Poniżej 2.5 gola</b> @1.87 · wynik 2:0 · CLV -1.8%</td><td class='num'>1.87</td><td class='num'>0.57</td><td class='num'>-7.2%</td><td class='num'>1.00</td><td class='num'>0.12</td><td class='num'>1.63</td><td>✅ wygrany</td><td class='num'>+0.63</td></tr></table></div>
+<div class="grid2">
+<div><h2>Retrospektywa</h2><div class="card scroll"><h3>Rozliczenie 2026-12-15 09:08</h3>
+<h4>B0001 — ✅ WYGRANA (explore, algorytm v2)</h4>
+<ul>
+<li>✔ Hull City – Tottenham Hotspur <b>2:0</b> · Poniżej 2.5 gola @1.87 · p_model 0.65 / p_rynek 0.51 / p_final 0.57 · CLV -1.8%</li>
+<li>Stawka 1.0 SZ (podatek 0.12), wypłata 1.63 SZ, wynik <b>+0.63 SZ</b>. EV przed meczem -7.2%.</li>
+<li>Diagnoza: Wygrana zgodna z oczekiwaniem modelu. CLV -1.8%: rynek poszedł przeciw nam — typ prawdopodobnie bez realnej przewagi.</li>
+</ul>
+<p><b>Stan po rozliczeniu:</b> saldo 100.63 SZ, zysk +0.63 SZ, ROI +63.0%, bilans 1W/0L.</p>
+<ul>
+<li>Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).</li>
+</ul></div></div>
+<div><h2>Zmiany algorytmu</h2><div class="card scroll"><h3>v3 — 2026-12-15 09:08 (nauka z historii)</h3>
+<ul>
+<li><code>blend.1x2</code>: 0.15 → <b>0.075</b> — optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)</li>
+<li><code>blend.ou</code>: 0.225 → <b>0.213</b> — optymalna waga O/U = 0.20</li>
+<li><code>blend.ah</code>: 0.125 → <b>0.062</b> — AH: 80% wagi 1x2 (brak historii AH)</li>
+<li><code>league_weight.D2</code>: 0.0 → <b>0.86</b> — backtest ligi D2: optymalna waga modelu 0.15 (n=81, Δlog-loss +0.0001)</li>
+<li><code>league_weight.F2</code>: 0.0 → <b>0.52</b> — backtest ligi F2: optymalna waga modelu 0.10 (n=71, Δlog-loss +0.0001)</li>
+<li><code>league_weight.D1</code>: 2.0 → <b>0.29</b> — backtest ligi D1: optymalna waga modelu 0.05 (n=81, Δlog-loss +0.0000)</li>
+</ul>
+<h3>v2 — 2026-12-14 12:17 (nauka z historii)</h3>
+<ul>
+<li><code>model.half_life_days</code>: 240 → <b>120</b> — walk-forward: najniższy log-loss modelu (0.9957)</li>
+<li><code>model.shrink_k</code>: 3.0 → <b>0.5</b> — walk-forward: najlepsza siła ściągania ratingów do średniej</li>
+<li><code>blend.1x2</code>: 0.3 → <b>0.15</b> — optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)</li>
+<li><code>blend.ou</code>: 0.3 → <b>0.225</b> — optymalna waga O/U = 0.15</li>
+<li><code>blend.ah</code>: 0.25 → <b>0.125</b> — AH: 80% wagi 1x2 (brak historii AH)</li>
+<li><code>league_weight.B1</code>: 1.0 → <b>0.0</b> — backtest ligi B1: optymalna waga modelu 0.00 (n=54, Δlog-loss +0.0000)</li>
+<li><code>league_weight.D2</code>: 1.0 → <b>0.0</b> — backtest ligi D2: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000)</li>
+<li><code>league_weight.SC0</code>: 1.0 → <b>0.0</b> — backtest ligi SC0: optymalna waga modelu 0.00 (n=59, Δlog-loss +0.0000)</li>
+<li><code>league_weight.E1</code>: 1.0 → <b>0.0</b> — backtest ligi E1: optymalna waga modelu 0.00 (n=141, Δlog-loss +0.0000)</li>
+<li><code>league_weight.E2</code>: 1.0 → <b>0.0</b> — backtest ligi E2: optymalna waga modelu 0.00 (n=117, Δlog-loss +0.0000)</li>
+<li><code>league_weight.E3</code>: 1.0 → <b>0.0</b> — backtest ligi E3: optymalna waga modelu 0.00 (n=119, Δlog-loss +0.0000)</li>
+<li><code>league_weight.N1</code>: 1.0 → <b>2.0</b> — backtest ligi N1: optymalna waga modelu 0.70 (n=71, Δlog-loss +0.0075)</li>
+<li><code>league_weight.P1</code>: 1.0 → <b>2.0</b> — backtest ligi P1: optymalna waga modelu 0.80 (n=54, Δlog-loss +0.0162)</li>
+<li><code>league_weight.T1</code>: 1.0 → <b>2.0</b> — backtest ligi T1: optymalna waga modelu 0.40 (n=72, Δlog-loss +0.0029)</li>
+<li><code>league_weight.SP1</code>: 1.0 → <b>0.0</b> — backtest ligi SP1: optymalna waga modelu 0.00 (n=83, Δlog-loss +0.0000)</li>
+<li><code>league_weight.SP2</code>: 1.0 → <b>0.0</b> — backtest ligi SP2: optymalna waga modelu 0.00 (n=107, Δlog-loss +0.0000)</li>
+<li><code>league_weight.E0</code>: 1.0 → <b>2.0</b> — backtest ligi E0: optymalna waga modelu 0.80 (n=90, Δlog-loss +0.0117)</li>
+<li><code>league_weight.I2</code>: 1.0 → <b>0.0</b> — backtest ligi I2: optymalna waga modelu 0.00 (n=105, Δlog-loss +0.0000)</li>
+<li><code>league_weight.F1</code>: 1.0 → <b>0.0</b> — backtest ligi F1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000)</li>
+<li><code>league_weight.F2</code>: 1.0 → <b>0.0</b> — backtest ligi F2: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000)</li>
+<li><code>league_weight.I1</code>: 1.0 → <b>0.0</b> — backtest ligi I1: optymalna waga modelu 0.00 (n=90, Δlog-loss +0.0000)</li>
+<li><code>league_weight.G1</code>: 1.0 → <b>0.0</b> — backtest ligi G1: optymalna waga modelu 0.00 (n=54, Δlog-loss +0.0000)</li>
+<li><code>league_weight.D1</code>: 1.0 → <b>2.0</b> — backtest ligi D1: optymalna waga modelu 0.70 (n=72, Δlog-loss +0.0054)</li>
+</ul></div></div>
+</div>
+<h2>Nauka z historii (walk-forward)</h2>
+<div class="card"><p>Mecze testowe: <b>1646</b> · log-loss: rynek <b>0.9791</b>,
+model <b>0.9959</b> · najlepsze parametry {'half_life': 120, 'xg_weight': 0.5, 'shrink_k': 0.5} · optymalna waga modelu 1X2 0.0, O/U 0.2</p>
+<p>Rozliczone obserwacje-cienie: <b>63</b> · Brier: model 0.2062, rynek 0.2305, mieszanka 0.2261 (niżej = lepiej).</p>
+<div class="grid2"><div><h3>Symulacja ROI wg progu EV (po podatku)</h3><table><tr><th>Próg</th><th>Zakłady</th><th>ROI</th></tr><tr><td>0%</td><td class='num'>0</td><td class='num'>—</td></tr><tr><td>2%</td><td class='num'>0</td><td class='num'>—</td></tr><tr><td>4%</td><td class='num'>0</td><td class='num'>—</td></tr><tr><td>6%</td><td class='num'>0</td><td class='num'>—</td></tr><tr><td>8%</td><td class='num'>0</td><td class='num'>—</td></tr><tr><td>10%</td><td class='num'>0</td><td class='num'>—</td></tr><tr><td>12%</td><td class='num'>0</td><td class='num'>—</td></tr></table></div>
+<div><h3>Ligi — waga modelu</h3><table><tr><th>Liga</th><th>n</th><th>w opt.</th><th>mnożnik</th></tr><tr><td>B1 · Jupiler Pro League</td><td class='num'>63</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>D1 · Bundesliga</td><td class='num'>81</td><td class='num'>0.05</td><td class='num'>0.29</td></tr><tr><td>D2 · 2. Bundesliga</td><td class='num'>81</td><td class='num'>0.15</td><td class='num'>0.86</td></tr><tr><td>E0 · Premier League</td><td class='num'>99</td><td class='num'>0.75</td><td class='num'>2.0</td></tr><tr><td>E1 · Championship</td><td class='num'>157</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>E2 · League One</td><td class='num'>126</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>E3 · League Two</td><td class='num'>123</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>F1 · Ligue 1</td><td class='num'>81</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>F2 · Ligue 2</td><td class='num'>71</td><td class='num'>0.1</td><td class='num'>0.52</td></tr><tr><td>G1 · Super League Greece</td><td class='num'>60</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>I1 · Serie A</td><td class='num'>98</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>I2 · Serie B</td><td class='num'>120</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>N1 · Eredivisie</td><td class='num'>79</td><td class='num'>0.55</td><td class='num'>2.0</td></tr><tr><td>P1 · Liga Portugal</td><td class='num'>62</td><td class='num'>0.55</td><td class='num'>2.0</td></tr><tr><td>SC0 · Scottish Premiership</td><td class='num'>63</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>SP1 · LaLiga</td><td class='num'>92</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>SP2 · LaLiga 2</td><td class='num'>110</td><td class='num'>0.0</td><td class='num'>0.0</td></tr><tr><td>T1 · Süper Lig</td><td class='num'>80</td><td class='num'>0.5</td><td class='num'>2.0</td></tr></table></div></div></div>
+<h2>Aktualne parametry</h2><div class="card"><pre>{
+ &quot;fees&quot;: {
+  &quot;tax_on_stake&quot;: 0.12,
+  &quot;commission_on_net_win&quot;: 0.02,
+  &quot;win_tax&quot;: 0.1,
+  &quot;win_tax_threshold&quot;: 2280.0
+ },
+ &quot;model&quot;: {
+  &quot;half_life_days&quot;: 120,
+  &quot;xg_weight&quot;: 0.5,
+  &quot;shrink_k&quot;: 0.5,
+  &quot;dc_rho&quot;: -0.06,
+  &quot;max_goals&quot;: 10
+ },
+ &quot;blend&quot;: {
+  &quot;1x2&quot;: 0.075,
+  &quot;ou&quot;: 0.213,
+  &quot;ah&quot;: 0.062
+ },
+ &quot;rules&quot;: {
+  &quot;min_ev&quot;: 0.04,
+  &quot;min_prob&quot;: 0.25,
+  &quot;min_odds&quot;: 1.3,
+  &quot;max_odds&quot;: 5.0,
+  &quot;max_disagreement&quot;: 0.15,
+  &quot;min_lead_minutes&quot;: 45,
+  &quot;kelly_fraction&quot;: 0.25,
+  &quot;max_stake_pct&quot;: 0.05,
+  &quot;max_daily_exposure_pct&quot;: 0.2,
+  &quot;min_stake&quot;: 1.0,
+  &quot;stake_step&quot;: 0.5,
+  &quot;max_bets_per_day&quot;: 5,
+  &quot;acca_enabled&quot;: true,
+  &quot;acca_max_legs&quot;: 3,
+  &quot;acca_min_leg_edge&quot;: 0.03,
+  &quot;acca_min_leg_prob&quot;: 0.4,
+  &quot;acca_max_stake_pct&quot;: 0.03,
+  &quot;disabled_markets&quot;: [],
+  &quot;explore_stake_pct&quot;: 0.01,
+  &quot;explore_min_edge&quot;: -0.03
+ }
+}</pre></div>
+</main></body></html>

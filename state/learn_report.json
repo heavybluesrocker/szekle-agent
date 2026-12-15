@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-15",
+ "secs": 14.9,
+ "n_test": 1646,
+ "grid_logloss": {
+  "120d/xg0.0/k0.5": 1.0056,
+  "120d/xg0.0/k3.0": 1.0019,
+  "120d/xg0.5/k0.5": 0.9959,
+  "120d/xg0.5/k3.0": 0.9972,
+  "240d/xg0.0/k0.5": 1.0031,
+  "240d/xg0.0/k3.0": 1.0003,
+  "240d/xg0.5/k0.5": 0.9979,
+  "240d/xg0.5/k3.0": 0.9979,
+  "480d/xg0.0/k0.5": 1.0047,
+  "480d/xg0.0/k3.0": 1.0016,
+  "480d/xg0.5/k0.5": 1.0007,
+  "480d/xg0.5/k3.0": 0.9999
+ },
+ "best": {
+  "half_life": 120,
+  "xg_weight": 0.5,
+  "shrink_k": 0.5
+ },
+ "logloss_market": 0.9791,
+ "logloss_model": 0.9959,
+ "logloss_blend": 0.9791,
+ "blend_opt_1x2": 0.0,
+ "blend_opt_ou": 0.2,
+ "league": {
+  "B1": {
+   "n": 63,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "D2": {
+   "n": 81,
+   "improvement": 0.0001,
+   "w_opt": 0.15,
+   "w_shrunk": 0.043
+  },
+  "SC0": {
+   "n": 63,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "E1": {
+   "n": 157,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "E2": {
+   "n": 126,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "E3": {
+   "n": 123,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "N1": {
+   "n": 79,
+   "improvement": 0.0046,
+   "w_opt": 0.55,
+   "w_shrunk": 0.156
+  },
+  "P1": {
+   "n": 62,
+   "improvement": 0.0044,
+   "w_opt": 0.55,
+   "w_shrunk": 0.13
+  },
+  "T1": {
+   "n": 80,
+   "improvement": 0.0044,
+   "w_opt": 0.5,
+   "w_shrunk": 0.143
+  },
+  "SP1": {
+   "n": 92,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "SP2": {
+   "n": 110,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "E0": {
+   "n": 99,
+   "improvement": 0.009,
+   "w_opt": 0.75,
+   "w_shrunk": 0.248
+  },
+  "I2": {
+   "n": 120,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "F1": {
+   "n": 81,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "F2": {
+   "n": 71,
+   "improvement": 0.0001,
+   "w_opt": 0.1,
+   "w_shrunk": 0.026
+  },
+  "I1": {
+   "n": 98,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "G1": {
+   "n": 60,
+   "improvement": 0.0,
+   "w_opt": 0.0,
+   "w_shrunk": 0.0
+  },
+  "D1": {
+   "n": 81,
+   "improvement": 0.0,
+   "w_opt": 0.05,
+   "w_shrunk": 0.014
+  }
+ },
+ "roi_by_threshold": {
+  "0.0": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  },
+  "0.02": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  },
+  "0.04": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  },
+  "0.06": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  },
+  "0.08": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  },
+  "0.1": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  },
+  "0.12": {
+   "n": 0,
+   "roi": null,
+   "clv": null
+  }
+ },
+ "applied": [
+  {
+   "key": "blend.1x2",
+   "old": 0.15,
+   "new": 0.075,
+   "reason": "optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)"
+  },
+  {
+   "key": "blend.ou",
+   "old": 0.225,
+   "new": 0.213,
+   "reason": "optymalna waga O/U = 0.20"
+  },
+  {
+   "key": "blend.ah",
+   "old": 0.125,
+   "new": 0.062,
+   "reason": "AH: 80% wagi 1x2 (brak historii AH)"
+  },
+  {
+   "key": "league_weight.D2",
+   "old": 0.0,
+   "new": 0.86,
+   "reason": "backtest ligi D2: optymalna waga modelu 0.15 (n=81, Δlog-loss +0.0001)"
+  },
+  {
+   "key": "league_weight.F2",
+   "old": 0.0,
+   "new": 0.52,
+   "reason": "backtest ligi F2: optymalna waga modelu 0.10 (n=71, Δlog-loss +0.0001)"
+  },
+  {
+   "key": "league_weight.D1",
+   "old": 2.0,
+   "new": 0.29,
+   "reason": "backtest ligi D1: optymalna waga modelu 0.05 (n=81, Δlog-loss +0.0000)"
+  }
+ ],
+ "breakeven_factor": 1.1364
+}

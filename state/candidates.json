@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-15",
+ "created": "2026-12-15T08:08:24.698226+00:00",
+ "algo_version": 3,
+ "bankroll": 100.63,
+ "fixtures": 4,
+ "evaluated": 28,
+ "picks": [],
+ "unmapped": [],
+ "near_misses": [
+  {
+   "event_id": "401880825",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "fd_home": "Barnsley",
+   "fd_away": "Milton Keynes Dons",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 2.1,
+   "p_model": 0.5627,
+   "p_market": 0.4572,
+   "p_final": 0.4572,
+   "ev": -0.1639,
+   "edge_pre_tax": -0.0398,
+   "lambda": [
+    1.217,
+    2.061
+   ],
+   "label": "2 — wygrana Milton Keynes Dons",
+   "reject": [
+    "EV -16.4% < 4%"
+   ]
+  },
+  {
+   "event_id": "401881345",
+   "league": "E3",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Colchester United",
+   "away": "Port Vale",
+   "fd_home": "Colchester",
+   "fd_away": "Port Vale",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 2.2,
+   "p_model": 0.3906,
+   "p_market": 0.4358,
+   "p_final": 0.4358,
+   "ev": -0.1655,
+   "edge_pre_tax": -0.0412,
+   "lambda": [
+    1.118,
+    1.269
+   ],
+   "label": "2 — wygrana Port Vale",
+   "reject": [
+    "EV -16.6% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880836",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "fd_home": "Doncaster",
+   "fd_away": "Oxford",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 2.2,
+   "p_model": 0.5229,
+   "p_market": 0.4357,
+   "p_final": 0.4357,
+   "ev": -0.1657,
+   "edge_pre_tax": -0.0415,
+   "lambda": [
+    1.143,
+    1.808
+   ],
+   "label": "2 — wygrana Oxford United",
+   "reject": [
+    "EV -16.6% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880825",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "fd_home": "Barnsley",
+   "fd_away": "Milton Keynes Dons",
+   "market": "ou",
+   "sel": "U",
+   "line": 3.5,
+   "odds": 1.645,
+   "p_model": 0.5853,
+   "p_market": 0.5791,
+   "p_final": 0.5791,
+   "ev": -0.1682,
+   "edge_pre_tax": -0.0473,
+   "lambda": [
+    1.217,
+    2.061
+   ],
+   "label": "Poniżej 3.5 gola",
+   "reject": [
+    "EV -16.8% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880818",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Peterborough United",
+   "away": "Notts County",
+   "fd_home": "Peterboro",
+   "fd_away": "Notts County",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 2.3,
+   "p_model": 0.3191,
+   "p_market": 0.4148,
+   "p_final": 0.4148,
+   "ev": -0.1699,
+   "edge_pre_tax": -0.0459,
+   "lambda": [
+    0.961,
+    1.03
+   ],
+   "label": "1 — wygrana Peterborough United",
+   "reject": [
+    "EV -17.0% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880818",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Peterborough United",
+   "away": "Notts County",
+   "fd_home": "Peterboro",
+   "fd_away": "Notts County",
+   "market": "ah",
+   "sel": "A",
+   "line": 0.5,
+   "odds": 1.588,
+   "p_model": 0.6809,
+   "p_market": 0.5962,
+   "p_final": 0.5962,
+   "ev": -0.173,
+   "edge_pre_tax": -0.0532,
+   "lambda": [
+    0.961,
+    1.03
+   ],
+   "label": "Handicap Notts County +0.5",
+   "reject": [
+    "EV -17.3% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880836",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "fd_home": "Doncaster",
+   "fd_away": "Oxford",
+   "market": "ou",
+   "sel": "O",
+   "line": 2.5,
+   "odds": 1.645,
+   "p_model": 0.5659,
+   "p_market": 0.574,
+   "p_final": 0.574,
+   "ev": -0.1754,
+   "edge_pre_tax": -0.0556,
+   "lambda": [
+    1.143,
+    1.808
+   ],
+   "label": "Powyżej 2.5 gola",
+   "reject": [
+    "EV -17.5% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880836",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "fd_home": "Doncaster",
+   "fd_away": "Oxford",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 3.05,
+   "p_model": 0.2334,
+   "p_market": 0.3088,
+   "p_final": 0.3088,
+   "ev": -0.1824,
+   "edge_pre_tax": -0.0582,
+   "lambda": [
+    1.143,
+    1.808
+   ],
+   "label": "1 — wygrana Doncaster Rovers",
+   "reject": [
+    "EV -18.2% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880818",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Peterborough United",
+   "away": "Notts County",
+   "fd_home": "Peterboro",
+   "fd_away": "Notts County",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 2.95,
+   "p_model": 0.3556,
+   "p_market": 0.3189,
+   "p_final": 0.3189,
+   "ev": -0.183,
+   "edge_pre_tax": -0.0592,
+   "lambda": [
+    0.961,
+    1.03
+   ],
+   "label": "2 — wygrana Notts County",
+   "reject": [
+    "EV -18.3% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880836",
+   "league": "E2",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "fd_home": "Doncaster",
+   "fd_away": "Oxford",
+   "market": "ah",
+   "sel": "H",
+   "line": 0.5,
+   "odds": 1.645,
+   "p_model": 0.4771,
+   "p_market": 0.5687,
+   "p_final": 0.5687,
+   "ev": -0.1831,
+   "edge_pre_tax": -0.0643,
+   "lambda": [
+    1.143,
+    1.808
+   ],
+   "label": "Handicap Doncaster Rovers +0.5",
+   "reject": [
+    "EV -18.3% < 4%"
+   ]
+  }
+ ],
+ "placed": true
+}
