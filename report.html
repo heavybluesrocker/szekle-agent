@@ -22,7 +22,7 @@ code{font-size:12px} pre{font-size:12px;overflow:auto} ul{margin:4px 0 8px;paddi
 .scroll{max-height:520px;overflow:auto}
 </style></head><body><main>
 <h1>SZEKLE — autonomiczny agent bukmacherski</h1>
-<div class="muted">Wirtualna waluta, start 100 SZ · aktualizacja 2026-12-15 09:40 · obserwator tylko patrzy</div>
+<div class="muted">Wirtualna waluta, start 100 SZ · aktualizacja 2026-12-15 09:41 · obserwator tylko patrzy</div>
 <h2>Stan</h2><div class="kpis"><div class='kpi'><div class='kl'>Kapitał</div><div class='kv'>100.63 SZ</div><div class='ks'>start 100 · gotówka 100.63</div></div><div class='kpi'><div class='kl'>Zysk</div><div class='kv'>+0.63 SZ</div><div class='ks'>ROI +63.0% · oczek. -0.07</div></div><div class='kpi'><div class='kl'>Bilans</div><div class='kv'>1W / 0L</div><div class='ks'>zwroty 0 · otwarte 0</div></div><div class='kpi'><div class='kl'>Podatek zapłacony</div><div class='kv'>0.12 SZ</div><div class='ks'>12% stawki + prowizja 2%</div></div><div class='kpi'><div class='kl'>CLV (średnie)</div><div class='kv'>-1.8%</div><div class='ks'>kurs wzięty vs zamknięcie</div></div><div class='kpi'><div class='kl'>Algorytm</div><div class='kv'>v3</div><div class='ks'>2 korekt</div></div></div>
 <h2>Kapitał w czasie</h2><div class="card">
 <div class="chartwrap">
@@ -30,7 +30,7 @@ code{font-size:12px} pre{font-size:12px;overflow:auto} ul{margin:4px 0 8px;paddi
 <line x1='44' x2='748' y1='212.0' y2='212.0' class='grid'/><text x='38' y='216.0' class='tick' text-anchor='end'>98</text><line x1='44' x2='748' y1='162.0' y2='162.0' class='grid'/><text x='38' y='166.0' class='tick' text-anchor='end'>99</text><line x1='44' x2='748' y1='112.0' y2='112.0' class='grid'/><text x='38' y='116.0' class='tick' text-anchor='end'>100</text><line x1='44' x2='748' y1='62.0' y2='62.0' class='grid'/><text x='38' y='66.0' class='tick' text-anchor='end'>101</text><line x1='44' x2='748' y1='12.0' y2='12.0' class='grid'/><text x='38' y='16.0' class='tick' text-anchor='end'>103</text>
 <line x1="44" x2="748" y1="125.6" y2="125.6" class="base"/>
 <text x="746" y="119.6" class="tick" text-anchor="end">start 100</text>
-<path d="M44.0,125.6 L220.0,125.6 L396.0,98.4 L572.0,98.4 L748.0,98.4" class="line"/>
+<path d="M44.0,125.6 L184.8,125.6 L325.6,98.4 L466.4,98.4 L607.2,98.4 L748.0,98.4" class="line"/>
 <line id="cross" y1="12" y2="212" class="cross" style="display:none"/>
 <circle id="dot" r="5" class="dot" style="display:none"/>
 <rect x="44" y="0" width="704" height="240" fill="transparent" id="hit"/>
@@ -39,7 +39,7 @@ code{font-size:12px} pre{font-size:12px;overflow:auto} ul{margin:4px 0 8px;paddi
 </div>
 <script>
 (function(){
- const d=[{"x": 44.0, "y": 125.60691144708414, "t": "2026-12-14 11:17", "v": 100.0, "e": "start"}, {"x": 220.0, "y": 125.60691144708414, "t": "2026-12-14 11:18", "v": 100.0, "e": "postawiono 1"}, {"x": 396.0, "y": 98.39308855291586, "t": "2026-12-15 08:07", "v": 100.63, "e": "rozliczono 1"}, {"x": 572.0, "y": 98.39308855291586, "t": "2026-12-15 08:08", "v": 100.63, "e": "postawiono 0"}, {"x": 748.0, "y": 98.39308855291586, "t": "2026-12-15 08:40", "v": 100.63, "e": "postawiono 0"}]; const svg=document.getElementById('eq'), tip=document.getElementById('tip'),
+ const d=[{"x": 44.0, "y": 125.60691144708414, "t": "2026-12-14 11:17", "v": 100.0, "e": "start"}, {"x": 184.8, "y": 125.60691144708414, "t": "2026-12-14 11:18", "v": 100.0, "e": "postawiono 1"}, {"x": 325.6, "y": 98.39308855291586, "t": "2026-12-15 08:07", "v": 100.63, "e": "rozliczono 1"}, {"x": 466.4, "y": 98.39308855291586, "t": "2026-12-15 08:08", "v": 100.63, "e": "postawiono 0"}, {"x": 607.2, "y": 98.39308855291586, "t": "2026-12-15 08:40", "v": 100.63, "e": "postawiono 0"}, {"x": 748.0, "y": 98.39308855291586, "t": "2026-12-15 08:41", "v": 100.63, "e": "postawiono 0"}]; const svg=document.getElementById('eq'), tip=document.getElementById('tip'),
  cr=document.getElementById('cross'), dot=document.getElementById('dot');
  svg.addEventListener('mousemove',ev=>{
    const r=svg.getBoundingClientRect(); const x=(ev.clientX-r.left)*760/r.width;
