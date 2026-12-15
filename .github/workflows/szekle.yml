@@ -12,11 +12,11 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "Komenda agenta (morning / settle / status)"
+        description: "Komenda agenta (morning / force / settle / status); force = selekcja + research + postawienie mimo wcześniejszego cyklu"
         default: "morning"
   push:
     branches: [main]
-    paths: [".github/workflows/szekle.yml"]
+    paths: [".github/workflows/szekle.yml", ".github/trigger"]
 
 permissions:
   contents: write
@@ -56,6 +56,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ] && [ -f .github/trigger ]; then
+            echo "c=$(head -n1 .github/trigger | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event.schedule }}" = "45 22 * * *" ]; then
             echo "c=settle" >> "$GITHUB_OUTPUT"
           else
@@ -69,10 +71,13 @@ jobs:
 
       - name: Nauka i selekcja (learn + pick)
         id: pick
-        if: steps.cmd.outputs.c == 'morning'
+        if: steps.cmd.outputs.c == 'morning' || steps.cmd.outputs.c == 'force'
         run: |
           python agent.py learn
-          if python -c "import json,sys; l=json.load(open('state/ledger.json')); sys.exit(0 if '${{ steps.cmd.outputs.date }}' in l.get('placed_dates',[]) else 1)"; then
+          if [ "${{ steps.cmd.outputs.c }}" = "force" ]; then
+            python agent.py pick
+            echo "need_place=true" >> "$GITHUB_OUTPUT"
+          elif python -c "import json,sys; l=json.load(open('state/ledger.json')); sys.exit(0 if '${{ steps.cmd.outputs.date }}' in l.get('placed_dates',[]) else 1)"; then
             echo "Dziś już postawiono — pomijam selekcję."
             echo "need_place=false" >> "$GITHUB_OUTPUT"
           else
