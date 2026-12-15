@@ -96,15 +96,22 @@ jobs:
           D: ${{ steps.cmd.outputs.date }}
         run: |
           npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
-          if [ -n "$OAUTH" ]; then export CLAUDE_CODE_OAUTH_TOKEN="$OAUTH"; else export ANTHROPIC_API_KEY="$APIKEY"; fi
+          OAUTH=$(printf '%s' "$OAUTH" | tr -d '[:space:]')
+          APIKEY=$(printf '%s' "$APIKEY" | tr -d '[:space:]')
           mkdir -p journal
+          if [ -n "$OAUTH" ]; then
+            export CLAUDE_CODE_OAUTH_TOKEN="$OAUTH"; AUTH="sekret CLAUDE_CODE_OAUTH_TOKEN, długość ${#OAUTH}"
+          else
+            export ANTHROPIC_API_KEY="$APIKEY"; AUTH="sekret ANTHROPIC_API_KEY, długość ${#APIKEY}"
+          fi
+          echo "Uwierzytelnianie: $AUTH; claude $(claude --version 2>&1 | head -1)" > /tmp/claude_diag.txt
           rc=0
           claude -p "Dzisiejsza data (czas polski): $D. Przeczytaj plik RESEARCH.md w katalogu głównym repozytorium i wykonaj dokładnie opisane tam zadania. Plik researchu zapisz jako state/research_$D.json." \
             --model claude-opus-5-5 \
             --max-turns 80 \
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python agent.py tune:*),Bash(python agent.py status)" \
             --output-format text > /tmp/claude_out.txt 2>&1 || rc=$?
-          { echo ""; echo "## $D $(date +%H:%M) — research Claude (kod wyjścia $rc)"; echo ""; cat /tmp/claude_out.txt; echo ""; } >> journal/research_log.md
+          { echo ""; echo "## $D $(date +%H:%M) — research Claude (kod wyjścia $rc)"; echo ""; echo "_$(cat /tmp/claude_diag.txt)_"; echo ""; cat /tmp/claude_out.txt; echo ""; } >> journal/research_log.md
           tail -c 3000 /tmp/claude_out.txt
           exit $rc
 
