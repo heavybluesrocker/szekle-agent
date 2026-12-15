@@ -1,0 +1,85 @@
+name: SZEKLE agent
+
+# Cron w GitHub Actions jest w UTC:
+#   07:00 UTC = 08:00 w Polsce zimą (09:00 latem)  -> poranny cykl
+#   22:45 UTC = 23:45 w Polsce zimą (00:45 latem)  -> nocne rozliczenie
+#   09:30 UTC = cykl awaryjny, gdy poranny nie postawił (opóźnienia/awarie GitHuba)
+on:
+  schedule:
+    - cron: "0 7 * * *"
+    - cron: "30 9 * * *"
+    - cron: "45 22 * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "Komenda agenta (morning / settle / status)"
+        default: "morning"
+  push:
+    branches: [main]
+    paths: [".github/workflows/szekle.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: szekle-state
+  cancel-in-progress: false
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Warsaw
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Cache danych historycznych (football-data.co.uk)
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: fd-${{ github.run_id }}
+          restore-keys: fd-
+
+      - name: Wybór komendy
+        id: cmd
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "45 22 * * *" ]; then
+            echo "c=settle" >> "$GITHUB_OUTPUT"
+          else
+            echo "c=morning" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Uruchom agenta
+        run: |
+          case "${{ steps.cmd.outputs.c }}" in
+            settle)  python agent.py settle ;;
+            status)  python agent.py status ;;
+            *)       python agent.py run --if-needed ;;
+          esac
+
+      - name: Zapis stanu do repo
+        run: |
+          git config user.name "szekle-agent"
+          git config user.email "szekle-agent@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Brak zmian stanu."
+            exit 0
+          fi
+          git commit -m "SZEKLE: ${{ steps.cmd.outputs.c }} $(date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git push origin main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
