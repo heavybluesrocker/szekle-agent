@@ -86,22 +86,27 @@ jobs:
           fi
 
       - name: Research Claude (weta + komentarz)
+        id: claude
         if: steps.pick.outputs.need_place == 'true' && env.HAS_CLAUDE == 'true'
         continue-on-error: true
         timeout-minutes: 25
-        uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: |
-            Dzisiejsza data (czas polski): ${{ steps.cmd.outputs.date }}.
-            Przeczytaj plik RESEARCH.md w katalogu głównym repozytorium i wykonaj dokładnie opisane tam zadania.
-            Plik researchu zapisz jako state/research_${{ steps.cmd.outputs.date }}.json.
-          claude_args: >-
-            --model claude-opus-5-5
-            --max-turns 80
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python agent.py tune:*),Bash(python agent.py status)"
+        env:
+          OAUTH: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          APIKEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          D: ${{ steps.cmd.outputs.date }}
+        run: |
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          if [ -n "$OAUTH" ]; then export CLAUDE_CODE_OAUTH_TOKEN="$OAUTH"; else export ANTHROPIC_API_KEY="$APIKEY"; fi
+          mkdir -p journal
+          rc=0
+          claude -p "Dzisiejsza data (czas polski): $D. Przeczytaj plik RESEARCH.md w katalogu głównym repozytorium i wykonaj dokładnie opisane tam zadania. Plik researchu zapisz jako state/research_$D.json." \
+            --model claude-opus-5-5 \
+            --max-turns 80 \
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python agent.py tune:*),Bash(python agent.py status)" \
+            --output-format text > /tmp/claude_out.txt 2>&1 || rc=$?
+          { echo ""; echo "## $D $(date +%H:%M) — research Claude (kod wyjścia $rc)"; echo ""; cat /tmp/claude_out.txt; echo ""; } >> journal/research_log.md
+          tail -c 3000 /tmp/claude_out.txt
+          exit $rc
 
       - name: Postawienie zakładów (place)
         if: steps.pick.outputs.need_place == 'true'
