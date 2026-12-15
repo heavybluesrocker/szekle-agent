@@ -1,9 +1,9 @@
 name: SZEKLE agent
 
 # Cron w GitHub Actions jest w UTC:
-#   07:00 UTC = 08:00 w Polsce zimą (09:00 latem)  -> poranny cykl
-#   22:45 UTC = 23:45 w Polsce zimą (00:45 latem)  -> nocne rozliczenie
+#   07:00 UTC = 08:00 w Polsce zimą (09:00 latem)  -> poranny cykl (z researchem Claude)
 #   09:30 UTC = cykl awaryjny, gdy poranny nie postawił (opóźnienia/awarie GitHuba)
+#   22:45 UTC = 23:45 w Polsce zimą (00:45 latem)  -> nocne rozliczenie
 on:
   schedule:
     - cron: "0 7 * * *"
@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 concurrency:
   group: szekle-state
@@ -28,9 +29,10 @@ concurrency:
 jobs:
   agent:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       TZ: Europe/Warsaw
+      HAS_CLAUDE: ${{ secrets.ANTHROPIC_API_KEY != '' || secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,14 +61,49 @@ jobs:
           else
             echo "c=morning" >> "$GITHUB_OUTPUT"
           fi
+          echo "date=$(date +%F)" >> "$GITHUB_OUTPUT"
 
-      - name: Uruchom agenta
+      - name: Rozliczenie (settle)
+        if: steps.cmd.outputs.c != 'status'
+        run: python agent.py settle
+
+      - name: Nauka i selekcja (learn + pick)
+        id: pick
+        if: steps.cmd.outputs.c == 'morning'
         run: |
-          case "${{ steps.cmd.outputs.c }}" in
-            settle)  python agent.py settle ;;
-            status)  python agent.py status ;;
-            *)       python agent.py run --if-needed ;;
-          esac
+          python agent.py learn
+          if python -c "import json,sys; l=json.load(open('state/ledger.json')); sys.exit(0 if '${{ steps.cmd.outputs.date }}' in l.get('placed_dates',[]) else 1)"; then
+            echo "Dziś już postawiono — pomijam selekcję."
+            echo "need_place=false" >> "$GITHUB_OUTPUT"
+          else
+            python agent.py pick
+            echo "need_place=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Research Claude (weta + komentarz)
+        if: steps.pick.outputs.need_place == 'true' && env.HAS_CLAUDE == 'true'
+        continue-on-error: true
+        timeout-minutes: 25
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Dzisiejsza data (czas polski): ${{ steps.cmd.outputs.date }}.
+            Przeczytaj plik RESEARCH.md w katalogu głównym repozytorium i wykonaj dokładnie opisane tam zadania.
+            Plik researchu zapisz jako state/research_${{ steps.cmd.outputs.date }}.json.
+          claude_args: >-
+            --model claude-opus-5-5
+            --max-turns 80
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python agent.py tune:*),Bash(python agent.py status)"
+
+      - name: Postawienie zakładów (place)
+        if: steps.pick.outputs.need_place == 'true'
+        run: python agent.py place
+
+      - name: Status
+        run: python agent.py status
 
       - name: Zapis stanu do repo
         run: |
