@@ -1,7 +1,7 @@
 {
- "bankroll": 99.63,
+ "bankroll": 100.92,
  "start_bankroll": 100.0,
- "peak": 100.63,
+ "peak": 100.92,
  "created": "2026-12-14T11:17:00.069224+00:00",
  "bets": [
   {
@@ -72,12 +72,15 @@
      "p_final": 0.661,
      "label": "2 — wygrana AEK Athens",
      "slug": "gre.1",
-     "result": null
+     "result": 1,
+     "score": "0:3",
+     "clv": null
     }
    ],
    "research_note": "X1 (explore, Atromitos–AEK, 2 @1.476): mecz potwierdzony — przełożona 7. kolejka Super League, śr. 16.12.2026 19:00 czasu greckiego (=17:00 UTC), stadion w Peristeri (https://www.gentikoule.gr/the_others/461959-oristike-gia-tis-16-dekembriou-to-atromitos-aek). AEK prawie w pełnym składzie: Koita wraca po pauzie za kartki i ma zagrać od początku, Varga i Kairinen wrócili do normalnych treningów (Varga raczej na ławce), pauzują tylko Zoubkov i Arriaga (kontuzje długoterminowe) (https://onsports.gr",
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 1.29,
+   "settled_at": "2026-12-16T19:35:18.787558+00:00"
   }
  ],
  "observations": [
@@ -2008,9 +2011,10 @@
    "p_market": 0.1368,
    "p_final": 0.1368,
    "ev": -0.2309,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896749",
@@ -2028,9 +2032,10 @@
    "p_market": 0.2022,
    "p_final": 0.2022,
    "ev": -0.2118,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896749",
@@ -2048,9 +2053,10 @@
    "p_market": 0.661,
    "p_final": 0.661,
    "ev": -0.1468,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896749",
@@ -2068,9 +2074,10 @@
    "p_market": 0.5643,
    "p_final": 0.5643,
    "ev": -0.1789,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896749",
@@ -2088,9 +2095,10 @@
    "p_market": 0.4357,
    "p_final": 0.4357,
    "ev": -0.2033,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896749",
@@ -2108,9 +2116,10 @@
    "p_market": 0.6,
    "p_final": 0.6,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896749",
@@ -2128,9 +2137,10 @@
    "p_market": 0.4,
    "p_final": 0.4,
    "ev": -0.2169,
-   "status": "open",
+   "status": "settled",
    "algo_version": 4,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   }
  ],
  "vetoed": [],
@@ -2174,6 +2184,11 @@
    "ts": "2026-12-16T04:32:08.876117+00:00",
    "bankroll": 99.63,
    "event": "postawiono 1"
+  },
+  {
+   "ts": "2026-12-16T19:35:18.787558+00:00",
+   "bankroll": 100.92,
+   "event": "rozliczono 1"
   }
  ],
  "algo_history": [

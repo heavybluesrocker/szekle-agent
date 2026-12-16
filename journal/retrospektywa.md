@@ -9,3 +9,14 @@
 **Stan po rozliczeniu:** saldo 100.63 SZ, zysk +0.63 SZ, ROI +63.0%, bilans 1W/0L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-16 20:35
+
+### B0002 — ✅ WYGRANA (explore, algorytm v4)
+- ✔ Atromitos – AEK Athens **0:3** · 2 — wygrana AEK Athens @1.476 · p_model 0.64 / p_rynek 0.66 / p_final 0.66
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.29 SZ, wynik **+0.29 SZ**. EV przed meczem -14.7%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 100.92 SZ, zysk +0.92 SZ, ROI +46.0%, bilans 2W/0L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).

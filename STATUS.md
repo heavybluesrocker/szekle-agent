@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-16 18:48 (czas PL) · algorytm v4_
+_Aktualizacja: 2026-12-16 20:35 (czas PL) · algorytm v4_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.63 SZ** | 99.63 | 1.00 | +0.63 | +63.0% | 1W/0L/0V | 0.24 | -1.8% |
+| **100.92 SZ** | 100.92 | 0.00 | +0.92 | +46.0% | 2W/0L/0V | 0.24 | -1.8% |
 
 ## Dzisiejsza selekcja (2026-12-16)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 1 · ocenione selekcje: 7 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0002 | eksploracyjny | Atromitos – AEK Athens: **2 — wygrana AEK Athens** @1.476 | 1.476 | 0.66 | -14.7% | 1.00 |  |
+| ✅ | B0002 | eksploracyjny | Atromitos – AEK Athens: **2 — wygrana AEK Athens** @1.476 (0:3) | 1.476 | 0.66 | -14.7% | 1.00 | +0.29 |
 | ✅ | B0001 | eksploracyjny | Hull City – Tottenham Hotspur: **Poniżej 2.5 gola** @1.87 (2:0) | 1.87 | 0.57 | -7.2% | 1.00 | +0.63 |
 
 ## Ostatnie zmiany algorytmu
