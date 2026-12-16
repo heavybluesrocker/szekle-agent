@@ -14,3 +14,18 @@ Nie dopisałem komentarza retrospektywnego. Sekcja `## 2026-12-15` jest już w `
 
 Nie stroję parametrów, bo nie ma do tego podstaw w danych. Walk-forward nie znalazł żadnego zakładu powyżej progów EV (n=0), a rynek jest lepiej skalibrowany niż model (log-loss 0.9791 wobec 0.9959). Pojedynczy zakład to za mało, żeby uznać problem za systematyczny.
 
+
+## 2026-12-16 05:32 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.348 (Claude Code)_
+
+**Podsumowanie:**
+
+- Dziś była tylko jedna propozycja: X1, czyli wygrana AEK Athens na wyjeździe z Atromitosem po kursie 1.476. To typ eksploracyjny ze stawką 1 SZ i EV -14.7%. **Nie zawetowałem go**, bo nie znalazłem żadnej konkretnej informacji, która by go podważała.
+- Mecz odbędzie się zgodnie z planem: to przełożona 7. kolejka Super League, 16.12 o 19:00 czasu greckiego (17:00 UTC), w Peristeri ([gentikoule.gr](https://www.gentikoule.gr/the_others/461959-oristike-gia-tis-16-dekembriou-to-atromitos-aek)).
+- AEK zagra prawie w pełnym składzie. Koita wraca po pauzie za kartki, a Varga i Kairinen trenują normalnie. Brakuje tylko Zoubkova i Arriagi, którzy mają długie kontuzje ([onsports.gr](https://onsports.gr/podosfairo/superleague/story/881439/atromitos-aek-epistrefei-o-vasikos-koita-diathesimoi-vargka-kai-kairinen-gia-peristeri)). Według [iapopsi.gr](https://www.iapopsi.gr/sto-peristeri-i-aek-gia-epistrofi-stin-koryfi/) wygrana daje AEK powrót na pozycję lidera. W tym tygodniu AEK nie gra w pucharze, a następny mecz to Aris 20.12, więc rotacja raczej nie grozi.
+- Na końcu `journal/komentarz.md` dopisałem sekcję `## 2026-12-16`. Wniosek: dotychczasowa wygrana to wariancja (CLV -1.8%). Rynek jest lepiej skalibrowany od modelu (log-loss 0.9791 vs 0.9959), a walk-forward nie znalazł żadnego zakładu powyżej progów EV.
+- Nie zmieniłem żadnego parametru. Brak przewagi modelu to problem systematyczny, ale żadna zmiana w dozwolonych granicach go nie naprawi. Obniżenie `min_ev` przy EV około -15% dodałoby tylko zakłady ze stratą.
+
+Plik researchu zapisałem jako `state/research_2026-12-16.json`.
+

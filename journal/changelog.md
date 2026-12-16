@@ -31,3 +31,8 @@
 - `league_weight.D2`: 0.0 → **0.86** — backtest ligi D2: optymalna waga modelu 0.15 (n=81, Δlog-loss +0.0001)
 - `league_weight.F2`: 0.0 → **0.52** — backtest ligi F2: optymalna waga modelu 0.10 (n=71, Δlog-loss +0.0001)
 - `league_weight.D1`: 2.0 → **0.29** — backtest ligi D1: optymalna waga modelu 0.05 (n=81, Δlog-loss +0.0000)
+
+## v4 — 2026-12-16 05:30 (nauka z historii)
+- `blend.1x2`: 0.075 → **0.037** — optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)
+- `blend.ou`: 0.213 → **0.207** — optymalna waga O/U = 0.20
+- `blend.ah`: 0.062 → **0.031** — AH: 80% wagi 1x2 (brak historii AH)

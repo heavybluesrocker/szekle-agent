@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "secs": 14.9,
+ "date": "2026-12-16",
+ "secs": 29.1,
  "n_test": 1646,
  "grid_logloss": {
   "120d/xg0.0/k0.5": 1.0056,
@@ -176,39 +176,21 @@
  "applied": [
   {
    "key": "blend.1x2",
-   "old": 0.15,
-   "new": 0.075,
+   "old": 0.075,
+   "new": 0.037,
    "reason": "optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)"
   },
   {
    "key": "blend.ou",
-   "old": 0.225,
-   "new": 0.213,
+   "old": 0.213,
+   "new": 0.207,
    "reason": "optymalna waga O/U = 0.20"
   },
   {
    "key": "blend.ah",
-   "old": 0.125,
-   "new": 0.062,
+   "old": 0.062,
+   "new": 0.031,
    "reason": "AH: 80% wagi 1x2 (brak historii AH)"
-  },
-  {
-   "key": "league_weight.D2",
-   "old": 0.0,
-   "new": 0.86,
-   "reason": "backtest ligi D2: optymalna waga modelu 0.15 (n=81, Δlog-loss +0.0001)"
-  },
-  {
-   "key": "league_weight.F2",
-   "old": 0.0,
-   "new": 0.52,
-   "reason": "backtest ligi F2: optymalna waga modelu 0.10 (n=71, Δlog-loss +0.0001)"
-  },
-  {
-   "key": "league_weight.D1",
-   "old": 2.0,
-   "new": 0.29,
-   "reason": "backtest ligi D1: optymalna waga modelu 0.05 (n=81, Δlog-loss +0.0000)"
   }
  ],
  "breakeven_factor": 1.1364
