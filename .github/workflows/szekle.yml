@@ -1,14 +1,19 @@
 name: SZEKLE agent
 
-# Cron w GitHub Actions jest w UTC:
-#   07:00 UTC = 08:00 w Polsce zimą (09:00 latem)  -> poranny cykl (z researchem Claude)
-#   09:30 UTC = cykl awaryjny, gdy poranny nie postawił (opóźnienia/awarie GitHuba)
-#   22:45 UTC = 23:45 w Polsce zimą (00:45 latem)  -> nocne rozliczenie
+# Cron w GitHub Actions jest w UTC, a GitHub potrafi opóźniać zaplanowane przebiegi o wiele godzin
+# (szczególnie o pełnych godzinach). Dlatego kilka przebiegów porannych o nietypowych minutach:
+# pierwszy, który ruszy, robi pełny cykl (z researchem Claude), kolejne tylko rozliczają.
+#   poranne: 05:17, 06:41, 07:53, 09:07, 11:19 UTC  (06:17–12:19 w Polsce zimą)
+#   nocne rozliczenia: 22:47 i 02:13 UTC
 on:
   schedule:
-    - cron: "0 7 * * *"
-    - cron: "30 9 * * *"
-    - cron: "45 22 * * *"
+    - cron: "17 5 * * *"
+    - cron: "41 6 * * *"
+    - cron: "53 7 * * *"
+    - cron: "7 9 * * *"
+    - cron: "19 11 * * *"
+    - cron: "47 22 * * *"
+    - cron: "13 2 * * *"
   workflow_dispatch:
     inputs:
       command:
@@ -58,7 +63,7 @@ jobs:
             echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ] && [ -f .github/trigger ]; then
             echo "c=$(head -n1 .github/trigger | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "45 22 * * *" ]; then
+          elif [ "${{ github.event.schedule }}" = "47 22 * * *" ] || [ "${{ github.event.schedule }}" = "13 2 * * *" ]; then
             echo "c=settle" >> "$GITHUB_OUTPUT"
           else
             echo "c=morning" >> "$GITHUB_OUTPUT"

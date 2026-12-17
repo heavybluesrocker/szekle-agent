@@ -352,10 +352,13 @@ def _f(row, key):
 
 
 def _first(row, groups):
+    """Pierwszy kompletny i wiarygodny zestaw kursów (marża 0-20%; odrzuca uszkodzone kolumny, np. BFE)."""
     for g in groups:
         vals = [_f(row, k) for k in g]
         if all(v is not None and v > 1.0 for v in vals):
-            return vals
+            over = sum(1.0 / v for v in vals)
+            if 0.97 <= over <= 1.20:
+                return vals
     return None
 
 
@@ -978,6 +981,10 @@ def closing_line(hist, leg):
                 fair = devig(m["cou"])[0 if leg["sel"] == "O" else 1]
             else:
                 return None
+            # kontrola sensowności: kurs zamknięcia nie może się różnić od kursu z chwili zakładu o >20 pp
+            # (większa różnica = błąd danych źródła, np. zamienione kolumny gospodarz/gość)
+            if abs(float(fair) - leg["p_market"]) > 0.20:
+                return None
             return round(leg["odds"] * float(fair) - 1, 4)
     return None
 
@@ -1159,8 +1166,9 @@ def cmd_settle(cfg, led):
             o["result"] = res
             n_obs += 1
     # CLV backfill (football-data publikuje kursy zamknięcia z opóźnieniem 1-4 dni)
+    # przeliczamy CLV dla wszystkich nóg z ostatnich 21 dni — źródło poprawia dane z opóźnieniem
     need = [l for b in led["bets"] if b["status"] in ("won", "lost") for l in b["legs"]
-            if l.get("clv") is None and l["market"] in ("1x2", "ou")
+            if l["market"] in ("1x2", "ou")
             and dt.datetime.fromisoformat(l["kickoff"]) > now - dt.timedelta(days=21)]
     if need:
         hist = load_history()
