@@ -1,14 +1,14 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-17 03:51 (czas PL) · algorytm v4_
+_Aktualizacja: 2026-12-17 15:00 (czas PL) · algorytm v5_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.92 SZ** | 100.92 | 0.00 | +0.92 | +46.0% | 2W/0L/0V | 0.24 | -1.8% |
+| **100.92 SZ** | 100.92 | 0.00 | +0.92 | +46.0% | 2W/0L/0V | 0.24 | -35.9% |
 
-## Dzisiejsza selekcja (2026-12-16)
+## Dzisiejsza selekcja (2026-12-17)
 
-Mecze w oknie: 1 · ocenione selekcje: 7 · propozycje: 1
+Mecze w oknie: 1 · ocenione selekcje: 7 · propozycje: 0
 
 ## Zakłady (ostatnie 30)
 
@@ -19,6 +19,7 @@ Mecze w oknie: 1 · ocenione selekcje: 7 · propozycje: 1
 
 ## Ostatnie zmiany algorytmu
 
+- **v5** (2026-12-17, nauka z historii): `blend.1x2` 0.037→0.018; `blend.ou` 0.207→0.228; `blend.ah` 0.031→0.015; `league_weight.F2` 0.52→0.53
 - **v4** (2026-12-16, nauka z historii): `blend.1x2` 0.075→0.037; `blend.ou` 0.213→0.207; `blend.ah` 0.062→0.031
 - **v3** (2026-12-15, nauka z historii): `blend.1x2` 0.15→0.075; `blend.ou` 0.225→0.213; `blend.ah` 0.125→0.062; `league_weight.D2` 0.0→0.86; `league_weight.F2` 0.0→0.52; `league_weight.D1` 2.0→0.29
 - **v2** (2026-12-14, nauka z historii): `model.half_life_days` 240→120; `model.shrink_k` 3.0→0.5; `blend.1x2` 0.3→0.15; `blend.ou` 0.3→0.225; `blend.ah` 0.25→0.125; `league_weight.B1` 1.0→0.0 …

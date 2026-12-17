@@ -29,3 +29,15 @@ _Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.34
 
 Plik researchu zapisałem jako `state/research_2026-12-16.json`.
 
+
+## 2026-12-17 15:00 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.351 (Claude Code)_
+
+Na dziś nie ma żadnych typów, więc nie zgłosiłem weta i nie robiłem researchu w sieci. Zapisałem `state/research_2026-12-17.json` i dopisałem na końcu `journal/komentarz.md` sekcję `## 2026-12-17`.
+
+- **Brak typów:** w oknie był tylko jeden mecz, Crewe Alexandra – Salford City (League Two). Silnik ocenił 7 selekcji i odrzucił wszystkie, bo EV wynosiło od -16.7% do -20.4% przy progu 4%. Waga modelu dla tej ligi to 0, więc liczą się same kursy rynku, a po podatku każda selekcja jest na minusie.
+- **Rozliczenie:** wczorajszy zakład Atromitos–AEK (0:3, wygrana AEK) dał +0.29 SZ. Bilans to 2 wygrane i 0 przegranych, saldo 100.92 SZ. Oba zakłady miały jednak ujemne EV przed meczem, a jedyne znane CLV też jest ujemne (-1.8%), więc to szczęście, nie przewaga.
+- **Nauka modelu (v5):** rynek nadal przewiduje lepiej niż model (log-loss 0.9807 wobec 0.9966). Waga modelu w 1X2 spadła do 0.018. Jedynie w rynku powyżej/poniżej goli model coś dodaje (blend.ou 0.207 → 0.228).
+- **Parametry:** niczego nie zmieniałem. Brak przewagi jest stały, ale obniżenie progu EV przy wartościach rzędu -17% dodałoby tylko przegrywające zakłady. Jak dotąd research nie zawetował żadnego typu, więc nie da się jeszcze ocenić, czy weta mają wartość.
+

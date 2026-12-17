@@ -1,234 +1,194 @@
 {
- "date": "2026-12-16",
- "created": "2026-12-16T04:30:51.897028+00:00",
- "algo_version": 4,
- "bankroll": 100.63,
+ "date": "2026-12-17",
+ "created": "2026-12-17T14:00:24.614865+00:00",
+ "algo_version": 5,
+ "bankroll": 100.92,
  "fixtures": 1,
  "evaluated": 7,
- "picks": [
-  {
-   "id": "X1",
-   "type": "explore",
-   "legs": [
-    {
-     "event_id": "401896749",
-     "league": "G1",
-     "kickoff": "2026-12-16T17:00:00+00:00",
-     "home": "Atromitos",
-     "away": "AEK Athens",
-     "fd_home": "Atromitos",
-     "fd_away": "AEK",
-     "market": "1x2",
-     "sel": "A",
-     "line": null,
-     "odds": 1.476,
-     "p_model": 0.6351,
-     "p_market": 0.661,
-     "p_final": 0.661,
-     "ev": -0.1468,
-     "edge_pre_tax": -0.0242,
-     "lambda": [
-      0.763,
-      1.893
-     ],
-     "label": "2 — wygrana AEK Athens",
-     "reject": [
-      "EV -14.7% < 4%"
-     ]
-    }
-   ],
-   "odds": 1.476,
-   "p": 0.661,
-   "ev": -0.1468,
-   "stake": 1.0,
-   "kelly_raw": 0.0
-  }
- ],
+ "picks": [],
  "unmapped": [],
  "near_misses": [
   {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
    "market": "1x2",
    "sel": "A",
    "line": null,
-   "odds": 1.476,
-   "p_model": 0.6351,
-   "p_market": 0.661,
-   "p_final": 0.661,
-   "ev": -0.1468,
-   "edge_pre_tax": -0.0242,
+   "odds": 2.1,
+   "p_model": 0.3657,
+   "p_market": 0.4555,
+   "p_final": 0.4555,
+   "ev": -0.167,
+   "edge_pre_tax": -0.0434,
    "lambda": [
-    0.763,
-    1.893
+    1.268,
+    1.295
    ],
-   "label": "2 — wygrana AEK Athens",
+   "label": "2 — wygrana Salford City",
    "reject": [
-    "EV -14.7% < 4%"
+    "EV -16.7% < 4%"
    ]
   },
   {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
-   "market": "ah",
-   "sel": "H",
-   "line": 1.5,
-   "odds": 1.571,
-   "p_model": 0.6138,
-   "p_market": 0.6,
-   "p_final": 0.6,
-   "ev": -0.1763,
-   "edge_pre_tax": -0.0571,
-   "lambda": [
-    0.763,
-    1.893
-   ],
-   "label": "Handicap Atromitos +1.5",
-   "reject": [
-    "EV -17.6% < 4%"
-   ]
-  },
-  {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
    "market": "ou",
    "sel": "O",
    "line": 2.5,
-   "odds": 1.667,
-   "p_model": 0.4956,
-   "p_market": 0.5643,
-   "p_final": 0.5643,
-   "ev": -0.1789,
-   "edge_pre_tax": -0.0594,
+   "odds": 1.714,
+   "p_model": 0.472,
+   "p_market": 0.5495,
+   "p_final": 0.5495,
+   "ev": -0.1779,
+   "edge_pre_tax": -0.058,
    "lambda": [
-    0.763,
-    1.893
+    1.268,
+    1.295
    ],
    "label": "Powyżej 2.5 gola",
    "reject": [
-    "EV -17.9% < 4%"
+    "EV -17.8% < 4%"
    ]
   },
   {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
+   "market": "ah",
+   "sel": "H",
+   "line": 0.5,
+   "odds": 1.69,
+   "p_model": 0.6343,
+   "p_market": 0.5542,
+   "p_final": 0.5542,
+   "ev": -0.1827,
+   "edge_pre_tax": -0.0636,
+   "lambda": [
+    1.268,
+    1.295
+   ],
+   "label": "Handicap Crewe Alexandra +0.5",
+   "reject": [
+    "EV -18.3% < 4%"
+   ]
+  },
+  {
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 3.1,
+   "p_model": 0.353,
+   "p_market": 0.3015,
+   "p_final": 0.3015,
+   "ev": -0.1887,
+   "edge_pre_tax": -0.0654,
+   "lambda": [
+    1.268,
+    1.295
+   ],
+   "label": "1 — wygrana Crewe Alexandra",
+   "reject": [
+    "EV -18.9% < 4%"
+   ]
+  },
+  {
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
    "market": "ou",
    "sel": "U",
    "line": 2.5,
-   "odds": 2.1,
-   "p_model": 0.5044,
-   "p_market": 0.4357,
-   "p_final": 0.4357,
-   "ev": -0.2033,
-   "edge_pre_tax": -0.0851,
+   "odds": 2.05,
+   "p_model": 0.528,
+   "p_market": 0.4505,
+   "p_final": 0.4505,
+   "ev": -0.1956,
+   "edge_pre_tax": -0.0765,
    "lambda": [
-    0.763,
-    1.893
+    1.268,
+    1.295
    ],
    "label": "Poniżej 2.5 gola",
    "reject": [
-    "EV -20.3% < 4%"
+    "EV -19.6% < 4%"
    ]
   },
   {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
    "market": "1x2",
    "sel": "D",
    "line": null,
-   "odds": 4.5,
-   "p_model": 0.2269,
-   "p_market": 0.2022,
-   "p_final": 0.2022,
-   "ev": -0.2118,
-   "edge_pre_tax": -0.0902,
+   "odds": 3.8,
+   "p_model": 0.2813,
+   "p_market": 0.243,
+   "p_final": 0.243,
+   "ev": -0.1995,
+   "edge_pre_tax": -0.0767,
    "lambda": [
-    0.763,
-    1.893
+    1.268,
+    1.295
    ],
    "label": "X — remis",
    "reject": [
-    "EV -21.2% < 4%",
+    "EV -20.0% < 4%",
     "za małe prawdopodobieństwo"
    ]
   },
   {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
+   "event_id": "401881214",
+   "league": "E3",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "fd_home": "Crewe",
+   "fd_away": "Salford",
    "market": "ah",
    "sel": "A",
-   "line": -1.5,
-   "odds": 2.25,
-   "p_model": 0.3862,
-   "p_market": 0.4,
-   "p_final": 0.4,
-   "ev": -0.2169,
-   "edge_pre_tax": -0.1001,
+   "line": -0.5,
+   "odds": 2.05,
+   "p_model": 0.3657,
+   "p_market": 0.4458,
+   "p_final": 0.4458,
+   "ev": -0.204,
+   "edge_pre_tax": -0.086,
    "lambda": [
-    0.763,
-    1.893
+    1.268,
+    1.295
    ],
-   "label": "Handicap AEK Athens -1.5",
+   "label": "Handicap Salford City -0.5",
    "reject": [
-    "EV -21.7% < 4%"
-   ]
-  },
-  {
-   "event_id": "401896749",
-   "league": "G1",
-   "kickoff": "2026-12-16T17:00:00+00:00",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "fd_home": "Atromitos",
-   "fd_away": "AEK",
-   "market": "1x2",
-   "sel": "H",
-   "line": null,
-   "odds": 6.5,
-   "p_model": 0.1379,
-   "p_market": 0.1368,
-   "p_final": 0.1368,
-   "ev": -0.2309,
-   "edge_pre_tax": -0.111,
-   "lambda": [
-    0.763,
-    1.893
-   ],
-   "label": "1 — wygrana Atromitos",
-   "reject": [
-    "EV -23.1% < 4%",
-    "za małe prawdopodobieństwo",
-    "kurs poza zakresem"
+    "EV -20.4% < 4%"
    ]
   }
  ],
