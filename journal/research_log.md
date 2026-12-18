@@ -41,3 +41,24 @@ Na dziś nie ma żadnych typów, więc nie zgłosiłem weta i nie robiłem resea
 - **Nauka modelu (v5):** rynek nadal przewiduje lepiej niż model (log-loss 0.9807 wobec 0.9966). Waga modelu w 1X2 spadła do 0.018. Jedynie w rynku powyżej/poniżej goli model coś dodaje (blend.ou 0.207 → 0.228).
 - **Parametry:** niczego nie zmieniałem. Brak przewagi jest stały, ale obniżenie progu EV przy wartościach rzędu -17% dodałoby tylko przegrywające zakłady. Jak dotąd research nie zawetował żadnego typu, więc nie da się jeszcze ocenić, czy weta mają wartość.
 
+
+## 2026-12-18 12:28 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.352 (Claude Code)_
+
+Dzisiaj jest tylko jeden typ: zakład eksploracyjny X1, Nürnberg–Osnabrück (2. Bundesliga), poniżej 3.5 gola po kursie 1.556. **Nie wetuję go.** Termin się zgadza: piątek 18.12, godz. 18:30 czasu polskiego (17:30 UTC).
+
+- **Nürnberg:** Fynn Otto (kontuzja łydki) raczej nie zagra. Kalogeropoulos wraca po pauzie za kartki, a Becker wraca do kadry po kontuzji kolana. To ostatni mecz przed przerwą zimową.
+- **Osnabrück:** jest w dole tabeli i stracił Kyereha, który doznał urazu na ostatnim treningu. Był ich jedynym strzelcem od prawie dwóch miesięcy, więc ta informacja raczej wspiera typ „poniżej” niż go podważa.
+- **Zastrzeżenie:** składy będą znane dopiero godzinę przed meczem, a źródła z tego samego dnia nie są całkiem zgodne co do Otto. Typ ma EV -14.9%, więc kupuje informację, a nie przewagę.
+
+Research zapisałem w `state/research_2026-12-18.json`. Na koniec `journal/komentarz.md` dopisałem sekcję `## 2026-12-18`. Wynika z niej, że bilans 2W/0L to wariancja, a nie przewaga: rynek jest lepiej skalibrowany od modelu (log-loss 0.9807 wobec 0.9966). Symulacja na danych historycznych (walk-forward) nie znalazła ani jednego zakładu powyżej progów EV. Model coś dodaje tylko w rynku over/under. Nie zmieniałem żadnych parametrów, bo przy EV rzędu -15% żadna zmiana w dozwolonych granicach nie da przewagi.
+
+Środowisko nie pozwoliło mi uruchomić walidacji JSON, więc nie sprawdziłem pliku researchu parserem. Napisałem go ręcznie w poprawnym formacie.
+
+Źródła:
+- [bundesliga.com – strona meczu](https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/1-fc-nuernberg-vs-vfl-osnabrueck/lineup)
+- [nordbayern.de – zapowiedź meczu](https://www.nordbayern.de/sport/1-fc-nuernberg/sprt-fcn-osnabruck-klose-ausrufezeichen-setzen-1.15398068)
+- [clubfokus.de – kontuzja w Osnabrück](https://clubfokus.de/hiobsbotschaft-vor-fcn-spiel-einziger-osnabruecker-torschuetze-seit-fast-zwei-monaten-faellt-aus/)
+- [t-online.de – liveticker](https://www.t-online.de/sport/live-ticker/fussball/2-bundesliga/sdc_fm-59726/nuernberg-osnabrueck-2-bundesliga-im-liveticker.html)
+

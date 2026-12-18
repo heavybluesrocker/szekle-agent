@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "currency": "SZEKLE",
  "start_bankroll": 100.0,
  "fees": {
@@ -16,9 +16,9 @@
   "max_goals": 10
  },
  "blend": {
-  "1x2": 0.018,
-  "ou": 0.228,
-  "ah": 0.015
+  "1x2": 0.009,
+  "ou": 0.239,
+  "ah": 0.007
  },
  "league_weight": {
   "B1": 0.0,

@@ -1,194 +1,311 @@
 {
- "date": "2026-12-17",
- "created": "2026-12-17T14:00:24.614865+00:00",
- "algo_version": 5,
+ "date": "2026-12-18",
+ "created": "2026-12-18T11:27:26.677080+00:00",
+ "algo_version": 6,
  "bankroll": 100.92,
- "fixtures": 1,
- "evaluated": 7,
- "picks": [],
+ "fixtures": 12,
+ "evaluated": 77,
+ "picks": [
+  {
+   "id": "X1",
+   "type": "explore",
+   "legs": [
+    {
+     "event_id": "401885015",
+     "league": "D2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "home": "1. FC Nürnberg",
+     "away": "VfL Osnabruck",
+     "fd_home": "Nurnberg",
+     "fd_away": "Osnabruck",
+     "market": "ou",
+     "sel": "U",
+     "line": 3.5,
+     "odds": 1.556,
+     "p_model": 0.6791,
+     "p_market": 0.6125,
+     "p_final": 0.6262,
+     "ev": -0.1489,
+     "edge_pre_tax": -0.0259,
+     "lambda": [
+      1.789,
+      1.069
+     ],
+     "label": "Poniżej 3.5 gola",
+     "reject": [
+      "EV -14.9% < 4%"
+     ]
+    }
+   ],
+   "odds": 1.556,
+   "p": 0.6262,
+   "ev": -0.1489,
+   "stake": 1.0,
+   "kelly_raw": 0.0
+  }
+ ],
  "unmapped": [],
  "near_misses": [
   {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
+   "event_id": "401874996",
+   "league": "I1",
+   "kickoff": "2026-12-18T19:45:00+00:00",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "fd_home": "Lecce",
+   "fd_away": "Inter",
    "market": "1x2",
    "sel": "A",
    "line": null,
-   "odds": 2.1,
-   "p_model": 0.3657,
-   "p_market": 0.4555,
-   "p_final": 0.4555,
-   "ev": -0.167,
-   "edge_pre_tax": -0.0434,
+   "odds": 1.263,
+   "p_model": 0.7337,
+   "p_market": 0.7709,
+   "p_final": 0.7709,
+   "ev": -0.1466,
+   "edge_pre_tax": -0.0262,
    "lambda": [
-    1.268,
-    1.295
+    0.956,
+    2.674
    ],
-   "label": "2 — wygrana Salford City",
+   "label": "2 — wygrana Internazionale",
    "reject": [
-    "EV -16.7% < 4%"
+    "EV -14.7% < 4%",
+    "kurs poza zakresem"
    ]
   },
   {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
-   "market": "ou",
-   "sel": "O",
-   "line": 2.5,
-   "odds": 1.714,
-   "p_model": 0.472,
-   "p_market": 0.5495,
-   "p_final": 0.5495,
-   "ev": -0.1779,
-   "edge_pre_tax": -0.058,
-   "lambda": [
-    1.268,
-    1.295
-   ],
-   "label": "Powyżej 2.5 gola",
-   "reject": [
-    "EV -17.8% < 4%"
-   ]
-  },
-  {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
-   "market": "ah",
-   "sel": "H",
-   "line": 0.5,
-   "odds": 1.69,
-   "p_model": 0.6343,
-   "p_market": 0.5542,
-   "p_final": 0.5542,
-   "ev": -0.1827,
-   "edge_pre_tax": -0.0636,
-   "lambda": [
-    1.268,
-    1.295
-   ],
-   "label": "Handicap Crewe Alexandra +0.5",
-   "reject": [
-    "EV -18.3% < 4%"
-   ]
-  },
-  {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
-   "market": "1x2",
-   "sel": "H",
-   "line": null,
-   "odds": 3.1,
-   "p_model": 0.353,
-   "p_market": 0.3015,
-   "p_final": 0.3015,
-   "ev": -0.1887,
-   "edge_pre_tax": -0.0654,
-   "lambda": [
-    1.268,
-    1.295
-   ],
-   "label": "1 — wygrana Crewe Alexandra",
-   "reject": [
-    "EV -18.9% < 4%"
-   ]
-  },
-  {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
+   "event_id": "401885015",
+   "league": "D2",
+   "kickoff": "2026-12-18T17:30:00+00:00",
+   "home": "1. FC Nürnberg",
+   "away": "VfL Osnabruck",
+   "fd_home": "Nurnberg",
+   "fd_away": "Osnabruck",
    "market": "ou",
    "sel": "U",
-   "line": 2.5,
-   "odds": 2.05,
-   "p_model": 0.528,
-   "p_market": 0.4505,
-   "p_final": 0.4505,
-   "ev": -0.1956,
-   "edge_pre_tax": -0.0765,
+   "line": 3.5,
+   "odds": 1.556,
+   "p_model": 0.6791,
+   "p_market": 0.6125,
+   "p_final": 0.6262,
+   "ev": -0.1489,
+   "edge_pre_tax": -0.0259,
    "lambda": [
-    1.268,
-    1.295
+    1.789,
+    1.069
    ],
-   "label": "Poniżej 2.5 gola",
+   "label": "Poniżej 3.5 gola",
    "reject": [
-    "EV -19.6% < 4%"
+    "EV -14.9% < 4%"
    ]
   },
   {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
+   "event_id": "401884700",
+   "league": "D1",
+   "kickoff": "2026-12-18T19:30:00+00:00",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "fd_home": "Bayern Munich",
+   "fd_away": "Werder Bremen",
    "market": "1x2",
-   "sel": "D",
+   "sel": "H",
    "line": null,
-   "odds": 3.8,
-   "p_model": 0.2813,
-   "p_market": 0.243,
-   "p_final": 0.243,
-   "ev": -0.1995,
-   "edge_pre_tax": -0.0767,
+   "odds": 1.323,
+   "p_model": 0.7958,
+   "p_market": 0.7334,
+   "p_final": 0.7336,
+   "ev": -0.1504,
+   "edge_pre_tax": -0.0298,
    "lambda": [
-    1.268,
-    1.295
+    3.15,
+    0.973
    ],
-   "label": "X — remis",
+   "label": "1 — wygrana Bayern Munich",
    "reject": [
-    "EV -20.0% < 4%",
-    "za małe prawdopodobieństwo"
+    "EV -15.0% < 4%"
    ]
   },
   {
-   "event_id": "401881214",
-   "league": "E3",
-   "kickoff": "2026-12-17T20:00:00+00:00",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "fd_home": "Crewe",
-   "fd_away": "Salford",
-   "market": "ah",
+   "event_id": "401888219",
+   "league": "T1",
+   "kickoff": "2026-12-18T17:00:00+00:00",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "fd_home": "Kasimpasa",
+   "fd_away": "Fenerbahce",
+   "market": "1x2",
    "sel": "A",
-   "line": -0.5,
-   "odds": 2.05,
-   "p_model": 0.3657,
-   "p_market": 0.4458,
-   "p_final": 0.4458,
-   "ev": -0.204,
-   "edge_pre_tax": -0.086,
+   "line": null,
+   "odds": 1.425,
+   "p_model": 0.5221,
+   "p_market": 0.6837,
+   "p_final": 0.6808,
+   "ev": -0.151,
+   "edge_pre_tax": -0.0295,
    "lambda": [
-    1.268,
-    1.295
+    1.22,
+    1.881
    ],
-   "label": "Handicap Salford City -0.5",
+   "label": "2 — wygrana Fenerbahce",
    "reject": [
-    "EV -20.4% < 4%"
+    "EV -15.1% < 4%",
+    "model zbyt mocno odbiega od rynku (podejrzenie braku informacji)"
+   ]
+  },
+  {
+   "event_id": "401875503",
+   "league": "N1",
+   "kickoff": "2026-12-18T19:00:00+00:00",
+   "home": "Telstar",
+   "away": "Willem II",
+   "fd_home": "Telstar",
+   "fd_away": "Willem II",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.625,
+   "p_model": 0.5861,
+   "p_market": 0.5966,
+   "p_final": 0.5964,
+   "ev": -0.1537,
+   "edge_pre_tax": -0.0308,
+   "lambda": [
+    1.919,
+    0.983
+   ],
+   "label": "1 — wygrana Telstar",
+   "reject": [
+    "EV -15.4% < 4%"
+   ]
+  },
+  {
+   "event_id": "401888219",
+   "league": "T1",
+   "kickoff": "2026-12-18T17:00:00+00:00",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "fd_home": "Kasimpasa",
+   "fd_away": "Fenerbahce",
+   "market": "ou",
+   "sel": "U",
+   "line": 3.5,
+   "odds": 1.588,
+   "p_model": 0.6246,
+   "p_market": 0.5962,
+   "p_final": 0.6098,
+   "ev": -0.1541,
+   "edge_pre_tax": -0.0316,
+   "lambda": [
+    1.22,
+    1.881
+   ],
+   "label": "Poniżej 3.5 gola",
+   "reject": [
+    "EV -15.4% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880078",
+   "league": "E1",
+   "kickoff": "2026-12-18T20:00:00+00:00",
+   "home": "West Bromwich Albion",
+   "away": "Sheffield United",
+   "fd_home": "West Brom",
+   "fd_away": "Sheffield United",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 2.15,
+   "p_model": 0.464,
+   "p_market": 0.4515,
+   "p_final": 0.4515,
+   "ev": -0.155,
+   "edge_pre_tax": -0.0294,
+   "lambda": [
+    1.468,
+    1.034
+   ],
+   "label": "1 — wygrana West Bromwich Albion",
+   "reject": [
+    "EV -15.5% < 4%"
+   ]
+  },
+  {
+   "event_id": "401885015",
+   "league": "D2",
+   "kickoff": "2026-12-18T17:30:00+00:00",
+   "home": "1. FC Nürnberg",
+   "away": "VfL Osnabruck",
+   "fd_home": "Nurnberg",
+   "fd_away": "Osnabruck",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.833,
+   "p_model": 0.5359,
+   "p_market": 0.5275,
+   "p_final": 0.5276,
+   "ev": -0.1566,
+   "edge_pre_tax": -0.0328,
+   "lambda": [
+    1.789,
+    1.069
+   ],
+   "label": "1 — wygrana 1. FC Nürnberg",
+   "reject": [
+    "EV -15.7% < 4%"
+   ]
+  },
+  {
+   "event_id": "401885012",
+   "league": "D2",
+   "kickoff": "2026-12-18T17:30:00+00:00",
+   "home": "Energie Cottbus",
+   "away": "Holstein Kiel",
+   "fd_home": "Cottbus",
+   "fd_away": "Holstein Kiel",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 1.87,
+   "p_model": 0.4478,
+   "p_market": 0.5168,
+   "p_final": 0.5163,
+   "ev": -0.1585,
+   "edge_pre_tax": -0.0348,
+   "lambda": [
+    1.444,
+    1.77
+   ],
+   "label": "2 — wygrana Holstein Kiel",
+   "reject": [
+    "EV -15.8% < 4%"
+   ]
+  },
+  {
+   "event_id": "401899484",
+   "league": "I2",
+   "kickoff": "2026-12-18T19:30:00+00:00",
+   "home": "Hellas Verona",
+   "away": "Cremonese",
+   "fd_home": "Verona",
+   "fd_away": "Cremonese",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.952,
+   "p_model": 0.4863,
+   "p_market": 0.494,
+   "p_final": 0.494,
+   "ev": -0.1596,
+   "edge_pre_tax": -0.0356,
+   "lambda": [
+    1.621,
+    1.106
+   ],
+   "label": "1 — wygrana Hellas Verona",
+   "reject": [
+    "EV -16.0% < 4%"
    ]
   }
  ],
