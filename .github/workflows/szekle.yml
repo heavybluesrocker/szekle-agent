@@ -1,19 +1,13 @@
 name: SZEKLE agent
 
-# Cron w GitHub Actions jest w UTC, a GitHub potrafi opóźniać zaplanowane przebiegi o wiele godzin
-# (szczególnie o pełnych godzinach). Dlatego kilka przebiegów porannych o nietypowych minutach:
-# pierwszy, który ruszy, robi pełny cykl (z researchem Claude), kolejne tylko rozliczają.
-#   poranne: 05:17, 06:41, 07:53, 09:07, 11:19 UTC  (06:17–12:19 w Polsce zimą)
-#   nocne rozliczenia: 22:47 i 02:13 UTC
+# GitHub opóźnia zaplanowane przebiegi tego repo o ok. 3-7 godzin (pomiar z 18.12.2026), więc
+# o tym, co robi przebieg, decyduje godzina faktycznego startu w Polsce, a nie wpis crona:
+#   od 06:00       -> pierwszy przebieg dnia robi pełny cykl, kolejne tylko rozliczają
+#   00:00-05:59    -> samo rozliczenie
 on:
   schedule:
-    - cron: "17 5 * * *"
-    - cron: "41 6 * * *"
-    - cron: "53 7 * * *"
-    - cron: "7 9 * * *"
-    - cron: "19 11 * * *"
-    - cron: "47 22 * * *"
-    - cron: "13 2 * * *"
+    - cron: "37 20-23 * * *"
+    - cron: "37 0-10 * * *"
   workflow_dispatch:
     inputs:
       command:
@@ -63,7 +57,7 @@ jobs:
             echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ] && [ -f .github/trigger ]; then
             echo "c=$(head -n1 .github/trigger | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "47 22 * * *" ] || [ "${{ github.event.schedule }}" = "13 2 * * *" ]; then
+          elif [ "$((10#$(date +%H)))" -lt 6 ]; then
             echo "c=settle" >> "$GITHUB_OUTPUT"
           else
             echo "c=morning" >> "$GITHUB_OUTPUT"
@@ -132,7 +126,8 @@ jobs:
           git config user.name "szekle-agent"
           git config user.email "szekle-agent@users.noreply.github.com"
           git add -A
-          if git diff --cached --quiet; then
+          # sam nowy znacznik czasu w raporcie nie jest powodem do commita
+          if git diff --cached --quiet -- . ':!STATUS.md' ':!report.html'; then
             echo "Brak zmian stanu."
             exit 0
           fi
