@@ -91,7 +91,8 @@ DEFAULT_CONFIG = {
         "rules.acca_min_leg_edge": [0.0, 0.10], "rules.acca_min_leg_prob": [0.25, 0.70],
         "rules.acca_max_stake_pct": [0.0, 0.05], "rules.acca_max_legs": [2, 4],
         "blend.1x2": [0.0, 0.8], "blend.ou": [0.0, 0.8], "blend.ah": [0.0, 0.8],
-        "rules.explore_stake_pct": [0.0, 0.02], "rules.explore_min_edge": [-0.08, 0.0],
+        # decyzja użytkownika (18.12.2026): zakłady eksploracyjne mają zostać — automat ich nie wyłączy
+        "rules.explore_stake_pct": [0.01, 0.02], "rules.explore_min_edge": [-0.08, -0.03],
         "model.half_life_days": [60, 720], "model.shrink_k": [0.0, 10.0], "model.xg_weight": [0.0, 1.0], "model.dc_rho": [-0.15, 0.05],
     },
 }
