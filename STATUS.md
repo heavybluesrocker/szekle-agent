@@ -1,20 +1,20 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-18 19:09 (czas PL) · algorytm v6_
+_Aktualizacja: 2026-12-19 00:53 (czas PL) · algorytm v6_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.92 SZ** | 99.92 | 1.00 | +0.92 | +46.0% | 2W/0L/0V | 0.36 | -1.8% |
+| **99.92 SZ** | 99.92 | 0.00 | -0.08 | -2.7% | 2W/1L/0V | 0.36 | -1.8% |
 
 ## Dzisiejsza selekcja (2026-12-18)
 
-Mecze w oknie: 18 · ocenione selekcje: 126 · propozycje: 1
+Mecze w oknie: 12 · ocenione selekcje: 77 · propozycje: 1
 
 ## Zakłady (ostatnie 30)
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0003 | eksploracyjny | 1. FC Nürnberg – VfL Osnabruck: **Poniżej 3.5 gola** @1.556 | 1.556 | 0.63 | -14.9% | 1.00 |  |
+| ❌ | B0003 | eksploracyjny | 1. FC Nürnberg – VfL Osnabruck: **Poniżej 3.5 gola** @1.556 (2:2) | 1.556 | 0.63 | -14.9% | 1.00 | -1.00 |
 | ✅ | B0002 | eksploracyjny | Atromitos – AEK Athens: **2 — wygrana AEK Athens** @1.476 (0:3) | 1.476 | 0.66 | -14.7% | 1.00 | +0.29 |
 | ✅ | B0001 | eksploracyjny | Hull City – Tottenham Hotspur: **Poniżej 2.5 gola** @1.87 (2:0) | 1.87 | 0.57 | -7.2% | 1.00 | +0.63 |
 

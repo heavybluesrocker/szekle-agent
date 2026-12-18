@@ -20,3 +20,14 @@
 **Stan po rozliczeniu:** saldo 100.92 SZ, zysk +0.92 SZ, ROI +46.0%, bilans 2W/0L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-19 00:53
+
+### B0003 — ❌ PRZEGRANA (explore, algorytm v6)
+- ✘ 1. FC Nürnberg – VfL Osnabruck **2:2** · Poniżej 3.5 gola @1.556 · p_model 0.68 / p_rynek 0.61 / p_final 0.63
+- Stawka 1.0 SZ (podatek 0.12), wypłata 0.0 SZ, wynik **-1.00 SZ**. EV przed meczem -14.9%.
+- Diagnoza: Porażka mimo wysokiego p=0.63 — prawdopodobieństwo takiego wyniku wynosiło 37%; jedna obserwacja to szum, ale wpis trafia do kontroli kalibracji.
+
+**Stan po rozliczeniu:** saldo 99.92 SZ, zysk -0.08 SZ, ROI -2.7%, bilans 2W/1L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
