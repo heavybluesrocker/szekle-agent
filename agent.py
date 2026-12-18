@@ -4,6 +4,7 @@ SZEKLE — autonomiczny agent bukmacherski operujący wirtualną walutą (szekle
 
 Źródła danych (bez kluczy API):
   * football-data.co.uk  — historia wyników, xG i kursów (otwarcia + zamknięcia) z 18 lig europejskich
+                           + 11 lig dodatkowych (tylko wyniki i kursy zamknięcia 1X2)
   * ESPN public API      — codzienny terminarz, bieżące kursy (DraftKings: 1X2, O/U, handicap), wyniki
 
 Komendy:
@@ -49,6 +50,18 @@ LEAGUES = {
     "N1": ("ned.1", "Eredivisie"), "B1": ("bel.1", "Jupiler Pro League"), "P1": ("por.1", "Liga Portugal"),
     "T1": ("tur.1", "Süper Lig"), "G1": ("gre.1", "Super League Greece"),
 }
+# Ligi dodatkowe (football-data /new/*.csv): bez xG, bez kursów otwarcia i bez kursów na gole.
+# Waga modelu = 0 (decydują same kursy), dopóki obserwacje na żywo nie pokażą, że model tam pomaga.
+EXTRA_LEAGUES = {
+    "ARG": ("arg.1", "Liga Profesional (Argentyna)"), "AUT": ("aut.1", "Bundesliga (Austria)"),
+    "BRA": ("bra.1", "Série A (Brazylia)"), "CHN": ("chn.1", "Super League (Chiny)"),
+    "DNK": ("den.1", "Superliga (Dania)"), "JPN": ("jpn.1", "J1 League (Japonia)"),
+    "MEX": ("mex.1", "Liga MX (Meksyk)"), "NOR": ("nor.1", "Eliteserien (Norwegia)"),
+    "RUS": ("rus.1", "Premier Liga (Rosja)"), "SWE": ("swe.1", "Allsvenskan (Szwecja)"),
+    "USA": ("usa.1", "MLS (USA)"),
+}
+LEAGUES.update(EXTRA_LEAGUES)
+EXTRA_MIN_MATCHES = 75      # od tylu meczów z obserwacjami O/U liga(i) dodatkowa może dostać wagę modelu
 
 DEFAULT_CONFIG = {
     "version": 1,
@@ -217,7 +230,7 @@ def apply_changes(cfg, led, changes, source):
     for key, new, reason in changes:
         if key.startswith("league_weight."):
             lg = key.split(".", 1)[1]
-            old = cfg["league_weight"].get(lg, 1.0)
+            old = cfg["league_weight"].get(lg, 0.0 if lg in EXTRA_LEAGUES else 1.0)
             new = round(float(new), 3)
             if abs(old - new) < 1e-9:
                 continue
@@ -342,6 +355,56 @@ def fd_file(code, season, max_age_h):
     return path
 
 
+def fd_extra_file(code, max_age_h):
+    path = os.path.join(CACHE, f"fd_extra_{code}.csv")
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < max_age_h * 3600:
+        return path
+    try:
+        data = http_get(f"https://www.football-data.co.uk/new/{code}.csv")
+        if b"Home" not in data[:500] or b"HG" not in data[:500]:
+            raise ValueError("nieoczekiwany format")
+        with open(path, "wb") as f:
+            f.write(data)
+    except Exception as e:
+        log(f"  ! football-data new/{code}: {e}")
+        if not os.path.exists(path):
+            return None
+    return path
+
+
+def load_extra(code, refresh_current=True):
+    """Liga dodatkowa: jeden plik ze wszystkimi sezonami; bierzemy ostatnie 3 lata.
+    o1x2/oou = None, więc te mecze nie wchodzą do backtestu i nie zmieniają wag lig głównych."""
+    p = fd_extra_file(code, 12 if refresh_current else 24 * 400)
+    if not p:
+        return []
+    text = open(p, "rb").read().decode("utf-8-sig", errors="replace")
+    since = local_today() - dt.timedelta(days=3 * 365)
+    rows = []
+    for r in csv.DictReader(io.StringIO(text)):
+        d = _date(r.get("Date") or "")
+        if not d or d < since or not r.get("Home") or not r.get("Away"):
+            continue
+        hg, ag = _f(r, "HG"), _f(r, "AG")
+        if hg is None or ag is None:
+            continue
+        rows.append({
+            "league": code, "season": (r.get("Season") or "").strip(), "date": d,
+            "home": r["Home"].strip(), "away": r["Away"].strip(), "hg": int(hg), "ag": int(ag),
+            "hxg": None, "axg": None, "o1x2": None, "oou": None, "cou": None,
+            "c1x2": _first(r, [("BFECH", "BFECD", "BFECA"), ("PSCH", "PSCD", "PSCA"),
+                               ("AvgCH", "AvgCD", "AvgCA"), ("B365CH", "B365CD", "B365CA")]),
+        })
+    # sezony bywają kalendarzowe: najnowszy w pliku = bieżący, dalej kolejno wstecz
+    last = {}
+    for m in rows:
+        last[m["season"]] = max(last.get(m["season"], m["date"]), m["date"])
+    codes = dict(zip(sorted(last, key=last.get, reverse=True), season_codes()))
+    for m in rows:
+        m["season"] = codes.get(m["season"], "old")
+    return rows
+
+
 def _f(row, key):
     v = row.get(key)
     if v in (None, ""):
@@ -377,6 +440,9 @@ def load_history(refresh_current=True):
     seasons = season_codes()
     rows = []
     for code in LEAGUES:
+        if code in EXTRA_LEAGUES:
+            rows += load_extra(code, refresh_current)
+            continue
         for i, s in enumerate(seasons):
             p = fd_file(code, s, 12 if (i == 0 and refresh_current) else 24 * 400)
             if not p:
@@ -655,6 +721,8 @@ def sync_aliases(hist, code, aliases):
             if len(cands) == 1 or sc >= 0.9:
                 aliases.setdefault(code, {})
                 for en, fn in ((ev["home"], best["home"]), (ev["away"], best["away"])):
+                    if code in EXTRA_LEAGUES and (en in aliases[code] or sc < 0.9):
+                        continue  # aliasy lig dodatkowych są sprawdzone — nie nadpisujemy zgadywaniem
                     if aliases[code].get(en) != fn:
                         aliases[code][en] = fn
                         learned += 1
@@ -679,7 +747,7 @@ def evaluate_fixture(fx, rat, cfg, fh, fa):
     m = cfg["model"]
     lh, la = rat.lambdas(fh, fa)
     S = score_matrix(lh, la, m["dc_rho"], m["max_goals"])
-    lw = cfg["league_weight"].get(fx["league"], 1.0)
+    lw = cfg["league_weight"].get(fx["league"], 0.0 if fx["league"] in EXTRA_LEAGUES else 1.0)
     res = []
     od = fx["odds"]
     markets = []
@@ -739,6 +807,8 @@ def cmd_pick(cfg, led, quiet=False):
     now = now_utc()
     window_end = (local_now() + dt.timedelta(days=1)).replace(hour=7, minute=0, second=0, microsecond=0)
     min_ko = now + dt.timedelta(minutes=cfg["rules"]["min_lead_minutes"])
+    # ligi dodatkowe (Japonia, Chiny) grają rano czasu polskiego, zanim ruszy jutrzejszy cykl
+    window_end_extra = window_end.replace(hour=13)
     days = [local_today(), local_today() + dt.timedelta(days=1)]
     open_events = {l["event_id"] for b in led["bets"] if b["status"] == "open" for l in b["legs"]}
     obs_keys = {(o["event_id"], o["market"], o["sel"]) for o in led["observations"]}
@@ -761,7 +831,8 @@ def cmd_pick(cfg, led, quiet=False):
                     continue
                 seen.add(fx["event_id"])
                 ko = dt.datetime.fromisoformat(fx["kickoff"])
-                if fx["state"] == "pre" and min_ko <= ko <= window_end.astimezone(UTC):
+                if fx["state"] == "pre" and min_ko <= ko <= (
+                        window_end_extra if code in EXTRA_LEAGUES else window_end).astimezone(UTC):
                     fixtures.append(fx)
     log(f"PICK: {len(fixtures)} meczów w oknie do {window_end:%Y-%m-%d %H:%M}")
     ratings = {}
@@ -963,6 +1034,9 @@ def leg_result(leg, ev):
         return None
     if ev["status"] in ("STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_ABANDONED", "STATUS_FORFEIT"):
         return "void"
+    if ev["completed"] and any(x in (ev["status"] or "") for x in ("AET", "PEN")):
+        # zakłady dotyczą 90 minut: dogrywka/karne = remis w 1X2, dla goli i handicapu brak wyniku po 90 min
+        return int(leg["sel"] == "D") if leg["market"] == "1x2" else "void"
     if ev["completed"] and ev["hs"] is not None:
         return outcome(leg["market"], leg["sel"], leg["line"], ev["hs"], ev["as"])
     return None
@@ -1212,6 +1286,7 @@ def cmd_learn(cfg, led, weeks=10, force=False):
     log("LEARN: walk-forward backtest (to potrwa chwilę)...")
     t0 = time.time()
     hist = load_history()
+    hist = [m for m in hist if m["league"] not in EXTRA_LEAGUES]  # bez kursów otwarcia — nie do backtestu
     end = max(m["date"] for m in hist)
     cutoffs = [end - dt.timedelta(days=7 * (weeks - i)) for i in range(weeks)]
     by_lg = {}
@@ -1265,7 +1340,8 @@ def cmd_learn(cfg, led, weeks=10, force=False):
     blo = {w: ll_blend(rows_ou, w, "pmo", "pko", "yo") for w in ws} if rows_ou else {0.3: 0}
     wo = min(blo, key=blo.get)
     # obserwacje live (zakłady-cienie) — jeśli dość danych, łączymy z backtestem (waga x2)
-    live = [o for o in led["observations"] if o.get("status") == "settled" and o["market"] in ("1x2", "ou")]
+    live = [o for o in led["observations"] if o.get("status") == "settled" and o["market"] in ("1x2", "ou")
+            and o["league"] not in EXTRA_LEAGUES]
     live_note = ""
     def live_opt(mk):
         L = [o for o in live if o["market"] == mk]
@@ -1300,6 +1376,17 @@ def cmd_learn(cfg, led, weeks=10, force=False):
         imp = float(np.mean([logloss(r["pk"], r["y"]) for r in R])) - blL[wL]
         lg_report[lg] = {"n": len(R), "improvement": round(imp, 4), "w_opt": wL, "w_shrunk": round(wL_shr, 3)}
         lw[lg] = round(min(2.0, wL_shr / max(w1, 0.05)), 2)
+    # ligi dodatkowe — tylko obserwacje O/U na żywo, łącznie; mocne ściąganie do zera (200 "pustych" meczów)
+    ex = [o for o in led["observations"] if o.get("status") == "settled" and o["market"] == "ou"
+          and o["league"] in EXTRA_LEAGUES and o["sel"] == "O"]
+    extra_rep = {"n": len(ex), "min_n": EXTRA_MIN_MATCHES, "w_opt": None, "weight": 0.0}
+    if len(ex) >= EXTRA_MIN_MATCHES:
+        exr = [{"pm": [o["p_model"], 1 - o["p_model"]], "pk": [o["p_market"], 1 - o["p_market"]],
+                "y": 0 if o["result"] == 1 else 1} for o in ex]
+        blx = {w: ll_blend(exr, w) for w in ws}
+        wx = min(blx, key=blx.get)
+        wt = round(min(1.0, len(ex) * wx / (len(ex) + 200) / max(wo, 0.05)), 2)
+        extra_rep.update({"w_opt": wx, "weight": wt, "improvement": round(blx[0.0] - blx[wx], 4)})
     # symulacja ROI reguł zakładu na kursach przedmeczowych po podatku
     fees = cfg["fees"]
     r = cfg["rules"]
@@ -1345,6 +1432,10 @@ def cmd_learn(cfg, led, weeks=10, force=False):
     for lg, v in lw.items():
         changes.append((f"league_weight.{lg}", v, f"backtest ligi {lg}: optymalna waga modelu {lg_report[lg]['w_opt']:.2f} "
                                                   f"(n={lg_report[lg]['n']}, Δlog-loss {lg_report[lg]['improvement']:+.4f})"))
+    if len(ex) >= EXTRA_MIN_MATCHES:
+        for lg in EXTRA_LEAGUES:
+            changes.append((f"league_weight.{lg}", extra_rep["weight"],
+                            f"ligi dodatkowe: optymalna waga modelu O/U {extra_rep['w_opt']:.2f} z {len(ex)} meczów na żywo"))
     ok = [(t, v) for t, v in roi_tab.items() if v["n"] >= 40 and v["roi"] is not None]
     if ok:
         best_thr = max(ok, key=lambda tv: tv[1]["roi"])
@@ -1360,7 +1451,7 @@ def cmd_learn(cfg, led, weeks=10, force=False):
     rep = {"date": today, "secs": round(time.time() - t0, 1), "n_test": n, "grid_logloss": {f"{k[0]}d/xg{k[1]}/k{k[2]}": round(v, 4) for k, v in scores.items()},
            "best": {"half_life": best_k[0], "xg_weight": best_k[1], "shrink_k": best_k[2]}, "logloss_market": round(ll_mkt, 4),
            "logloss_model": round(scores[best_k], 4), "logloss_blend": round(bl[w1], 4) if w1 in bl else None,
-           "blend_opt_1x2": w1, "blend_opt_ou": wo, "league": lg_report, "roi_by_threshold": {str(k): v for k, v in roi_tab.items()},
+           "blend_opt_1x2": w1, "blend_opt_ou": wo, "league": lg_report, "extra_leagues": extra_rep, "roi_by_threshold": {str(k): v for k, v in roi_tab.items()},
            "applied": applied, "breakeven_factor": round(breakeven_odds_factor(fees), 4)}
     save_json(LEARN_PATH, rep)
     led.setdefault("learned_dates", []).append(today)

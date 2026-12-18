@@ -1,6 +1,6 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-18 17:50 (czas PL) · algorytm v6_
+_Aktualizacja: 2026-12-18 19:09 (czas PL) · algorytm v6_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ _Aktualizacja: 2026-12-18 17:50 (czas PL) · algorytm v6_
 
 ## Dzisiejsza selekcja (2026-12-18)
 
-Mecze w oknie: 12 · ocenione selekcje: 77 · propozycje: 1
+Mecze w oknie: 18 · ocenione selekcje: 126 · propozycje: 1
 
 ## Zakłady (ostatnie 30)
 
