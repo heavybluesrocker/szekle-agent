@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-19 06:41 (czas PL) · algorytm v7_
+_Aktualizacja: 2026-12-19 13:42 (czas PL) · algorytm v7_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **99.92 SZ** | 98.92 | 1.00 | -0.08 | -2.7% | 2W/1L/0V | 0.48 | -1.8% |
+| **99.92 SZ** | 98.92 | 1.00 | -0.08 | -2.7% | 2W/1L/0V | 0.48 | -0.7% |
 
 ## Dzisiejsza selekcja (2026-12-19)
 
