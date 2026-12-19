@@ -31,3 +31,14 @@
 **Stan po rozliczeniu:** saldo 99.92 SZ, zysk -0.08 SZ, ROI -2.7%, bilans 2W/1L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-20 00:28
+
+### B0004 — ✅ WYGRANA (explore, algorytm v7)
+- ✔ Liverpool – Tottenham Hotspur **2:1** · Poniżej 3.5 gola @1.571 · p_model 0.75 / p_rynek 0.61 / p_final 0.68
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.37 SZ, wynik **+0.37 SZ**. EV przed meczem -6.6%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 100.29 SZ, zysk +0.29 SZ, ROI +7.2%, bilans 3W/1L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).

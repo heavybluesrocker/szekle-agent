@@ -1,5 +1,5 @@
 {
- "bankroll": 98.92,
+ "bankroll": 100.29,
  "start_bankroll": 100.0,
  "peak": 100.92,
  "created": "2026-12-14T11:17:00.069224+00:00",
@@ -150,12 +150,15 @@
      "p_final": 0.6803,
      "label": "Poniżej 3.5 gola",
      "slug": "eng.1",
-     "result": null
+     "result": 1,
+     "score": "2:1",
+     "clv": null
     }
    ],
    "research_note": "X1 (explore) Liverpool–Tottenham, Poniżej 3.5 @1.571, Anfield, sob. 19.12 17:30 GMT: termin potwierdzony, brak informacji o przełożeniu. Liverpool (trener Iraola): poza grą Gravenberch (pięta, nie trenuje z grupą), Bradley, Ekitike, Leoni, Endo; Van Dijk (kolano) poważna wątpliwość, opuścił 3 ostatnie mecze (FPL ok. 25%). Tottenham (De Zerbi): wracają Tonali i van Hecke, brak Adarabioyo (łydka), Williams-Barnetta (zmęczenie) i Savio (mięsień). Kontekst: Liverpool 4. (26 pkt/15), ostatnio 0:0 z L",
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 1.37,
+   "settled_at": "2026-12-19T23:28:49.741927+00:00"
   }
  ],
  "observations": [
@@ -5614,9 +5617,10 @@
    "p_market": 0.4827,
    "p_final": 0.4833,
    "ev": -0.158,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879203",
@@ -5634,9 +5638,10 @@
    "p_market": 0.2493,
    "p_final": 0.2492,
    "ev": -0.1898,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879203",
@@ -5654,9 +5659,10 @@
    "p_market": 0.268,
    "p_final": 0.2676,
    "ev": -0.1877,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879203",
@@ -5674,9 +5680,10 @@
    "p_market": 0.6009,
    "p_final": 0.5888,
    "ev": -0.174,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879203",
@@ -5694,9 +5701,10 @@
    "p_market": 0.3991,
    "p_final": 0.4112,
    "ev": -0.1595,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879203",
@@ -5714,9 +5722,10 @@
    "p_market": 0.4783,
    "p_final": 0.479,
    "ev": -0.203,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879203",
@@ -5734,9 +5743,10 @@
    "p_market": 0.5217,
    "p_final": 0.521,
    "ev": -0.1959,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401878740",
@@ -5754,9 +5764,10 @@
    "p_market": 0.7001,
    "p_final": 0.7004,
    "ev": -0.1421,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401878740",
@@ -5774,9 +5785,10 @@
    "p_market": 0.1817,
    "p_final": 0.1815,
    "ev": -0.214,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401878740",
@@ -5794,9 +5806,10 @@
    "p_market": 0.1182,
    "p_final": 0.1181,
    "ev": -0.2339,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401878740",
@@ -5814,9 +5827,10 @@
    "p_market": 0.3951,
    "p_final": 0.4342,
    "ev": -0.1125,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401878740",
@@ -5834,9 +5848,10 @@
    "p_market": 0.6049,
    "p_final": 0.5658,
    "ev": -0.215,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401878740",
@@ -5854,9 +5869,10 @@
    "p_market": 0.4565,
    "p_final": 0.4571,
    "ev": -0.2036,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401878740",
@@ -5874,9 +5890,10 @@
    "p_market": 0.5435,
    "p_final": 0.5429,
    "ev": -0.1878,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879201",
@@ -5894,9 +5911,10 @@
    "p_market": 0.5187,
    "p_final": 0.5185,
    "ev": -0.1548,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879201",
@@ -5914,9 +5932,10 @@
    "p_market": 0.2647,
    "p_final": 0.265,
    "ev": -0.1841,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879201",
@@ -5934,9 +5953,10 @@
    "p_market": 0.2165,
    "p_final": 0.2165,
    "ev": -0.1934,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879201",
@@ -5954,9 +5974,10 @@
    "p_market": 0.4715,
    "p_final": 0.4178,
    "ev": -0.2721,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879201",
@@ -5974,9 +5995,10 @@
    "p_market": 0.5285,
    "p_final": 0.5822,
    "ev": -0.0859,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879201",
@@ -5994,9 +6016,10 @@
    "p_market": 0.5165,
    "p_final": 0.5163,
    "ev": -0.1894,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879201",
@@ -6014,9 +6037,10 @@
    "p_market": 0.4835,
    "p_final": 0.4837,
    "ev": -0.1952,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879199",
@@ -6034,9 +6058,10 @@
    "p_market": 0.8124,
    "p_final": 0.8105,
    "ev": -0.1396,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879199",
@@ -6054,9 +6079,10 @@
    "p_market": 0.1205,
    "p_final": 0.1215,
    "ev": -0.2645,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879199",
@@ -6074,9 +6100,10 @@
    "p_market": 0.0671,
    "p_final": 0.068,
    "ev": -0.2949,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879199",
@@ -6094,9 +6121,10 @@
    "p_market": 0.4496,
    "p_final": 0.3751,
    "ev": -0.3141,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879199",
@@ -6114,9 +6142,10 @@
    "p_market": 0.5504,
    "p_final": 0.6249,
    "ev": -0.0509,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879199",
@@ -6134,9 +6163,10 @@
    "p_market": 0.5962,
    "p_final": 0.594,
    "ev": -0.1759,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879199",
@@ -6154,9 +6184,10 @@
    "p_market": 0.4038,
    "p_final": 0.406,
    "ev": -0.2051,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879200",
@@ -6174,9 +6205,10 @@
    "p_market": 0.5084,
    "p_final": 0.5085,
    "ev": -0.1539,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879200",
@@ -6194,9 +6226,10 @@
    "p_market": 0.2509,
    "p_final": 0.251,
    "ev": -0.184,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879200",
@@ -6214,9 +6247,10 @@
    "p_market": 0.2408,
    "p_final": 0.2405,
    "ev": -0.1868,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879200",
@@ -6234,9 +6268,10 @@
    "p_market": 0.3872,
    "p_final": 0.3197,
    "ev": -0.3326,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401879200",
@@ -6254,9 +6289,10 @@
    "p_market": 0.6128,
    "p_final": 0.6803,
    "ev": -0.0661,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879200",
@@ -6274,9 +6310,10 @@
    "p_market": 0.5055,
    "p_final": 0.5057,
    "ev": -0.1916,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 1
   },
   {
    "event_id": "401879200",
@@ -6294,9 +6331,10 @@
    "p_market": 0.4945,
    "p_final": 0.4943,
    "ev": -0.1943,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.1"
+   "slug": "eng.1",
+   "result": 0
   },
   {
    "event_id": "401880088",
@@ -6314,9 +6352,10 @@
    "p_market": 0.3427,
    "p_final": 0.3427,
    "ev": -0.1664,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880088",
@@ -6334,9 +6373,10 @@
    "p_market": 0.2717,
    "p_final": 0.2717,
    "ev": -0.1751,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880088",
@@ -6354,9 +6394,10 @@
    "p_market": 0.3856,
    "p_final": 0.3856,
    "ev": -0.1619,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880088",
@@ -6374,9 +6415,10 @@
    "p_market": 0.5285,
    "p_final": 0.5285,
    "ev": -0.1702,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880088",
@@ -6394,9 +6436,10 @@
    "p_market": 0.4715,
    "p_final": 0.4715,
    "ev": -0.1785,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880088",
@@ -6414,9 +6457,10 @@
    "p_market": 0.6162,
    "p_final": 0.6162,
    "ev": -0.1706,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880088",
@@ -6434,9 +6478,10 @@
    "p_market": 0.3838,
    "p_final": 0.3838,
    "ev": -0.2153,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880087",
@@ -6454,9 +6499,10 @@
    "p_market": 0.355,
    "p_final": 0.355,
    "ev": -0.1671,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880087",
@@ -6474,9 +6520,10 @@
    "p_market": 0.2521,
    "p_final": 0.2521,
    "ev": -0.1803,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880087",
@@ -6494,9 +6541,10 @@
    "p_market": 0.3929,
    "p_final": 0.3929,
    "ev": -0.163,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880087",
@@ -6514,9 +6562,10 @@
    "p_market": 0.4209,
    "p_final": 0.4209,
    "ev": -0.1939,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880087",
@@ -6534,9 +6583,10 @@
    "p_market": 0.5791,
    "p_final": 0.5791,
    "ev": -0.1682,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880087",
@@ -6554,9 +6604,10 @@
    "p_market": 0.6083,
    "p_final": 0.6083,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880087",
@@ -6574,9 +6625,10 @@
    "p_market": 0.3917,
    "p_final": 0.3917,
    "ev": -0.2161,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880083",
@@ -6594,9 +6646,10 @@
    "p_market": 0.5302,
    "p_final": 0.5302,
    "ev": -0.1524,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880083",
@@ -6614,9 +6667,10 @@
    "p_market": 0.2472,
    "p_final": 0.2472,
    "ev": -0.1855,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880083",
@@ -6634,9 +6688,10 @@
    "p_market": 0.2226,
    "p_final": 0.2226,
    "ev": -0.1898,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880083",
@@ -6654,9 +6709,10 @@
    "p_market": 0.5447,
    "p_final": 0.5447,
    "ev": -0.1727,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880083",
@@ -6674,9 +6730,10 @@
    "p_market": 0.4553,
    "p_final": 0.4553,
    "ev": -0.187,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880083",
@@ -6694,9 +6751,10 @@
    "p_market": 0.5276,
    "p_final": 0.5276,
    "ev": -0.1858,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880083",
@@ -6714,9 +6772,10 @@
    "p_market": 0.4724,
    "p_final": 0.4724,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880080",
@@ -6734,9 +6793,10 @@
    "p_market": 0.6282,
    "p_final": 0.6282,
    "ev": -0.1462,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880080",
@@ -6754,9 +6814,10 @@
    "p_market": 0.2055,
    "p_final": 0.2055,
    "ev": -0.1991,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880080",
@@ -6774,9 +6835,10 @@
    "p_market": 0.1664,
    "p_final": 0.1664,
    "ev": -0.208,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880080",
@@ -6794,9 +6856,10 @@
    "p_market": 0.5966,
    "p_final": 0.5966,
    "ev": -0.1631,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880080",
@@ -6814,9 +6877,10 @@
    "p_market": 0.4034,
    "p_final": 0.4034,
    "ev": -0.1928,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880080",
@@ -6834,9 +6898,10 @@
    "p_market": 0.3917,
    "p_final": 0.3917,
    "ev": -0.2161,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880080",
@@ -6854,9 +6919,10 @@
    "p_market": 0.6083,
    "p_final": 0.6083,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880079",
@@ -6874,9 +6940,10 @@
    "p_market": 0.4001,
    "p_final": 0.4001,
    "ev": -0.1648,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880079",
@@ -6894,9 +6961,10 @@
    "p_market": 0.2656,
    "p_final": 0.2656,
    "ev": -0.1821,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880079",
@@ -6914,9 +6982,10 @@
    "p_market": 0.3343,
    "p_final": 0.3343,
    "ev": -0.1726,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880079",
@@ -6934,9 +7003,10 @@
    "p_market": 0.5337,
    "p_final": 0.5337,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880079",
@@ -6954,9 +7024,10 @@
    "p_market": 0.4663,
    "p_final": 0.4663,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880079",
@@ -6974,9 +7045,10 @@
    "p_market": 0.3917,
    "p_final": 0.3917,
    "ev": -0.2161,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880079",
@@ -6994,9 +7066,10 @@
    "p_market": 0.6083,
    "p_final": 0.6083,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880086",
@@ -7014,9 +7087,10 @@
    "p_market": 0.3759,
    "p_final": 0.3759,
    "ev": -0.1667,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880086",
@@ -7034,9 +7108,10 @@
    "p_market": 0.27,
    "p_final": 0.27,
    "ev": -0.1803,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880086",
@@ -7054,9 +7129,10 @@
    "p_market": 0.3541,
    "p_final": 0.3541,
    "ev": -0.1692,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880086",
@@ -7074,9 +7150,10 @@
    "p_market": 0.5057,
    "p_final": 0.5057,
    "ev": -0.1757,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880086",
@@ -7094,9 +7171,10 @@
    "p_market": 0.4943,
    "p_final": 0.4943,
    "ev": -0.1775,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880086",
@@ -7114,9 +7192,10 @@
    "p_market": 0.3695,
    "p_final": 0.3695,
    "ev": -0.2288,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880086",
@@ -7134,9 +7213,10 @@
    "p_market": 0.6305,
    "p_final": 0.6305,
    "ev": -0.1732,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880085",
@@ -7154,9 +7234,10 @@
    "p_market": 0.3947,
    "p_final": 0.3947,
    "ev": -0.159,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880085",
@@ -7174,9 +7255,10 @@
    "p_market": 0.2853,
    "p_final": 0.2853,
    "ev": -0.1706,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880085",
@@ -7194,9 +7276,10 @@
    "p_market": 0.3199,
    "p_final": 0.3199,
    "ev": -0.1666,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880085",
@@ -7214,9 +7297,10 @@
    "p_market": 0.4553,
    "p_final": 0.4553,
    "ev": -0.187,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880085",
@@ -7234,9 +7318,10 @@
    "p_market": 0.5447,
    "p_final": 0.5447,
    "ev": -0.1727,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880085",
@@ -7254,9 +7339,10 @@
    "p_market": 0.388,
    "p_final": 0.388,
    "ev": -0.2235,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880085",
@@ -7274,9 +7360,10 @@
    "p_market": 0.612,
    "p_final": 0.612,
    "ev": -0.1762,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880084",
@@ -7294,9 +7381,10 @@
    "p_market": 0.6824,
    "p_final": 0.6824,
    "ev": -0.1436,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880084",
@@ -7314,9 +7402,10 @@
    "p_market": 0.1901,
    "p_final": 0.1901,
    "ev": -0.2098,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880084",
@@ -7334,9 +7423,10 @@
    "p_market": 0.1275,
    "p_final": 0.1275,
    "ev": -0.228,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880084",
@@ -7354,9 +7444,10 @@
    "p_market": 0.5447,
    "p_final": 0.5447,
    "ev": -0.1727,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880084",
@@ -7374,9 +7465,10 @@
    "p_market": 0.4553,
    "p_final": 0.4553,
    "ev": -0.187,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880084",
@@ -7394,9 +7486,10 @@
    "p_market": 0.4217,
    "p_final": 0.4217,
    "ev": -0.2107,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880084",
@@ -7414,9 +7507,10 @@
    "p_market": 0.5783,
    "p_final": 0.5783,
    "ev": -0.1794,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880082",
@@ -7434,9 +7528,10 @@
    "p_market": 0.3075,
    "p_final": 0.3075,
    "ev": -0.1726,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880082",
@@ -7454,9 +7549,10 @@
    "p_market": 0.2631,
    "p_final": 0.2631,
    "ev": -0.1785,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880082",
@@ -7474,9 +7570,10 @@
    "p_market": 0.4294,
    "p_final": 0.4294,
    "ev": -0.1592,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880082",
@@ -7494,9 +7591,10 @@
    "p_market": 0.5447,
    "p_final": 0.5447,
    "ev": -0.1727,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880082",
@@ -7514,9 +7612,10 @@
    "p_market": 0.4553,
    "p_final": 0.4553,
    "ev": -0.187,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880082",
@@ -7534,9 +7633,10 @@
    "p_market": 0.5687,
    "p_final": 0.5687,
    "ev": -0.1831,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880082",
@@ -7554,9 +7654,10 @@
    "p_market": 0.4313,
    "p_final": 0.4313,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880081",
@@ -7574,9 +7675,10 @@
    "p_market": 0.6147,
    "p_final": 0.6147,
    "ev": -0.1472,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880081",
@@ -7594,9 +7696,10 @@
    "p_market": 0.2105,
    "p_final": 0.2105,
    "ev": -0.1976,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880081",
@@ -7614,9 +7717,10 @@
    "p_market": 0.1748,
    "p_final": 0.1748,
    "ev": -0.2055,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880081",
@@ -7634,9 +7738,10 @@
    "p_market": 0.6087,
    "p_final": 0.6087,
    "ev": -0.1643,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880081",
@@ -7654,9 +7759,10 @@
    "p_market": 0.3913,
    "p_final": 0.3913,
    "ev": -0.2002,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880081",
@@ -7674,9 +7780,10 @@
    "p_market": 0.612,
    "p_final": 0.612,
    "ev": -0.1762,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880081",
@@ -7694,9 +7801,10 @@
    "p_market": 0.388,
    "p_final": 0.388,
    "ev": -0.2235,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880077",
@@ -7714,9 +7822,10 @@
    "p_market": 0.4084,
    "p_final": 0.4084,
    "ev": -0.1651,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880077",
@@ -7734,9 +7843,10 @@
    "p_market": 0.2861,
    "p_final": 0.2861,
    "ev": -0.1807,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880077",
@@ -7754,9 +7864,10 @@
    "p_market": 0.3055,
    "p_final": 0.3055,
    "ev": -0.1779,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880077",
@@ -7774,9 +7885,10 @@
    "p_market": 0.4348,
    "p_final": 0.4348,
    "ev": -0.1861,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880077",
@@ -7794,9 +7906,10 @@
    "p_market": 0.5652,
    "p_final": 0.5652,
    "ev": -0.1665,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880077",
@@ -7814,9 +7927,10 @@
    "p_market": 0.4,
    "p_final": 0.4,
    "ev": -0.2169,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 1
   },
   {
    "event_id": "401880077",
@@ -7834,9 +7948,10 @@
    "p_market": 0.6,
    "p_final": 0.6,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.2"
+   "slug": "eng.2",
+   "result": 0
   },
   {
    "event_id": "401880060",
@@ -7854,9 +7969,10 @@
    "p_market": 0.219,
    "p_final": 0.219,
    "ev": -0.2028,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880060",
@@ -7874,9 +7990,10 @@
    "p_market": 0.2247,
    "p_final": 0.2247,
    "ev": -0.2016,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880060",
@@ -7894,9 +8011,10 @@
    "p_market": 0.5563,
    "p_final": 0.5563,
    "ev": -0.1552,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880060",
@@ -7914,9 +8032,10 @@
    "p_market": 0.6162,
    "p_final": 0.6162,
    "ev": -0.1706,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880060",
@@ -7934,9 +8053,10 @@
    "p_market": 0.3838,
    "p_final": 0.3838,
    "ev": -0.2153,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880060",
@@ -7954,9 +8074,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880060",
@@ -7974,9 +8095,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880053",
@@ -7994,9 +8116,10 @@
    "p_market": 0.3088,
    "p_final": 0.3088,
    "ev": -0.1824,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880053",
@@ -8014,9 +8137,10 @@
    "p_market": 0.2555,
    "p_final": 0.2555,
    "ev": -0.1911,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880053",
@@ -8034,9 +8158,10 @@
    "p_market": 0.4357,
    "p_final": 0.4357,
    "ev": -0.1657,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880053",
@@ -8054,9 +8179,10 @@
    "p_market": 0.574,
    "p_final": 0.574,
    "ev": -0.1754,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880053",
@@ -8074,9 +8200,10 @@
    "p_market": 0.426,
    "p_final": 0.426,
    "ev": -0.2027,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880053",
@@ -8094,9 +8221,10 @@
    "p_market": 0.5687,
    "p_final": 0.5687,
    "ev": -0.1831,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880053",
@@ -8114,9 +8242,10 @@
    "p_market": 0.4313,
    "p_final": 0.4313,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880061",
@@ -8134,9 +8263,10 @@
    "p_market": 0.249,
    "p_final": 0.249,
    "ev": -0.1902,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880061",
@@ -8154,9 +8284,10 @@
    "p_market": 0.2562,
    "p_final": 0.2562,
    "ev": -0.189,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880061",
@@ -8174,9 +8305,10 @@
    "p_market": 0.4948,
    "p_final": 0.4948,
    "ev": -0.1582,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880061",
@@ -8194,9 +8326,10 @@
    "p_market": 0.5387,
    "p_final": 0.5387,
    "ev": -0.1819,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880061",
@@ -8214,9 +8347,10 @@
    "p_market": 0.4613,
    "p_final": 0.4613,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880061",
@@ -8234,9 +8368,10 @@
    "p_market": 0.5055,
    "p_final": 0.5055,
    "ev": -0.1919,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880061",
@@ -8254,9 +8389,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.194,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880059",
@@ -8274,9 +8410,10 @@
    "p_market": 0.4813,
    "p_final": 0.4813,
    "ev": -0.1614,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880059",
@@ -8294,9 +8431,10 @@
    "p_market": 0.248,
    "p_final": 0.248,
    "ev": -0.1937,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880059",
@@ -8314,9 +8452,10 @@
    "p_market": 0.2708,
    "p_final": 0.2708,
    "ev": -0.1897,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880059",
@@ -8334,9 +8473,10 @@
    "p_market": 0.5833,
    "p_final": 0.5833,
    "ev": -0.1723,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880059",
@@ -8354,9 +8494,10 @@
    "p_market": 0.4167,
    "p_final": 0.4167,
    "ev": -0.2021,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880059",
@@ -8374,9 +8515,10 @@
    "p_market": 0.4835,
    "p_final": 0.4835,
    "ev": -0.1955,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880059",
@@ -8394,9 +8536,10 @@
    "p_market": 0.5165,
    "p_final": 0.5165,
    "ev": -0.1891,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880058",
@@ -8414,9 +8557,10 @@
    "p_market": 0.1952,
    "p_final": 0.1952,
    "ev": -0.2053,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880058",
@@ -8434,9 +8578,10 @@
    "p_market": 0.2478,
    "p_final": 0.2478,
    "ev": -0.1944,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880058",
@@ -8454,9 +8599,10 @@
    "p_market": 0.557,
    "p_final": 0.557,
    "ev": -0.154,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880058",
@@ -8474,9 +8620,10 @@
    "p_market": 0.4776,
    "p_final": 0.4776,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880058",
@@ -8494,9 +8641,10 @@
    "p_market": 0.5224,
    "p_final": 0.5224,
    "ev": -0.1798,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880058",
@@ -8514,9 +8662,10 @@
    "p_market": 0.4413,
    "p_final": 0.4413,
    "ev": -0.212,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880058",
@@ -8534,9 +8683,10 @@
    "p_market": 0.5587,
    "p_final": 0.5587,
    "ev": -0.1871,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880056",
@@ -8554,9 +8704,10 @@
    "p_market": 0.396,
    "p_final": 0.396,
    "ev": -0.1735,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880056",
@@ -8574,9 +8725,10 @@
    "p_market": 0.2739,
    "p_final": 0.2739,
    "ev": -0.1921,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880056",
@@ -8594,9 +8746,10 @@
    "p_market": 0.3301,
    "p_final": 0.3301,
    "ev": -0.1828,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880056",
@@ -8614,9 +8767,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.194,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880056",
@@ -8634,9 +8788,10 @@
    "p_market": 0.5055,
    "p_final": 0.5055,
    "ev": -0.1919,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880056",
@@ -8654,9 +8809,10 @@
    "p_market": 0.3917,
    "p_final": 0.3917,
    "ev": -0.2161,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880056",
@@ -8674,9 +8830,10 @@
    "p_market": 0.6083,
    "p_final": 0.6083,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880055",
@@ -8694,9 +8851,10 @@
    "p_market": 0.4331,
    "p_final": 0.4331,
    "ev": -0.1706,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880055",
@@ -8714,9 +8872,10 @@
    "p_market": 0.2607,
    "p_final": 0.2607,
    "ev": -0.1974,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880055",
@@ -8734,9 +8893,10 @@
    "p_market": 0.3062,
    "p_final": 0.3062,
    "ev": -0.1891,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880055",
@@ -8754,9 +8914,10 @@
    "p_market": 0.574,
    "p_final": 0.574,
    "ev": -0.1754,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880055",
@@ -8774,9 +8935,10 @@
    "p_market": 0.426,
    "p_final": 0.426,
    "ev": -0.2027,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880055",
@@ -8794,9 +8956,10 @@
    "p_market": 0.4313,
    "p_final": 0.4313,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880055",
@@ -8814,9 +8977,10 @@
    "p_market": 0.5687,
    "p_final": 0.5687,
    "ev": -0.1831,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880054",
@@ -8834,9 +8998,10 @@
    "p_market": 0.3801,
    "p_final": 0.3801,
    "ev": -0.1739,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880054",
@@ -8854,9 +9019,10 @@
    "p_market": 0.2477,
    "p_final": 0.2477,
    "ev": -0.1945,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880054",
@@ -8874,9 +9040,10 @@
    "p_market": 0.3722,
    "p_final": 0.3722,
    "ev": -0.1749,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880054",
@@ -8894,9 +9061,10 @@
    "p_market": 0.4079,
    "p_final": 0.4079,
    "ev": -0.2014,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880054",
@@ -8914,9 +9082,10 @@
    "p_market": 0.5921,
    "p_final": 0.5921,
    "ev": -0.1694,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880054",
@@ -8934,9 +9103,10 @@
    "p_market": 0.3768,
    "p_final": 0.3768,
    "ev": -0.2297,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880054",
@@ -8954,9 +9124,10 @@
    "p_market": 0.6232,
    "p_final": 0.6232,
    "ev": -0.176,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880052",
@@ -8974,9 +9145,10 @@
    "p_market": 0.5819,
    "p_final": 0.5819,
    "ev": -0.1533,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880052",
@@ -8994,9 +9166,10 @@
    "p_market": 0.2241,
    "p_final": 0.2241,
    "ev": -0.2035,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880052",
@@ -9014,9 +9187,10 @@
    "p_market": 0.1939,
    "p_final": 0.1939,
    "ev": -0.2105,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880052",
@@ -9034,9 +9208,10 @@
    "p_market": 0.5962,
    "p_final": 0.5962,
    "ev": -0.173,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880052",
@@ -9054,9 +9229,10 @@
    "p_market": 0.4038,
    "p_final": 0.4038,
    "ev": -0.2093,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880052",
@@ -9074,9 +9250,10 @@
    "p_market": 0.5783,
    "p_final": 0.5783,
    "ev": -0.1794,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880052",
@@ -9094,9 +9271,10 @@
    "p_market": 0.4217,
    "p_final": 0.4217,
    "ev": -0.2107,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880051",
@@ -9114,9 +9292,10 @@
    "p_market": 0.4453,
    "p_final": 0.4453,
    "ev": -0.1664,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880051",
@@ -9134,9 +9313,10 @@
    "p_market": 0.2621,
    "p_final": 0.2621,
    "ev": -0.1928,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880051",
@@ -9154,9 +9334,10 @@
    "p_market": 0.2925,
    "p_final": 0.2925,
    "ev": -0.1876,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880051",
@@ -9174,9 +9355,10 @@
    "p_market": 0.5387,
    "p_final": 0.5387,
    "ev": -0.1819,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880051",
@@ -9194,9 +9376,10 @@
    "p_market": 0.4613,
    "p_final": 0.4613,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880051",
@@ -9214,9 +9397,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880051",
@@ -9234,9 +9418,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880050",
@@ -9254,9 +9439,10 @@
    "p_market": 0.5275,
    "p_final": 0.5275,
    "ev": -0.1567,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880050",
@@ -9274,9 +9460,10 @@
    "p_market": 0.2378,
    "p_final": 0.2378,
    "ev": -0.1959,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880050",
@@ -9294,9 +9481,10 @@
    "p_market": 0.2347,
    "p_final": 0.2347,
    "ev": -0.1965,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880050",
@@ -9314,9 +9502,10 @@
    "p_market": 0.6045,
    "p_final": 0.6045,
    "ev": -0.1702,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880050",
@@ -9334,9 +9523,10 @@
    "p_market": 0.3955,
    "p_final": 0.3955,
    "ev": -0.2086,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401880050",
@@ -9354,9 +9544,10 @@
    "p_market": 0.5217,
    "p_final": 0.5217,
    "ev": -0.1949,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 0
   },
   {
    "event_id": "401880050",
@@ -9374,9 +9565,10 @@
    "p_market": 0.4783,
    "p_final": 0.4783,
    "ev": -0.2041,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.3"
+   "slug": "eng.3",
+   "result": 1
   },
   {
    "event_id": "401881210",
@@ -9394,9 +9586,10 @@
    "p_market": 0.4236,
    "p_final": 0.4236,
    "ev": -0.1705,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881210",
@@ -9414,9 +9607,10 @@
    "p_market": 0.307,
    "p_final": 0.307,
    "ev": -0.1872,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881210",
@@ -9434,9 +9628,10 @@
    "p_market": 0.2694,
    "p_final": 0.2694,
    "ev": -0.1937,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881210",
@@ -9454,9 +9649,10 @@
    "p_market": 0.3875,
    "p_final": 0.3875,
    "ev": -0.2078,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881210",
@@ -9474,9 +9670,10 @@
    "p_market": 0.6125,
    "p_final": 0.6125,
    "ev": -0.1676,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881210",
@@ -9494,9 +9691,10 @@
    "p_market": 0.4176,
    "p_final": 0.4176,
    "ev": -0.2184,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881210",
@@ -9514,9 +9712,10 @@
    "p_market": 0.5824,
    "p_final": 0.5824,
    "ev": -0.183,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881216",
@@ -9534,9 +9733,10 @@
    "p_market": 0.242,
    "p_final": 0.242,
    "ev": -0.1923,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881216",
@@ -9554,9 +9754,10 @@
    "p_market": 0.2635,
    "p_final": 0.2635,
    "ev": -0.1885,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881216",
@@ -9574,9 +9775,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.1587,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881216",
@@ -9594,9 +9796,10 @@
    "p_market": 0.5112,
    "p_final": 0.5112,
    "ev": -0.1828,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881216",
@@ -9614,9 +9817,10 @@
    "p_market": 0.4888,
    "p_final": 0.4888,
    "ev": -0.1867,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881216",
@@ -9634,9 +9838,10 @@
    "p_market": 0.5055,
    "p_final": 0.5055,
    "ev": -0.1919,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881216",
@@ -9654,9 +9859,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.194,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881213",
@@ -9674,9 +9880,10 @@
    "p_market": 0.5048,
    "p_final": 0.5048,
    "ev": -0.1599,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881213",
@@ -9694,9 +9901,10 @@
    "p_market": 0.2701,
    "p_final": 0.2701,
    "ev": -0.1916,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881213",
@@ -9714,9 +9922,10 @@
    "p_market": 0.2251,
    "p_final": 0.2251,
    "ev": -0.2003,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881213",
@@ -9734,9 +9943,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881213",
@@ -9754,9 +9964,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881213",
@@ -9774,9 +9985,10 @@
    "p_market": 0.5055,
    "p_final": 0.5055,
    "ev": -0.1919,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881213",
@@ -9794,9 +10006,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.194,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881212",
@@ -9814,9 +10027,10 @@
    "p_market": 0.456,
    "p_final": 0.456,
    "ev": -0.1662,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881212",
@@ -9834,9 +10048,10 @@
    "p_market": 0.2368,
    "p_final": 0.2368,
    "ev": -0.1993,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881212",
@@ -9854,9 +10069,10 @@
    "p_market": 0.3072,
    "p_final": 0.3072,
    "ev": -0.1866,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881212",
@@ -9874,9 +10090,10 @@
    "p_market": 0.6125,
    "p_final": 0.6125,
    "ev": -0.1676,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881212",
@@ -9894,9 +10111,10 @@
    "p_market": 0.3875,
    "p_final": 0.3875,
    "ev": -0.2078,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881212",
@@ -9914,9 +10132,10 @@
    "p_market": 0.4565,
    "p_final": 0.4565,
    "ev": -0.2046,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881212",
@@ -9934,9 +10153,10 @@
    "p_market": 0.5435,
    "p_final": 0.5435,
    "ev": -0.1869,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881211",
@@ -9954,9 +10174,10 @@
    "p_market": 0.4328,
    "p_final": 0.4328,
    "ev": -0.1713,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881211",
@@ -9974,9 +10195,10 @@
    "p_market": 0.2859,
    "p_final": 0.2859,
    "ev": -0.1936,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881211",
@@ -9994,9 +10216,10 @@
    "p_market": 0.2813,
    "p_final": 0.2813,
    "ev": -0.1944,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881211",
@@ -10014,9 +10237,10 @@
    "p_market": 0.4776,
    "p_final": 0.4776,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881211",
@@ -10034,9 +10258,10 @@
    "p_market": 0.5224,
    "p_final": 0.5224,
    "ev": -0.1798,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881211",
@@ -10054,9 +10279,10 @@
    "p_market": 0.4217,
    "p_final": 0.4217,
    "ev": -0.2107,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881211",
@@ -10074,9 +10300,10 @@
    "p_market": 0.5783,
    "p_final": 0.5783,
    "ev": -0.1794,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881209",
@@ -10094,9 +10321,10 @@
    "p_market": 0.5884,
    "p_final": 0.5884,
    "ev": -0.1548,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881209",
@@ -10114,9 +10342,10 @@
    "p_market": 0.2315,
    "p_final": 0.2315,
    "ev": -0.2074,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881209",
@@ -10134,9 +10363,10 @@
    "p_market": 0.1801,
    "p_final": 0.1801,
    "ev": -0.2203,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881209",
@@ -10154,9 +10384,10 @@
    "p_market": 0.5112,
    "p_final": 0.5112,
    "ev": -0.1828,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881209",
@@ -10174,9 +10405,10 @@
    "p_market": 0.4888,
    "p_final": 0.4888,
    "ev": -0.1867,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881209",
@@ -10194,9 +10426,10 @@
    "p_market": 0.5914,
    "p_final": 0.5914,
    "ev": -0.1795,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881209",
@@ -10214,9 +10447,10 @@
    "p_market": 0.4086,
    "p_final": 0.4086,
    "ev": -0.2177,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881208",
@@ -10234,9 +10468,10 @@
    "p_market": 0.2756,
    "p_final": 0.2756,
    "ev": -0.1988,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881208",
@@ -10254,9 +10489,10 @@
    "p_market": 0.2591,
    "p_final": 0.2591,
    "ev": -0.2022,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881208",
@@ -10274,9 +10510,10 @@
    "p_market": 0.4653,
    "p_final": 0.4653,
    "ev": -0.1693,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881208",
@@ -10294,9 +10531,10 @@
    "p_market": 0.5224,
    "p_final": 0.5224,
    "ev": -0.1798,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881208",
@@ -10314,9 +10552,10 @@
    "p_market": 0.4776,
    "p_final": 0.4776,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881208",
@@ -10334,9 +10573,10 @@
    "p_market": 0.5387,
    "p_final": 0.5387,
    "ev": -0.1819,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881208",
@@ -10354,9 +10594,10 @@
    "p_market": 0.4613,
    "p_final": 0.4613,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881207",
@@ -10374,9 +10615,10 @@
    "p_market": 0.3509,
    "p_final": 0.3509,
    "ev": -0.1767,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881207",
@@ -10394,9 +10636,10 @@
    "p_market": 0.2517,
    "p_final": 0.2517,
    "ev": -0.1923,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881207",
@@ -10414,9 +10657,10 @@
    "p_market": 0.3973,
    "p_final": 0.3973,
    "ev": -0.1706,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881207",
@@ -10434,9 +10678,10 @@
    "p_market": 0.5791,
    "p_final": 0.5791,
    "ev": -0.1682,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881207",
@@ -10454,9 +10699,10 @@
    "p_market": 0.4209,
    "p_final": 0.4209,
    "ev": -0.1939,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881207",
@@ -10474,9 +10720,10 @@
    "p_market": 0.6083,
    "p_final": 0.6083,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881207",
@@ -10494,9 +10741,10 @@
    "p_market": 0.3917,
    "p_final": 0.3917,
    "ev": -0.2161,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881206",
@@ -10514,9 +10762,10 @@
    "p_market": 0.5137,
    "p_final": 0.5137,
    "ev": -0.1627,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881206",
@@ -10534,9 +10783,10 @@
    "p_market": 0.2449,
    "p_final": 0.2449,
    "ev": -0.2038,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881206",
@@ -10554,9 +10804,10 @@
    "p_market": 0.2414,
    "p_final": 0.2414,
    "ev": -0.2045,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881206",
@@ -10574,9 +10825,10 @@
    "p_market": 0.5697,
    "p_final": 0.5697,
    "ev": -0.1712,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401881206",
@@ -10594,9 +10846,10 @@
    "p_market": 0.4303,
    "p_final": 0.4303,
    "ev": -0.1945,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881206",
@@ -10614,9 +10867,10 @@
    "p_market": 0.5055,
    "p_final": 0.5055,
    "ev": -0.1919,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401881206",
@@ -10634,9 +10888,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.194,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401880701",
@@ -10654,9 +10909,10 @@
    "p_market": 0.6812,
    "p_final": 0.6812,
    "ev": -0.1505,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401880701",
@@ -10674,9 +10930,10 @@
    "p_market": 0.1751,
    "p_final": 0.1751,
    "ev": -0.242,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401880701",
@@ -10694,9 +10951,10 @@
    "p_market": 0.1437,
    "p_final": 0.1437,
    "ev": -0.2539,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401880701",
@@ -10714,9 +10972,10 @@
    "p_market": 0.4402,
    "p_final": 0.4402,
    "ev": -0.1951,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401880701",
@@ -10734,9 +10993,10 @@
    "p_market": 0.5598,
    "p_final": 0.5598,
    "ev": -0.1744,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401880701",
@@ -10754,9 +11014,10 @@
    "p_market": 0.4357,
    "p_final": 0.4357,
    "ev": -0.2033,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 1
   },
   {
    "event_id": "401880701",
@@ -10774,9 +11035,10 @@
    "p_market": 0.5643,
    "p_final": 0.5643,
    "ev": -0.1789,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "eng.4"
+   "slug": "eng.4",
+   "result": 0
   },
   {
    "event_id": "401878307",
@@ -10794,9 +11056,10 @@
    "p_market": 0.4926,
    "p_final": 0.4926,
    "ev": -0.1619,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878307",
@@ -10814,9 +11077,10 @@
    "p_market": 0.2247,
    "p_final": 0.2247,
    "ev": -0.2016,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878307",
@@ -10834,9 +11098,10 @@
    "p_market": 0.2827,
    "p_final": 0.2827,
    "ev": -0.1905,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878307",
@@ -10854,9 +11119,10 @@
    "p_market": 0.4402,
    "p_final": 0.4402,
    "ev": -0.1951,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878307",
@@ -10874,9 +11140,10 @@
    "p_market": 0.5598,
    "p_final": 0.5598,
    "ev": -0.1744,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878307",
@@ -10894,9 +11161,10 @@
    "p_market": 0.4835,
    "p_final": 0.4835,
    "ev": -0.1955,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878307",
@@ -10914,9 +11182,10 @@
    "p_market": 0.5165,
    "p_final": 0.5165,
    "ev": -0.1891,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878306",
@@ -10934,9 +11203,10 @@
    "p_market": 0.5568,
    "p_final": 0.5568,
    "ev": -0.1544,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878306",
@@ -10954,9 +11224,10 @@
    "p_market": 0.2342,
    "p_final": 0.2342,
    "ev": -0.1979,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878306",
@@ -10974,9 +11245,10 @@
    "p_market": 0.209,
    "p_final": 0.209,
    "ev": -0.2032,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878306",
@@ -10994,9 +11266,10 @@
    "p_market": 0.5791,
    "p_final": 0.5791,
    "ev": -0.1682,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878306",
@@ -11014,9 +11287,10 @@
    "p_market": 0.4209,
    "p_final": 0.4209,
    "ev": -0.1939,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878306",
@@ -11034,9 +11308,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878306",
@@ -11054,9 +11329,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878305",
@@ -11074,9 +11350,10 @@
    "p_market": 0.5252,
    "p_final": 0.5252,
    "ev": -0.1604,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878305",
@@ -11094,9 +11371,10 @@
    "p_market": 0.2455,
    "p_final": 0.2455,
    "ev": -0.2016,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878305",
@@ -11114,9 +11392,10 @@
    "p_market": 0.2293,
    "p_final": 0.2293,
    "ev": -0.2051,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878305",
@@ -11134,9 +11413,10 @@
    "p_market": 0.5643,
    "p_final": 0.5643,
    "ev": -0.1789,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878305",
@@ -11154,9 +11434,10 @@
    "p_market": 0.4357,
    "p_final": 0.4357,
    "ev": -0.2033,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878305",
@@ -11174,9 +11455,10 @@
    "p_market": 0.5276,
    "p_final": 0.5276,
    "ev": -0.1858,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878305",
@@ -11194,9 +11476,10 @@
    "p_market": 0.4724,
    "p_final": 0.4724,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878303",
@@ -11214,9 +11497,10 @@
    "p_market": 0.4353,
    "p_final": 0.4353,
    "ev": -0.1665,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878303",
@@ -11234,9 +11518,10 @@
    "p_market": 0.2667,
    "p_final": 0.2667,
    "ev": -0.1903,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878303",
@@ -11254,9 +11539,10 @@
    "p_market": 0.298,
    "p_final": 0.298,
    "ev": -0.1851,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878303",
@@ -11274,9 +11560,10 @@
    "p_market": 0.5495,
    "p_final": 0.5495,
    "ev": -0.1779,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401878303",
@@ -11294,9 +11581,10 @@
    "p_market": 0.4505,
    "p_final": 0.4505,
    "ev": -0.1956,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878303",
@@ -11314,9 +11602,10 @@
    "p_market": 0.4313,
    "p_final": 0.4313,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 0
   },
   {
    "event_id": "401878303",
@@ -11334,9 +11623,10 @@
    "p_market": 0.5687,
    "p_final": 0.5687,
    "ev": -0.1831,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "sco.1"
+   "slug": "sco.1",
+   "result": 1
   },
   {
    "event_id": "401884698",
@@ -11354,9 +11644,10 @@
    "p_market": 0.689,
    "p_final": 0.689,
    "ev": -0.156,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884698",
@@ -11374,9 +11665,10 @@
    "p_market": 0.1595,
    "p_final": 0.1595,
    "ev": -0.275,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884698",
@@ -11394,9 +11686,10 @@
    "p_market": 0.1515,
    "p_final": 0.1515,
    "ev": -0.2788,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884698",
@@ -11414,9 +11707,10 @@
    "p_market": 0.412,
    "p_final": 0.4094,
    "ev": -0.1984,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884698",
@@ -11434,9 +11728,10 @@
    "p_market": 0.588,
    "p_final": 0.5906,
    "ev": -0.1619,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884698",
@@ -11454,9 +11749,10 @@
    "p_market": 0.4783,
    "p_final": 0.4783,
    "ev": -0.2041,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884698",
@@ -11474,9 +11770,10 @@
    "p_market": 0.5217,
    "p_final": 0.5217,
    "ev": -0.1948,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884696",
@@ -11494,9 +11791,10 @@
    "p_market": 0.6246,
    "p_final": 0.6245,
    "ev": -0.1593,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884696",
@@ -11514,9 +11812,10 @@
    "p_market": 0.1943,
    "p_final": 0.1943,
    "ev": -0.2425,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884696",
@@ -11534,9 +11833,10 @@
    "p_market": 0.1811,
    "p_final": 0.1812,
    "ev": -0.2468,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884696",
@@ -11554,9 +11854,10 @@
    "p_market": 0.5057,
    "p_final": 0.5054,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884696",
@@ -11574,9 +11875,10 @@
    "p_market": 0.4943,
    "p_final": 0.4946,
    "ev": -0.1769,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884696",
@@ -11594,9 +11896,10 @@
    "p_market": 0.4,
    "p_final": 0.3999,
    "ev": -0.217,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884696",
@@ -11614,9 +11917,10 @@
    "p_market": 0.6,
    "p_final": 0.6001,
    "ev": -0.1762,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884695",
@@ -11634,9 +11938,10 @@
    "p_market": 0.484,
    "p_final": 0.484,
    "ev": -0.1766,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884695",
@@ -11654,9 +11959,10 @@
    "p_market": 0.242,
    "p_final": 0.242,
    "ev": -0.2236,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884695",
@@ -11674,9 +11980,10 @@
    "p_market": 0.274,
    "p_final": 0.274,
    "ev": -0.2153,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884695",
@@ -11694,9 +12001,10 @@
    "p_market": 0.3994,
    "p_final": 0.3993,
    "ev": -0.2009,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884695",
@@ -11714,9 +12022,10 @@
    "p_market": 0.6006,
    "p_final": 0.6007,
    "ev": -0.1667,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884695",
@@ -11734,9 +12043,10 @@
    "p_market": 0.4724,
    "p_final": 0.4724,
    "ev": -0.1963,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884695",
@@ -11754,9 +12064,10 @@
    "p_market": 0.5276,
    "p_final": 0.5276,
    "ev": -0.1857,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884692",
@@ -11774,9 +12085,10 @@
    "p_market": 0.574,
    "p_final": 0.574,
    "ev": -0.1648,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884692",
@@ -11794,9 +12106,10 @@
    "p_market": 0.2158,
    "p_final": 0.2158,
    "ev": -0.2332,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884692",
@@ -11814,9 +12127,10 @@
    "p_market": 0.2102,
    "p_final": 0.2102,
    "ev": -0.2349,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884692",
@@ -11834,9 +12148,10 @@
    "p_market": 0.4075,
    "p_final": 0.4133,
    "ev": -0.1728,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884692",
@@ -11854,9 +12169,10 @@
    "p_market": 0.5925,
    "p_final": 0.5867,
    "ev": -0.1675,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884692",
@@ -11874,9 +12190,10 @@
    "p_market": 0.5687,
    "p_final": 0.5688,
    "ev": -0.183,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884692",
@@ -11894,9 +12211,10 @@
    "p_market": 0.4313,
    "p_final": 0.4312,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884699",
@@ -11914,9 +12232,10 @@
    "p_market": 0.565,
    "p_final": 0.5648,
    "ev": -0.167,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884699",
@@ -11934,9 +12253,10 @@
    "p_market": 0.2044,
    "p_final": 0.2045,
    "ev": -0.2382,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884699",
@@ -11954,9 +12274,10 @@
    "p_market": 0.2306,
    "p_final": 0.2307,
    "ev": -0.23,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884699",
@@ -11974,9 +12295,10 @@
    "p_market": 0.5397,
    "p_final": 0.5325,
    "ev": -0.1782,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401884699",
@@ -11994,9 +12316,10 @@
    "p_market": 0.4603,
    "p_final": 0.4675,
    "ev": -0.1652,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884699",
@@ -12014,9 +12337,10 @@
    "p_market": 0.5587,
    "p_final": 0.5585,
    "ev": -0.1873,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 1
   },
   {
    "event_id": "401884699",
@@ -12034,9 +12358,10 @@
    "p_market": 0.4413,
    "p_final": 0.4415,
    "ev": -0.2118,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.1"
+   "slug": "ger.1",
+   "result": 0
   },
   {
    "event_id": "401885013",
@@ -12054,9 +12379,10 @@
    "p_market": 0.3453,
    "p_final": 0.3452,
    "ev": -0.1752,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885013",
@@ -12074,9 +12400,10 @@
    "p_market": 0.2564,
    "p_final": 0.2563,
    "ev": -0.1887,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885013",
@@ -12094,9 +12421,10 @@
    "p_market": 0.3984,
    "p_final": 0.3984,
    "ev": -0.1683,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885013",
@@ -12114,9 +12442,10 @@
    "p_market": 0.3875,
    "p_final": 0.3956,
    "ev": -0.1913,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885013",
@@ -12134,9 +12463,10 @@
    "p_market": 0.6125,
    "p_final": 0.6044,
    "ev": -0.1785,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885013",
@@ -12154,9 +12484,10 @@
    "p_market": 0.6038,
    "p_final": 0.6037,
    "ev": -0.1794,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885013",
@@ -12174,9 +12505,10 @@
    "p_market": 0.3962,
    "p_final": 0.3963,
    "ev": -0.2241,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885019",
@@ -12194,9 +12526,10 @@
    "p_market": 0.3136,
    "p_final": 0.3137,
    "ev": -0.183,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885019",
@@ -12214,9 +12547,10 @@
    "p_market": 0.2513,
    "p_final": 0.2514,
    "ev": -0.1933,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885019",
@@ -12234,9 +12568,10 @@
    "p_market": 0.4351,
    "p_final": 0.4349,
    "ev": -0.1672,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885019",
@@ -12254,9 +12589,10 @@
    "p_market": 0.6125,
    "p_final": 0.587,
    "ev": -0.2022,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885019",
@@ -12274,9 +12610,10 @@
    "p_market": 0.3875,
    "p_final": 0.413,
    "ev": -0.1556,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885019",
@@ -12294,9 +12631,10 @@
    "p_market": 0.5687,
    "p_final": 0.5689,
    "ev": -0.1829,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885019",
@@ -12314,9 +12652,10 @@
    "p_market": 0.4313,
    "p_final": 0.4311,
    "ev": -0.2116,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885020",
@@ -12334,9 +12673,10 @@
    "p_market": 0.5263,
    "p_final": 0.5265,
    "ev": -0.1583,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885020",
@@ -12354,9 +12694,10 @@
    "p_market": 0.2433,
    "p_final": 0.2432,
    "ev": -0.1987,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885020",
@@ -12374,9 +12715,10 @@
    "p_market": 0.2304,
    "p_final": 0.2303,
    "ev": -0.2016,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885020",
@@ -12394,9 +12736,10 @@
    "p_market": 0.5598,
    "p_final": 0.5653,
    "ev": -0.1663,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885020",
@@ -12414,9 +12757,10 @@
    "p_market": 0.4402,
    "p_final": 0.4347,
    "ev": -0.2051,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885020",
@@ -12434,9 +12778,10 @@
    "p_market": 0.5276,
    "p_final": 0.5278,
    "ev": -0.1855,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885020",
@@ -12454,9 +12799,10 @@
    "p_market": 0.4724,
    "p_final": 0.4722,
    "ev": -0.1966,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885014",
@@ -12474,9 +12820,10 @@
    "p_market": 0.4073,
    "p_final": 0.4073,
    "ev": -0.1674,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885014",
@@ -12494,9 +12841,10 @@
    "p_market": 0.2601,
    "p_final": 0.2601,
    "ev": -0.1878,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885014",
@@ -12514,9 +12862,10 @@
    "p_market": 0.3326,
    "p_final": 0.3326,
    "ev": -0.1768,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885014",
@@ -12534,9 +12883,10 @@
    "p_market": 0.5833,
    "p_final": 0.5781,
    "ev": -0.1797,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401885014",
@@ -12554,9 +12904,10 @@
    "p_market": 0.4167,
    "p_final": 0.4219,
    "ev": -0.1921,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885014",
@@ -12574,9 +12925,10 @@
    "p_market": 0.4038,
    "p_final": 0.4038,
    "ev": -0.2093,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 0
   },
   {
    "event_id": "401885014",
@@ -12594,9 +12946,10 @@
    "p_market": 0.5962,
    "p_final": 0.5962,
    "ev": -0.173,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ger.2"
+   "slug": "ger.2",
+   "result": 1
   },
   {
    "event_id": "401874973",
@@ -12614,9 +12967,10 @@
    "p_market": 0.5395,
    "p_final": 0.5395,
    "ev": -0.1673,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401874973",
@@ -12634,9 +12988,10 @@
    "p_market": 0.254,
    "p_final": 0.254,
    "ev": -0.2178,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874973",
@@ -12654,9 +13009,10 @@
    "p_market": 0.2065,
    "p_final": 0.2065,
    "ev": -0.2307,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874973",
@@ -12674,9 +13030,10 @@
    "p_market": 0.5171,
    "p_final": 0.5171,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401874973",
@@ -12694,9 +13051,10 @@
    "p_market": 0.4829,
    "p_final": 0.4829,
    "ev": -0.1784,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874973",
@@ -12714,9 +13072,10 @@
    "p_market": 0.5276,
    "p_final": 0.5276,
    "ev": -0.1858,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401874973",
@@ -12734,9 +13093,10 @@
    "p_market": 0.4724,
    "p_final": 0.4724,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401875044",
@@ -12754,9 +13114,10 @@
    "p_market": 0.3566,
    "p_final": 0.3566,
    "ev": -0.1941,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401875044",
@@ -12774,9 +13135,10 @@
    "p_market": 0.2713,
    "p_final": 0.2713,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401875044",
@@ -12794,9 +13156,10 @@
    "p_market": 0.3721,
    "p_final": 0.3721,
    "ev": -0.1913,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401875044",
@@ -12814,9 +13177,10 @@
    "p_market": 0.5337,
    "p_final": 0.5337,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401875044",
@@ -12834,9 +13198,10 @@
    "p_market": 0.4663,
    "p_final": 0.4663,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401875044",
@@ -12854,9 +13219,10 @@
    "p_market": 0.6376,
    "p_final": 0.6376,
    "ev": -0.1707,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401875044",
@@ -12874,9 +13240,10 @@
    "p_market": 0.3624,
    "p_final": 0.3624,
    "ev": -0.2279,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874813",
@@ -12894,9 +13261,10 @@
    "p_market": 0.4846,
    "p_final": 0.4846,
    "ev": -0.1755,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874813",
@@ -12914,9 +13282,10 @@
    "p_market": 0.2617,
    "p_final": 0.2617,
    "ev": -0.2169,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874813",
@@ -12934,9 +13303,10 @@
    "p_market": 0.2537,
    "p_final": 0.2537,
    "ev": -0.2188,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401874813",
@@ -12954,9 +13324,10 @@
    "p_market": 0.5652,
    "p_final": 0.5652,
    "ev": -0.1665,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401874813",
@@ -12974,9 +13345,10 @@
    "p_market": 0.4348,
    "p_final": 0.4348,
    "ev": -0.1861,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874813",
@@ -12994,9 +13366,10 @@
    "p_market": 0.4835,
    "p_final": 0.4835,
    "ev": -0.1955,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 0
   },
   {
    "event_id": "401874813",
@@ -13014,9 +13387,10 @@
    "p_market": 0.5165,
    "p_final": 0.5165,
    "ev": -0.1891,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.1"
+   "slug": "ita.1",
+   "result": 1
   },
   {
    "event_id": "401899488",
@@ -13034,9 +13408,10 @@
    "p_market": 0.4225,
    "p_final": 0.4225,
    "ev": -0.1727,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899488",
@@ -13054,9 +13429,10 @@
    "p_market": 0.2768,
    "p_final": 0.2768,
    "ev": -0.1953,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899488",
@@ -13074,9 +13450,10 @@
    "p_market": 0.3006,
    "p_final": 0.3006,
    "ev": -0.191,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899488",
@@ -13094,9 +13471,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899488",
@@ -13114,9 +13492,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899488",
@@ -13134,9 +13513,10 @@
    "p_market": 0.4217,
    "p_final": 0.4217,
    "ev": -0.2107,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899488",
@@ -13154,9 +13534,10 @@
    "p_market": 0.5783,
    "p_final": 0.5783,
    "ev": -0.1794,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899487",
@@ -13174,9 +13555,10 @@
    "p_market": 0.4466,
    "p_final": 0.4466,
    "ev": -0.164,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899487",
@@ -13194,9 +13576,10 @@
    "p_market": 0.2938,
    "p_final": 0.2938,
    "ev": -0.184,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899487",
@@ -13214,9 +13597,10 @@
    "p_market": 0.2595,
    "p_final": 0.2595,
    "ev": -0.1896,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899487",
@@ -13234,9 +13618,10 @@
    "p_market": 0.4663,
    "p_final": 0.4663,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899487",
@@ -13254,9 +13639,10 @@
    "p_market": 0.5337,
    "p_final": 0.5337,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899487",
@@ -13274,9 +13660,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899487",
@@ -13294,9 +13681,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899483",
@@ -13314,9 +13702,10 @@
    "p_market": 0.3074,
    "p_final": 0.3074,
    "ev": -0.1861,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899483",
@@ -13334,9 +13723,10 @@
    "p_market": 0.2783,
    "p_final": 0.2783,
    "ev": -0.191,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899483",
@@ -13354,9 +13744,10 @@
    "p_market": 0.4143,
    "p_final": 0.4143,
    "ev": -0.1709,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899483",
@@ -13374,9 +13765,10 @@
    "p_market": 0.5697,
    "p_final": 0.5697,
    "ev": -0.1712,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899483",
@@ -13394,9 +13786,10 @@
    "p_market": 0.4303,
    "p_final": 0.4303,
    "ev": -0.1945,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899483",
@@ -13414,9 +13807,10 @@
    "p_market": 0.5874,
    "p_final": 0.5874,
    "ev": -0.176,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899483",
@@ -13434,9 +13828,10 @@
    "p_market": 0.4126,
    "p_final": 0.4126,
    "ev": -0.21,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899481",
@@ -13454,9 +13849,10 @@
    "p_market": 0.304,
    "p_final": 0.304,
    "ev": -0.182,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899481",
@@ -13474,9 +13870,10 @@
    "p_market": 0.2892,
    "p_final": 0.2892,
    "ev": -0.1843,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899481",
@@ -13494,9 +13891,10 @@
    "p_market": 0.4068,
    "p_final": 0.4068,
    "ev": -0.1683,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899481",
@@ -13514,9 +13912,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899481",
@@ -13534,9 +13933,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899481",
@@ -13554,9 +13954,10 @@
    "p_market": 0.5914,
    "p_final": 0.5914,
    "ev": -0.1795,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899481",
@@ -13574,9 +13975,10 @@
    "p_market": 0.4086,
    "p_final": 0.4086,
    "ev": -0.2177,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899482",
@@ -13594,9 +13996,10 @@
    "p_market": 0.3514,
    "p_final": 0.3514,
    "ev": -0.1755,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899482",
@@ -13614,9 +14017,10 @@
    "p_market": 0.3039,
    "p_final": 0.3039,
    "ev": -0.1823,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899482",
@@ -13634,9 +14038,10 @@
    "p_market": 0.3447,
    "p_final": 0.3447,
    "ev": -0.1764,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899482",
@@ -13654,9 +14059,10 @@
    "p_market": 0.4303,
    "p_final": 0.4303,
    "ev": -0.1945,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899482",
@@ -13674,9 +14080,10 @@
    "p_market": 0.5697,
    "p_final": 0.5697,
    "ev": -0.1712,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899482",
@@ -13694,9 +14101,10 @@
    "p_market": 0.346,
    "p_final": 0.346,
    "ev": -0.2329,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899482",
@@ -13714,9 +14122,10 @@
    "p_market": 0.654,
    "p_final": 0.654,
    "ev": -0.1682,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899485",
@@ -13734,9 +14143,10 @@
    "p_market": 0.2694,
    "p_final": 0.2694,
    "ev": -0.1936,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899485",
@@ -13754,9 +14164,10 @@
    "p_market": 0.2967,
    "p_final": 0.2967,
    "ev": -0.1888,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899485",
@@ -13774,9 +14185,10 @@
    "p_market": 0.4339,
    "p_final": 0.4339,
    "ev": -0.1692,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899485",
@@ -13794,9 +14206,10 @@
    "p_market": 0.4663,
    "p_final": 0.4663,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899485",
@@ -13814,9 +14227,10 @@
    "p_market": 0.5337,
    "p_final": 0.5337,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899485",
@@ -13834,9 +14248,10 @@
    "p_market": 0.5687,
    "p_final": 0.5687,
    "ev": -0.1831,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899485",
@@ -13854,9 +14269,10 @@
    "p_market": 0.4313,
    "p_final": 0.4313,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899489",
@@ -13874,9 +14290,10 @@
    "p_market": 0.2894,
    "p_final": 0.2894,
    "ev": -0.1839,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899489",
@@ -13894,9 +14311,10 @@
    "p_market": 0.2637,
    "p_final": 0.2637,
    "ev": -0.188,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899489",
@@ -13914,9 +14332,10 @@
    "p_market": 0.4469,
    "p_final": 0.4469,
    "ev": -0.1634,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899489",
@@ -13934,9 +14353,10 @@
    "p_market": 0.574,
    "p_final": 0.574,
    "ev": -0.1754,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899489",
@@ -13954,9 +14374,10 @@
    "p_market": 0.426,
    "p_final": 0.426,
    "ev": -0.2027,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401899489",
@@ -13974,9 +14395,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 0
   },
   {
    "event_id": "401899489",
@@ -13994,9 +14416,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ita.2"
+   "slug": "ita.2",
+   "result": 1
   },
   {
    "event_id": "401882758",
@@ -14014,9 +14437,10 @@
    "p_market": 0.6505,
    "p_final": 0.6505,
    "ev": -0.147,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882758",
@@ -14034,9 +14458,10 @@
    "p_market": 0.1854,
    "p_final": 0.1854,
    "ev": -0.2132,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882758",
@@ -14054,9 +14479,10 @@
    "p_market": 0.164,
    "p_final": 0.164,
    "ev": -0.219,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882758",
@@ -14074,9 +14500,10 @@
    "p_market": 0.4715,
    "p_final": 0.4715,
    "ev": -0.1785,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882758",
@@ -14094,9 +14521,10 @@
    "p_market": 0.5285,
    "p_final": 0.5285,
    "ev": -0.1702,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882758",
@@ -14114,9 +14542,10 @@
    "p_market": 0.4176,
    "p_final": 0.4176,
    "ev": -0.2184,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882758",
@@ -14134,9 +14563,10 @@
    "p_market": 0.5824,
    "p_final": 0.5824,
    "ev": -0.183,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882757",
@@ -14154,9 +14584,10 @@
    "p_market": 0.4487,
    "p_final": 0.4487,
    "ev": -0.1602,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882757",
@@ -14174,9 +14605,10 @@
    "p_market": 0.282,
    "p_final": 0.282,
    "ev": -0.1803,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882757",
@@ -14194,9 +14626,10 @@
    "p_market": 0.2694,
    "p_final": 0.2694,
    "ev": -0.1822,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882757",
@@ -14214,9 +14647,10 @@
    "p_market": 0.4496,
    "p_final": 0.4496,
    "ev": -0.1778,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882757",
@@ -14234,9 +14668,10 @@
    "p_market": 0.5504,
    "p_final": 0.5504,
    "ev": -0.1641,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882757",
@@ -14254,9 +14689,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882757",
@@ -14274,9 +14710,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882760",
@@ -14294,9 +14731,10 @@
    "p_market": 0.2987,
    "p_final": 0.2987,
    "ev": -0.1705,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882760",
@@ -14314,9 +14752,10 @@
    "p_market": 0.2605,
    "p_final": 0.2605,
    "ev": -0.1754,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882760",
@@ -14334,9 +14773,10 @@
    "p_market": 0.4408,
    "p_final": 0.4408,
    "ev": -0.1559,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882760",
@@ -14354,9 +14794,10 @@
    "p_market": 0.5925,
    "p_final": 0.5925,
    "ev": -0.1592,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882760",
@@ -14374,9 +14815,10 @@
    "p_market": 0.4075,
    "p_final": 0.4075,
    "ev": -0.1846,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882760",
@@ -14394,9 +14836,10 @@
    "p_market": 0.5587,
    "p_final": 0.5587,
    "ev": -0.1871,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882760",
@@ -14414,9 +14857,10 @@
    "p_market": 0.4413,
    "p_final": 0.4413,
    "ev": -0.212,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882762",
@@ -14434,9 +14878,10 @@
    "p_market": 0.8472,
    "p_final": 0.8472,
    "ev": -0.1326,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882762",
@@ -14454,9 +14899,10 @@
    "p_market": 0.0942,
    "p_final": 0.0942,
    "ev": -0.2673,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882762",
@@ -14474,9 +14920,10 @@
    "p_market": 0.0586,
    "p_final": 0.0586,
    "ev": -0.2918,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882762",
@@ -14494,9 +14941,10 @@
    "p_market": 0.4603,
    "p_final": 0.4603,
    "ev": -0.1782,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401882762",
@@ -14514,9 +14962,10 @@
    "p_market": 0.5397,
    "p_final": 0.5397,
    "ev": -0.167,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882762",
@@ -14534,9 +14983,10 @@
    "p_market": 0.4724,
    "p_final": 0.4724,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 1
   },
   {
    "event_id": "401882762",
@@ -14554,9 +15004,10 @@
    "p_market": 0.5276,
    "p_final": 0.5276,
    "ev": -0.1858,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.1"
+   "slug": "esp.1",
+   "result": 0
   },
   {
    "event_id": "401883082",
@@ -14574,9 +15025,10 @@
    "p_market": 0.5151,
    "p_final": 0.5151,
    "ev": -0.1605,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883082",
@@ -14594,9 +15046,10 @@
    "p_market": 0.261,
    "p_final": 0.261,
    "ev": -0.1965,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883082",
@@ -14614,9 +15067,10 @@
    "p_market": 0.224,
    "p_final": 0.224,
    "ev": -0.2041,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883082",
@@ -14634,9 +15088,10 @@
    "p_market": 0.4663,
    "p_final": 0.4663,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883082",
@@ -14654,9 +15109,10 @@
    "p_market": 0.5337,
    "p_final": 0.5337,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883082",
@@ -14674,9 +15130,10 @@
    "p_market": 0.5165,
    "p_final": 0.5165,
    "ev": -0.1891,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883082",
@@ -14694,9 +15151,10 @@
    "p_market": 0.4835,
    "p_final": 0.4835,
    "ev": -0.1955,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883083",
@@ -14714,9 +15172,10 @@
    "p_market": 0.2836,
    "p_final": 0.2836,
    "ev": -0.1879,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883083",
@@ -14734,9 +15193,10 @@
    "p_market": 0.2706,
    "p_final": 0.2706,
    "ev": -0.1901,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883083",
@@ -14754,9 +15214,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.1656,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883083",
@@ -14774,9 +15235,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883083",
@@ -14794,9 +15256,10 @@
    "p_market": 0.5,
    "p_final": 0.5,
    "ev": -0.185,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883083",
@@ -14814,9 +15277,10 @@
    "p_market": 0.5587,
    "p_final": 0.5587,
    "ev": -0.1871,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883083",
@@ -14834,9 +15298,10 @@
    "p_market": 0.4413,
    "p_final": 0.4413,
    "ev": -0.212,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883084",
@@ -14854,9 +15319,10 @@
    "p_market": 0.339,
    "p_final": 0.339,
    "ev": -0.1755,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883084",
@@ -14874,9 +15340,10 @@
    "p_market": 0.2946,
    "p_final": 0.2946,
    "ev": -0.1818,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883084",
@@ -14894,9 +15361,10 @@
    "p_market": 0.3664,
    "p_final": 0.3664,
    "ev": -0.1719,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883084",
@@ -14914,9 +15382,10 @@
    "p_market": 0.4402,
    "p_final": 0.4402,
    "ev": -0.1951,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883084",
@@ -14934,9 +15403,10 @@
    "p_market": 0.5598,
    "p_final": 0.5598,
    "ev": -0.1744,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883084",
@@ -14954,9 +15424,10 @@
    "p_market": 0.6376,
    "p_final": 0.6376,
    "ev": -0.1707,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883084",
@@ -14974,9 +15445,10 @@
    "p_market": 0.3624,
    "p_final": 0.3624,
    "ev": -0.2279,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401882285",
@@ -14994,9 +15466,10 @@
    "p_market": 0.3247,
    "p_final": 0.3247,
    "ev": -0.1823,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401882285",
@@ -15014,9 +15487,10 @@
    "p_market": 0.2407,
    "p_final": 0.2407,
    "ev": -0.1967,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401882285",
@@ -15034,9 +15508,10 @@
    "p_market": 0.4347,
    "p_final": 0.4347,
    "ev": -0.1676,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401882285",
@@ -15054,9 +15529,10 @@
    "p_market": 0.426,
    "p_final": 0.426,
    "ev": -0.2027,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401882285",
@@ -15074,9 +15550,10 @@
    "p_market": 0.574,
    "p_final": 0.574,
    "ev": -0.1754,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401882285",
@@ -15094,9 +15571,10 @@
    "p_market": 0.5687,
    "p_final": 0.5687,
    "ev": -0.1831,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401882285",
@@ -15114,9 +15592,10 @@
    "p_market": 0.4313,
    "p_final": 0.4313,
    "ev": -0.2114,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883086",
@@ -15134,9 +15613,10 @@
    "p_market": 0.5459,
    "p_final": 0.5459,
    "ev": -0.1575,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883086",
@@ -15154,9 +15634,10 @@
    "p_market": 0.236,
    "p_final": 0.236,
    "ev": -0.2022,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883086",
@@ -15174,9 +15655,10 @@
    "p_market": 0.2181,
    "p_final": 0.2181,
    "ev": -0.2061,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883086",
@@ -15194,9 +15676,10 @@
    "p_market": 0.5495,
    "p_final": 0.5495,
    "ev": -0.1779,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401883086",
@@ -15214,9 +15697,10 @@
    "p_market": 0.4505,
    "p_final": 0.4505,
    "ev": -0.1956,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883086",
@@ -15234,9 +15718,10 @@
    "p_market": 0.5387,
    "p_final": 0.5387,
    "ev": -0.1819,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 0
   },
   {
    "event_id": "401883086",
@@ -15254,9 +15739,10 @@
    "p_market": 0.4613,
    "p_final": 0.4613,
    "ev": -0.1962,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "esp.2"
+   "slug": "esp.2",
+   "result": 1
   },
   {
    "event_id": "401875511",
@@ -15274,9 +15760,10 @@
    "p_market": 0.223,
    "p_final": 0.2231,
    "ev": -0.2072,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875511",
@@ -15294,9 +15781,10 @@
    "p_market": 0.232,
    "p_final": 0.232,
    "ev": -0.2055,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875511",
@@ -15314,9 +15802,10 @@
    "p_market": 0.5451,
    "p_final": 0.5449,
    "ev": -0.1591,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875511",
@@ -15334,9 +15823,10 @@
    "p_market": 0.6045,
    "p_final": 0.5976,
    "ev": -0.1796,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875511",
@@ -15354,9 +15844,10 @@
    "p_market": 0.3955,
    "p_final": 0.4024,
    "ev": -0.1948,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875511",
@@ -15374,9 +15865,10 @@
    "p_market": 0.4565,
    "p_final": 0.4567,
    "ev": -0.2042,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875511",
@@ -15394,9 +15886,10 @@
    "p_market": 0.5435,
    "p_final": 0.5433,
    "ev": -0.1872,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875508",
@@ -15414,9 +15907,10 @@
    "p_market": 0.3559,
    "p_final": 0.3565,
    "ev": -0.1791,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875508",
@@ -15434,9 +15928,10 @@
    "p_market": 0.2572,
    "p_final": 0.2573,
    "ev": -0.1968,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875508",
@@ -15454,9 +15949,10 @@
    "p_market": 0.3868,
    "p_final": 0.3863,
    "ev": -0.177,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875508",
@@ -15474,9 +15970,10 @@
    "p_market": 0.574,
    "p_final": 0.5671,
    "ev": -0.1854,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875508",
@@ -15494,9 +15991,10 @@
    "p_market": 0.426,
    "p_final": 0.4329,
    "ev": -0.1897,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875508",
@@ -15514,9 +16012,10 @@
    "p_market": 0.6197,
    "p_final": 0.6202,
    "ev": -0.1727,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875508",
@@ -15534,9 +16033,10 @@
    "p_market": 0.3803,
    "p_final": 0.3798,
    "ev": -0.2236,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875510",
@@ -15554,9 +16054,10 @@
    "p_market": 0.3247,
    "p_final": 0.3242,
    "ev": -0.1835,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875510",
@@ -15574,9 +16075,10 @@
    "p_market": 0.2407,
    "p_final": 0.2406,
    "ev": -0.197,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875510",
@@ -15594,9 +16096,10 @@
    "p_market": 0.4347,
    "p_final": 0.4352,
    "ev": -0.1666,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875510",
@@ -15614,9 +16117,10 @@
    "p_market": 0.3955,
    "p_final": 0.4074,
    "ev": -0.1848,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401875510",
@@ -15634,9 +16138,10 @@
    "p_market": 0.6045,
    "p_final": 0.5926,
    "ev": -0.1865,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875510",
@@ -15654,9 +16159,10 @@
    "p_market": 0.574,
    "p_final": 0.5734,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 1
   },
   {
    "event_id": "401875510",
@@ -15674,9 +16180,10 @@
    "p_market": 0.426,
    "p_final": 0.4266,
    "ev": -0.2016,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "ned.1"
+   "slug": "ned.1",
+   "result": 0
   },
   {
    "event_id": "401878915",
@@ -15694,9 +16201,10 @@
    "p_market": 0.4935,
    "p_final": 0.4935,
    "ev": -0.1604,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878915",
@@ -15714,9 +16222,10 @@
    "p_market": 0.2478,
    "p_final": 0.2478,
    "ev": -0.1943,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878915",
@@ -15734,9 +16243,10 @@
    "p_market": 0.2587,
    "p_final": 0.2587,
    "ev": -0.1923,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878915",
@@ -15754,9 +16264,10 @@
    "p_market": 0.5833,
    "p_final": 0.5833,
    "ev": -0.1723,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878915",
@@ -15774,9 +16285,10 @@
    "p_market": 0.4167,
    "p_final": 0.4167,
    "ev": -0.2021,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878915",
@@ -15794,9 +16306,10 @@
    "p_market": 0.4945,
    "p_final": 0.4945,
    "ev": -0.194,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878915",
@@ -15814,9 +16327,10 @@
    "p_market": 0.5055,
    "p_final": 0.5055,
    "ev": -0.1919,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878913",
@@ -15834,9 +16348,10 @@
    "p_market": 0.3967,
    "p_final": 0.3967,
    "ev": -0.172,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878913",
@@ -15854,9 +16369,10 @@
    "p_market": 0.2663,
    "p_final": 0.2663,
    "ev": -0.1916,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878913",
@@ -15874,9 +16390,10 @@
    "p_market": 0.3371,
    "p_final": 0.3371,
    "ev": -0.1802,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878913",
@@ -15894,9 +16411,10 @@
    "p_market": 0.5495,
    "p_final": 0.5495,
    "ev": -0.1779,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878913",
@@ -15914,9 +16432,10 @@
    "p_market": 0.4505,
    "p_final": 0.4505,
    "ev": -0.1956,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878913",
@@ -15934,9 +16453,10 @@
    "p_market": 0.3917,
    "p_final": 0.3917,
    "ev": -0.2161,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878913",
@@ -15954,9 +16474,10 @@
    "p_market": 0.6083,
    "p_final": 0.6083,
    "ev": -0.1733,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878911",
@@ -15974,9 +16495,10 @@
    "p_market": 0.3806,
    "p_final": 0.3806,
    "ev": -0.1728,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878911",
@@ -15994,9 +16516,10 @@
    "p_market": 0.2752,
    "p_final": 0.2752,
    "ev": -0.1882,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878911",
@@ -16014,9 +16537,10 @@
    "p_market": 0.3442,
    "p_final": 0.3442,
    "ev": -0.1776,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878911",
@@ -16034,9 +16558,10 @@
    "p_market": 0.5224,
    "p_final": 0.5224,
    "ev": -0.1798,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878911",
@@ -16054,9 +16579,10 @@
    "p_market": 0.4776,
    "p_final": 0.4776,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878911",
@@ -16074,9 +16600,10 @@
    "p_market": 0.3768,
    "p_final": 0.3768,
    "ev": -0.2297,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878911",
@@ -16094,9 +16621,10 @@
    "p_market": 0.6232,
    "p_final": 0.6232,
    "ev": -0.176,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878912",
@@ -16114,9 +16642,10 @@
    "p_market": 0.4155,
    "p_final": 0.4155,
    "ev": -0.1685,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878912",
@@ -16134,9 +16663,10 @@
    "p_market": 0.2591,
    "p_final": 0.2591,
    "ev": -0.1911,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878912",
@@ -16154,9 +16684,10 @@
    "p_market": 0.3254,
    "p_final": 0.3254,
    "ev": -0.1804,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878912",
@@ -16174,9 +16705,10 @@
    "p_market": 0.5833,
    "p_final": 0.5833,
    "ev": -0.1723,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401878912",
@@ -16194,9 +16726,10 @@
    "p_market": 0.4167,
    "p_final": 0.4167,
    "ev": -0.2021,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878912",
@@ -16214,9 +16747,10 @@
    "p_market": 0.4176,
    "p_final": 0.4176,
    "ev": -0.2184,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 0
   },
   {
    "event_id": "401878912",
@@ -16234,9 +16768,10 @@
    "p_market": 0.5824,
    "p_final": 0.5824,
    "ev": -0.183,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "bel.1"
+   "slug": "bel.1",
+   "result": 1
   },
   {
    "event_id": "401885366",
@@ -16254,9 +16789,10 @@
    "p_market": 0.3884,
    "p_final": 0.3883,
    "ev": -0.1728,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885366",
@@ -16274,9 +16810,10 @@
    "p_market": 0.2979,
    "p_final": 0.2979,
    "ev": -0.1855,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885366",
@@ -16294,9 +16831,10 @@
    "p_market": 0.3137,
    "p_final": 0.3138,
    "ev": -0.1825,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885366",
@@ -16314,9 +16852,10 @@
    "p_market": 0.4303,
    "p_final": 0.4292,
    "ev": -0.1967,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885366",
@@ -16334,9 +16873,10 @@
    "p_market": 0.5697,
    "p_final": 0.5708,
    "ev": -0.1694,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885366",
@@ -16354,9 +16894,10 @@
    "p_market": 0.388,
    "p_final": 0.3879,
    "ev": -0.2237,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885366",
@@ -16374,9 +16915,10 @@
    "p_market": 0.612,
    "p_final": 0.6121,
    "ev": -0.1761,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885364",
@@ -16394,9 +16936,10 @@
    "p_market": 0.5129,
    "p_final": 0.5131,
    "ev": -0.1636,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885364",
@@ -16414,9 +16957,10 @@
    "p_market": 0.2709,
    "p_final": 0.2709,
    "ev": -0.2009,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885364",
@@ -16434,9 +16978,10 @@
    "p_market": 0.2162,
    "p_final": 0.216,
    "ev": -0.214,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885364",
@@ -16454,9 +16999,10 @@
    "p_market": 0.4303,
    "p_final": 0.4212,
    "ev": -0.2115,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885364",
@@ -16474,9 +17020,10 @@
    "p_market": 0.5697,
    "p_final": 0.5788,
    "ev": -0.1579,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885364",
@@ -16494,9 +17041,10 @@
    "p_market": 0.5055,
    "p_final": 0.5058,
    "ev": -0.1913,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885364",
@@ -16514,9 +17062,10 @@
    "p_market": 0.4945,
    "p_final": 0.4942,
    "ev": -0.1946,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401888217",
@@ -16681,9 +17230,10 @@
    "p_market": 0.6266,
    "p_final": 0.6273,
    "ev": -0.1474,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888218",
@@ -16701,9 +17251,10 @@
    "p_market": 0.2086,
    "p_final": 0.2084,
    "ev": -0.2054,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 1
   },
   {
    "event_id": "401888218",
@@ -16721,9 +17272,10 @@
    "p_market": 0.1648,
    "p_final": 0.1643,
    "ev": -0.2179,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888218",
@@ -16741,9 +17293,10 @@
    "p_market": 0.6045,
    "p_final": 0.5968,
    "ev": -0.1808,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888218",
@@ -16761,9 +17314,10 @@
    "p_market": 0.3955,
    "p_final": 0.4032,
    "ev": -0.1931,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 1
   },
   {
    "event_id": "401888218",
@@ -16781,9 +17335,10 @@
    "p_market": 0.3728,
    "p_final": 0.3737,
    "ev": -0.22,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888218",
@@ -16801,9 +17356,10 @@
    "p_market": 0.6272,
    "p_final": 0.6263,
    "ev": -0.1718,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 1
   },
   {
    "event_id": "401888216",
@@ -16821,9 +17377,10 @@
    "p_market": 0.8256,
    "p_final": 0.8254,
    "ev": -0.1381,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888216",
@@ -16841,9 +17398,10 @@
    "p_market": 0.1092,
    "p_final": 0.1094,
    "ev": -0.2903,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 1
   },
   {
    "event_id": "401888216",
@@ -16861,9 +17419,10 @@
    "p_market": 0.0652,
    "p_final": 0.0652,
    "ev": -0.3242,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888216",
@@ -16881,9 +17440,10 @@
    "p_market": 0.4888,
    "p_final": 0.4845,
    "ev": -0.1938,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888216",
@@ -16901,9 +17461,10 @@
    "p_market": 0.5112,
    "p_final": 0.5155,
    "ev": -0.1759,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 1
   },
   {
    "event_id": "401888216",
@@ -16921,9 +17482,10 @@
    "p_market": 0.388,
    "p_final": 0.388,
    "ev": -0.2235,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 0
   },
   {
    "event_id": "401888216",
@@ -16941,9 +17503,10 @@
    "p_market": 0.612,
    "p_final": 0.612,
    "ev": -0.1762,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "tur.1"
+   "slug": "tur.1",
+   "result": 1
   },
   {
    "event_id": "401896706",
@@ -16961,9 +17524,10 @@
    "p_market": 0.3153,
    "p_final": 0.3153,
    "ev": -0.1787,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896706",
@@ -16981,9 +17545,10 @@
    "p_market": 0.2946,
    "p_final": 0.2946,
    "ev": -0.1817,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896706",
@@ -17001,9 +17566,10 @@
    "p_market": 0.3901,
    "p_final": 0.3901,
    "ev": -0.169,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896706",
@@ -17021,9 +17587,10 @@
    "p_market": 0.4167,
    "p_final": 0.4167,
    "ev": -0.2021,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896706",
@@ -17041,9 +17608,10 @@
    "p_market": 0.5833,
    "p_final": 0.5833,
    "ev": -0.1723,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896706",
@@ -17061,9 +17629,10 @@
    "p_market": 0.612,
    "p_final": 0.612,
    "ev": -0.1762,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896706",
@@ -17081,9 +17650,10 @@
    "p_market": 0.388,
    "p_final": 0.388,
    "ev": -0.2235,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896708",
@@ -17101,9 +17671,10 @@
    "p_market": 0.1547,
    "p_final": 0.1547,
    "ev": -0.2301,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896708",
@@ -17121,9 +17692,10 @@
    "p_market": 0.2279,
    "p_final": 0.2279,
    "ev": -0.21,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896708",
@@ -17141,9 +17713,10 @@
    "p_market": 0.6174,
    "p_final": 0.6174,
    "ev": -0.1524,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896708",
@@ -17161,9 +17734,10 @@
    "p_market": 0.5112,
    "p_final": 0.5112,
    "ev": -0.1828,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896708",
@@ -17181,9 +17755,10 @@
    "p_market": 0.4888,
    "p_final": 0.4888,
    "ev": -0.1867,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896708",
@@ -17201,9 +17776,10 @@
    "p_market": 0.3803,
    "p_final": 0.3803,
    "ev": -0.2226,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896708",
@@ -17221,9 +17797,10 @@
    "p_market": 0.6197,
    "p_final": 0.6197,
    "ev": -0.1734,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896705",
@@ -17241,9 +17818,10 @@
    "p_market": 0.4547,
    "p_final": 0.4547,
    "ev": -0.1685,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896705",
@@ -17261,9 +17839,10 @@
    "p_market": 0.2769,
    "p_final": 0.2769,
    "ev": -0.1952,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896705",
@@ -17281,9 +17860,10 @@
    "p_market": 0.2684,
    "p_final": 0.2684,
    "ev": -0.1968,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896705",
@@ -17301,9 +17881,10 @@
    "p_market": 0.4663,
    "p_final": 0.4663,
    "ev": -0.1875,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896705",
@@ -17321,9 +17902,10 @@
    "p_market": 0.5337,
    "p_final": 0.5337,
    "ev": -0.1763,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896705",
@@ -17341,9 +17923,10 @@
    "p_market": 0.4458,
    "p_final": 0.4458,
    "ev": -0.204,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896705",
@@ -17361,9 +17944,10 @@
    "p_market": 0.5542,
    "p_final": 0.5542,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 7,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   }
  ],
  "vetoed": [],
@@ -17432,6 +18016,11 @@
    "ts": "2026-12-19T05:41:50.034061+00:00",
    "bankroll": 98.92,
    "event": "postawiono 1"
+  },
+  {
+   "ts": "2026-12-19T23:28:49.741927+00:00",
+   "bankroll": 100.29,
+   "event": "rozliczono 1"
   }
  ],
  "algo_history": [
