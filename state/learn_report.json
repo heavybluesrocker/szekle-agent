@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "secs": 14.4,
+ "date": "2026-12-19",
+ "secs": 14.0,
  "n_test": 1658,
  "grid_logloss": {
   "120d/xg0.0/k0.5": 1.0054,
@@ -136,6 +136,12 @@
    "w_shrunk": 0.014
   }
  },
+ "extra_leagues": {
+  "n": 1,
+  "min_n": 75,
+  "w_opt": null,
+  "weight": 0.0
+ },
  "roi_by_threshold": {
   "0.0": {
    "n": 0,
@@ -176,20 +182,20 @@
  "applied": [
   {
    "key": "blend.1x2",
-   "old": 0.018,
-   "new": 0.009,
+   "old": 0.009,
+   "new": 0.004,
    "reason": "optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)"
   },
   {
    "key": "blend.ou",
-   "old": 0.228,
-   "new": 0.239,
+   "old": 0.239,
+   "new": 0.244,
    "reason": "optymalna waga O/U = 0.25"
   },
   {
    "key": "blend.ah",
-   "old": 0.015,
-   "new": 0.007,
+   "old": 0.007,
+   "new": 0.004,
    "reason": "AH: 80% wagi 1x2 (brak historii AH)"
   }
  ],

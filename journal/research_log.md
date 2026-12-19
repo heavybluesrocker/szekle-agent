@@ -62,3 +62,18 @@ Research zapisałem w `state/research_2026-12-18.json`. Na koniec `journal/komen
 - [clubfokus.de – kontuzja w Osnabrück](https://clubfokus.de/hiobsbotschaft-vor-fcn-spiel-einziger-osnabruecker-torschuetze-seit-fast-zwei-monaten-faellt-aus/)
 - [t-online.de – liveticker](https://www.t-online.de/sport/live-ticker/fussball/2-bundesliga/sdc_fm-59726/nuernberg-osnabrueck-2-bundesliga-im-liveticker.html)
 
+
+## 2026-12-19 06:41 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.353 (Claude Code)_
+
+**Podsumowanie:** Dziś był tylko jeden typ i nie zawetowałem go: X1 (explore), Liverpool–Tottenham, Poniżej 3.5 gola @1.571, Anfield, sobota 19.12, 17:30 GMT. Termin jest potwierdzony, nic nie wskazuje na przełożenie.
+
+- **Liverpool:** nie zagrają Gravenberch, Bradley, Ekitike, Leoni i Endo. Van Dijk (kolano) to poważna wątpliwość, opuścił już trzy ostatnie mecze.
+- **Tottenham:** wracają Tonali i van Hecke. Brakuje Adarabioyo, Williams-Barnetta i Savio.
+- **Forma:** Liverpool ostatnio zremisował 0:0 z Leeds, Spurs dwa razy 1:1. Zapowiedzi spodziewają się wyrównanego meczu z małą liczbą goli.
+
+Żadna z tych informacji nie podważa Undera, a nieobecność Van Dijka model w dużej mierze już widział w ostatnich trzech meczach. Wyniki researchu ze źródłami zapisałem w `state/research_2026-12-19.json`. Jedno ze źródeł, zapowiedź Squawki, zablokowało pobranie strony (błąd 403), więc znam ją tylko ze skrótu w wynikach wyszukiwania.
+
+Na końcu `journal/komentarz.md` dopisałem sekcję `## 2026-12-19`. Bilans to 2W/1L (saldo 99.92 SZ), ale wszystkie trzy zakłady miały ujemne EV przed meczem, więc wyniki to wariancja. Prawdziwy problem jest systematyczny: rynek jest lepiej skalibrowany od modelu, a walk-forward nie znajduje żadnego zakładu powyżej progów EV (n=0). Parametrów w `config.json` nie zmieniałem, bo żadna zmiana w dozwolonych granicach nie da przewagi przy EV rzędu -5…-15%.
+

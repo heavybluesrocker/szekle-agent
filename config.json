@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "currency": "SZEKLE",
  "start_bankroll": 100.0,
  "fees": {
@@ -16,9 +16,9 @@
   "max_goals": 10
  },
  "blend": {
-  "1x2": 0.009,
-  "ou": 0.239,
-  "ah": 0.007
+  "1x2": 0.004,
+  "ou": 0.244,
+  "ah": 0.004
  },
  "league_weight": {
   "B1": 0.0,
@@ -128,12 +128,12 @@
    0.8
   ],
   "rules.explore_stake_pct": [
-   0.0,
+   0.01,
    0.02
   ],
   "rules.explore_min_edge": [
    -0.08,
-   0.0
+   -0.03
   ],
   "model.half_life_days": [
    60,

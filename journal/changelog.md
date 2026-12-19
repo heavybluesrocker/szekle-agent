@@ -52,3 +52,8 @@
 - Dodano 11 lig: Argentyna, Austria, Brazylia, Chiny, Dania, Japonia, Meksyk, Norwegia, Rosja, Szwecja, USA.
 - Waga modelu w tych ligach = 0 (decydują same kursy), dopóki co najmniej 75 meczów z obserwacjami O/U nie pokaże, że model pomaga.
 - Mecze zakończone dogrywką lub karnymi rozliczane są wg 90 minut: 1X2 jako remis, gole i handicap jako zwrot.
+
+## v7 — 2026-12-19 06:40 (nauka z historii)
+- `blend.1x2`: 0.009 → **0.004** — optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)
+- `blend.ou`: 0.239 → **0.244** — optymalna waga O/U = 0.25
+- `blend.ah`: 0.007 → **0.004** — AH: 80% wagi 1x2 (brak historii AH)
