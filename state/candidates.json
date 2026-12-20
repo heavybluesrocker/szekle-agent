@@ -1,45 +1,45 @@
 {
- "date": "2026-12-19",
- "created": "2026-12-19T05:40:37.698723+00:00",
- "algo_version": 7,
- "bankroll": 99.92,
- "fixtures": 86,
- "evaluated": 602,
+ "date": "2026-12-20",
+ "created": "2026-12-20T05:34:38.523681+00:00",
+ "algo_version": 8,
+ "bankroll": 100.29,
+ "fixtures": 49,
+ "evaluated": 336,
  "picks": [
   {
    "id": "X1",
    "type": "explore",
    "legs": [
     {
-     "event_id": "401879200",
-     "league": "E0",
-     "kickoff": "2026-12-19T17:30:00+00:00",
-     "home": "Liverpool",
-     "away": "Tottenham Hotspur",
-     "fd_home": "Liverpool",
-     "fd_away": "Tottenham",
+     "event_id": "401885359",
+     "league": "P1",
+     "kickoff": "2026-12-20T20:30:00+00:00",
+     "home": "Santa Clara",
+     "away": "Vitória de Guimaraes",
+     "fd_home": "Santa Clara",
+     "fd_away": "Guimaraes",
      "market": "ou",
      "sel": "U",
-     "line": 3.5,
-     "odds": 1.571,
-     "p_model": 0.7511,
-     "p_market": 0.6128,
-     "p_final": 0.6803,
-     "ev": -0.0661,
-     "edge_pre_tax": 0.069,
+     "line": 2.5,
+     "odds": 1.69,
+     "p_model": 0.701,
+     "p_market": 0.5542,
+     "p_final": 0.6267,
+     "ev": -0.0757,
+     "edge_pre_tax": 0.0589,
      "lambda": [
-      1.601,
-      0.93
+      1.076,
+      0.834
      ],
-     "label": "Poniżej 3.5 gola",
+     "label": "Poniżej 2.5 gola",
      "reject": [
-      "EV -6.6% < 4%"
+      "EV -7.6% < 4%"
      ]
     }
    ],
-   "odds": 1.571,
-   "p": 0.6803,
-   "ev": -0.0661,
+   "odds": 1.69,
+   "p": 0.6267,
+   "ev": -0.0757,
    "stake": 1.0,
    "kelly_raw": 0.0
   }
@@ -47,268 +47,266 @@
  "unmapped": [],
  "near_misses": [
   {
-   "event_id": "401879199",
-   "league": "E0",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "home": "Manchester City",
-   "away": "Hull City",
-   "fd_home": "Man City",
-   "fd_away": "Hull",
+   "event_id": "401875504",
+   "league": "N1",
+   "kickoff": "2026-12-20T13:30:00+00:00",
+   "home": "SC Cambuur",
+   "away": "FC Groningen",
+   "fd_home": "Cambuur",
+   "fd_away": "Groningen",
    "market": "ou",
-   "sel": "U",
+   "sel": "O",
    "line": 3.5,
-   "odds": 1.741,
-   "p_model": 0.7031,
-   "p_market": 0.5504,
-   "p_final": 0.6249,
-   "ev": -0.0509,
-   "edge_pre_tax": 0.0877,
+   "odds": 2.0,
+   "p_model": 0.6256,
+   "p_market": 0.4663,
+   "p_final": 0.545,
+   "ev": -0.0504,
+   "edge_pre_tax": 0.09,
    "lambda": [
-    1.81,
-    0.94
+    2.217,
+    2.098
    ],
-   "label": "Poniżej 3.5 gola",
+   "label": "Powyżej 3.5 gola",
    "reject": [
-    "EV -5.1% < 4%",
+    "EV -5.0% < 4%",
     "model zbyt mocno odbiega od rynku (podejrzenie braku informacji)"
    ]
   },
   {
-   "event_id": "401879200",
+   "event_id": "401885359",
+   "league": "P1",
+   "kickoff": "2026-12-20T20:30:00+00:00",
+   "home": "Santa Clara",
+   "away": "Vitória de Guimaraes",
+   "fd_home": "Santa Clara",
+   "fd_away": "Guimaraes",
+   "market": "ou",
+   "sel": "U",
+   "line": 2.5,
+   "odds": 1.69,
+   "p_model": 0.701,
+   "p_market": 0.5542,
+   "p_final": 0.6267,
+   "ev": -0.0757,
+   "edge_pre_tax": 0.0589,
+   "lambda": [
+    1.076,
+    0.834
+   ],
+   "label": "Poniżej 2.5 gola",
+   "reject": [
+    "EV -7.6% < 4%"
+   ]
+  },
+  {
+   "event_id": "401878738",
    "league": "E0",
-   "kickoff": "2026-12-19T17:30:00+00:00",
-   "home": "Liverpool",
-   "away": "Tottenham Hotspur",
-   "fd_home": "Liverpool",
-   "fd_away": "Tottenham",
+   "kickoff": "2026-12-20T14:00:00+00:00",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "fd_home": "Sunderland",
+   "fd_away": "Crystal Palace",
+   "market": "ou",
+   "sel": "O",
+   "line": 2.5,
+   "odds": 2.05,
+   "p_model": 0.5503,
+   "p_market": 0.4603,
+   "p_final": 0.5047,
+   "ev": -0.0988,
+   "edge_pre_tax": 0.0347,
+   "lambda": [
+    1.721,
+    1.163
+   ],
+   "label": "Powyżej 2.5 gola",
+   "reject": [
+    "EV -9.9% < 4%"
+   ]
+  },
+  {
+   "event_id": "401875506",
+   "league": "N1",
+   "kickoff": "2026-12-20T11:15:00+00:00",
+   "home": "NEC Nijmegen",
+   "away": "ADO Den Haag",
+   "fd_home": "Nijmegen",
+   "fd_away": "Den Haag",
    "market": "ou",
    "sel": "U",
    "line": 3.5,
-   "odds": 1.571,
-   "p_model": 0.7511,
-   "p_market": 0.6128,
-   "p_final": 0.6803,
-   "ev": -0.0661,
-   "edge_pre_tax": 0.069,
+   "odds": 1.8,
+   "p_model": 0.6225,
+   "p_market": 0.5224,
+   "p_final": 0.5718,
+   "ev": -0.1022,
+   "edge_pre_tax": 0.0293,
    "lambda": [
-    1.601,
-    0.93
+    2.024,
+    1.087
    ],
    "label": "Poniżej 3.5 gola",
    "reject": [
-    "EV -6.6% < 4%"
+    "EV -10.2% < 4%"
    ]
   },
   {
-   "event_id": "401879201",
-   "league": "E0",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "home": "Leeds United",
-   "away": "Fulham",
-   "fd_home": "Leeds",
-   "fd_away": "Fulham",
+   "event_id": "401875507",
+   "league": "N1",
+   "kickoff": "2026-12-20T15:45:00+00:00",
+   "home": "Go Ahead Eagles",
+   "away": "Ajax Amsterdam",
+   "fd_home": "Go Ahead Eagles",
+   "fd_away": "Ajax",
    "market": "ou",
    "sel": "U",
-   "line": 2.5,
-   "odds": 1.8,
-   "p_model": 0.6386,
-   "p_market": 0.5285,
-   "p_final": 0.5822,
-   "ev": -0.0859,
-   "edge_pre_tax": 0.048,
-   "lambda": [
-    1.351,
-    0.79
-   ],
-   "label": "Poniżej 2.5 gola",
-   "reject": [
-    "EV -8.6% < 4%"
-   ]
-  },
-  {
-   "event_id": "401888217",
-   "league": "T1",
-   "kickoff": "2026-12-19T10:30:00+00:00",
-   "home": "Konyaspor",
-   "away": "Eyupspor",
-   "fd_home": "Konyaspor",
-   "fd_away": "Eyupspor",
-   "market": "ou",
-   "sel": "U",
-   "line": 2.5,
-   "odds": 1.952,
-   "p_model": 0.5721,
-   "p_market": 0.4776,
-   "p_final": 0.5237,
-   "ev": -0.109,
-   "edge_pre_tax": 0.0224,
-   "lambda": [
-    1.757,
-    0.634
-   ],
-   "label": "Poniżej 2.5 gola",
-   "reject": [
-    "EV -10.9% < 4%"
-   ]
-  },
-  {
-   "event_id": "401878740",
-   "league": "E0",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "fd_home": "Bournemouth",
-   "fd_away": "Coventry",
-   "market": "ou",
-   "sel": "O",
    "line": 3.5,
-   "odds": 2.35,
-   "p_model": 0.4751,
-   "p_market": 0.3951,
-   "p_final": 0.4342,
-   "ev": -0.1125,
-   "edge_pre_tax": 0.0203,
+   "odds": 1.87,
+   "p_model": 0.5955,
+   "p_market": 0.5,
+   "p_final": 0.5472,
+   "ev": -0.1081,
+   "edge_pre_tax": 0.023,
    "lambda": [
-    2.629,
-    0.926
+    1.113,
+    2.119
    ],
-   "label": "Powyżej 3.5 gola",
+   "label": "Poniżej 3.5 gola",
    "reject": [
-    "EV -11.2% < 4%"
+    "EV -10.8% < 4%"
    ]
   },
   {
-   "event_id": "401882762",
+   "event_id": "401882763",
    "league": "SP1",
-   "kickoff": "2026-12-19T20:00:00+00:00",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "fd_home": "Barcelona",
-   "fd_away": "Sociedad",
+   "kickoff": "2026-12-20T20:00:00+00:00",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "fd_home": "La Coruna",
+   "fd_away": "Real Madrid",
+   "market": "ou",
+   "sel": "U",
+   "line": 3.5,
+   "odds": 1.909,
+   "p_model": 0.6878,
+   "p_market": 0.4943,
+   "p_final": 0.5268,
+   "ev": -0.1234,
+   "edge_pre_tax": 0.0057,
+   "lambda": [
+    0.766,
+    2.053
+   ],
+   "label": "Poniżej 3.5 gola",
+   "reject": [
+    "EV -12.3% < 4%",
+    "model zbyt mocno odbiega od rynku (podejrzenie braku informacji)"
+   ]
+  },
+  {
+   "event_id": "401896704",
+   "league": "G1",
+   "kickoff": "2026-12-20T15:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "Panetolikos",
+   "fd_home": "Olympiakos",
+   "fd_away": "Panetolikos",
    "market": "1x2",
    "sel": "H",
    "line": null,
-   "odds": 1.167,
-   "p_model": 0.8988,
-   "p_market": 0.8472,
-   "p_final": 0.8472,
-   "ev": -0.1326,
-   "edge_pre_tax": -0.0115,
+   "odds": 1.071,
+   "p_model": 0.8399,
+   "p_market": 0.9227,
+   "p_final": 0.9207,
+   "ev": -0.1331,
+   "edge_pre_tax": -0.0136,
    "lambda": [
-    4.416,
-    1.038
+    2.59,
+    0.403
    ],
-   "label": "1 — wygrana Barcelona",
+   "label": "1 — wygrana Olympiacos",
    "reject": [
     "EV -13.3% < 4%",
     "kurs poza zakresem"
    ]
   },
   {
-   "event_id": "401888216",
-   "league": "T1",
-   "kickoff": "2026-12-19T16:00:00+00:00",
-   "home": "Galatasaray",
-   "away": "Alanyaspor",
-   "fd_home": "Galatasaray",
-   "fd_away": "Alanyaspor",
-   "market": "1x2",
-   "sel": "H",
-   "line": null,
-   "odds": 1.19,
-   "p_model": 0.797,
-   "p_market": 0.8256,
-   "p_final": 0.8254,
-   "ev": -0.1381,
-   "edge_pre_tax": -0.0174,
+   "event_id": "401885017",
+   "league": "D2",
+   "kickoff": "2026-12-20T12:30:00+00:00",
+   "home": "Hannover 96",
+   "away": "Kaiserslautern",
+   "fd_home": "Hannover",
+   "fd_away": "Kaiserslautern",
+   "market": "ou",
+   "sel": "U",
+   "line": 3.5,
+   "odds": 1.556,
+   "p_model": 0.6807,
+   "p_market": 0.6125,
+   "p_final": 0.6369,
+   "ev": -0.1343,
+   "edge_pre_tax": -0.0092,
    "lambda": [
-    2.826,
-    0.752
+    1.563,
+    1.287
    ],
-   "label": "1 — wygrana Galatasaray",
+   "label": "Poniżej 3.5 gola",
    "reject": [
-    "EV -13.8% < 4%",
-    "kurs poza zakresem"
+    "EV -13.4% < 4%"
    ]
   },
   {
-   "event_id": "401879199",
-   "league": "E0",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "home": "Manchester City",
-   "away": "Hull City",
-   "fd_home": "Man City",
-   "fd_away": "Hull",
-   "market": "1x2",
-   "sel": "H",
-   "line": null,
-   "odds": 1.21,
-   "p_model": 0.572,
-   "p_market": 0.8124,
-   "p_final": 0.8105,
-   "ev": -0.1396,
-   "edge_pre_tax": -0.0189,
+   "event_id": "401874777",
+   "league": "I1",
+   "kickoff": "2026-12-20T19:45:00+00:00",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "fd_home": "Atalanta",
+   "fd_away": "Napoli",
+   "market": "ou",
+   "sel": "U",
+   "line": 3.5,
+   "odds": 1.69,
+   "p_model": 0.6958,
+   "p_market": 0.5652,
+   "p_final": 0.5868,
+   "ev": -0.1346,
+   "edge_pre_tax": -0.0085,
    "lambda": [
-    1.81,
-    0.94
+    1.312,
+    1.471
    ],
-   "label": "1 — wygrana Manchester City",
+   "label": "Poniżej 3.5 gola",
    "reject": [
-    "EV -14.0% < 4%",
-    "kurs poza zakresem",
-    "model zbyt mocno odbiega od rynku (podejrzenie braku informacji)"
+    "EV -13.5% < 4%"
    ]
   },
   {
-   "event_id": "401878740",
-   "league": "E0",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "fd_home": "Bournemouth",
-   "fd_away": "Coventry",
-   "market": "1x2",
-   "sel": "H",
-   "line": null,
-   "odds": 1.4,
-   "p_model": 0.7331,
-   "p_market": 0.7001,
-   "p_final": 0.7004,
-   "ev": -0.1421,
-   "edge_pre_tax": -0.0195,
+   "event_id": "401885365",
+   "league": "P1",
+   "kickoff": "2026-12-20T18:00:00+00:00",
+   "home": "Estrela",
+   "away": "Maritimo",
+   "fd_home": "Estrela",
+   "fd_away": "Maritimo",
+   "market": "ou",
+   "sel": "O",
+   "line": 2.5,
+   "odds": 1.909,
+   "p_model": 0.5521,
+   "p_market": 0.4888,
+   "p_final": 0.5201,
+   "ev": -0.1346,
+   "edge_pre_tax": -0.0071,
    "lambda": [
-    2.629,
-    0.926
+    1.758,
+    1.133
    ],
-   "label": "1 — wygrana AFC Bournemouth",
+   "label": "Powyżej 2.5 gola",
    "reject": [
-    "EV -14.2% < 4%"
-   ]
-  },
-  {
-   "event_id": "401880084",
-   "league": "E1",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "home": "Middlesbrough",
-   "away": "Portsmouth",
-   "fd_home": "Middlesbrough",
-   "fd_away": "Portsmouth",
-   "market": "1x2",
-   "sel": "H",
-   "line": null,
-   "odds": 1.435,
-   "p_model": 0.6028,
-   "p_market": 0.6824,
-   "p_final": 0.6824,
-   "ev": -0.1436,
-   "edge_pre_tax": -0.0209,
-   "lambda": [
-    1.72,
-    0.737
-   ],
-   "label": "1 — wygrana Middlesbrough",
-   "reject": [
-    "EV -14.4% < 4%"
+    "EV -13.5% < 4%"
    ]
   }
  ],

@@ -57,3 +57,22 @@
 - `blend.1x2`: 0.009 → **0.004** — optymalna waga modelu vs rynek = 0.00 (wygładzone 50/50)
 - `blend.ou`: 0.239 → **0.244** — optymalna waga O/U = 0.25
 - `blend.ah`: 0.007 → **0.004** — AH: 80% wagi 1x2 (brak historii AH)
+
+## v8 — 2026-12-20 06:34 (nauka z historii)
+- `blend.1x2`: 0.004 → **0.031** — optymalna waga modelu vs rynek = 0.06 live1x2 w=0.5 (n=330) liveOU w=0.25 (n=220) (wygładzone 50/50)
+- `blend.ou`: 0.244 → **0.247** — optymalna waga O/U = 0.25
+- `blend.ah`: 0.004 → **0.025** — AH: 80% wagi 1x2 (brak historii AH)
+- `league_weight.B1`: 0.0 → **0.76** — backtest ligi B1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000)
+- `league_weight.D2`: 0.86 → **1.45** — backtest ligi D2: optymalna waga modelu 0.15 (n=81, Δlog-loss +0.0001)
+- `league_weight.SC0`: 0.0 → **0.76** — backtest ligi SC0: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000)
+- `league_weight.E1`: 0.0 → **0.56** — backtest ligi E1: optymalna waga modelu 0.00 (n=157, Δlog-loss +0.0000)
+- `league_weight.E2`: 0.0 → **0.61** — backtest ligi E2: optymalna waga modelu 0.00 (n=129, Δlog-loss +0.0000)
+- `league_weight.E3`: 0.0 → **0.62** — backtest ligi E3: optymalna waga modelu 0.00 (n=124, Δlog-loss +0.0000)
+- `league_weight.SP1`: 0.0 → **0.68** — backtest ligi SP1: optymalna waga modelu 0.00 (n=93, Δlog-loss +0.0000)
+- `league_weight.SP2`: 0.0 → **0.65** — backtest ligi SP2: optymalna waga modelu 0.00 (n=110, Δlog-loss +0.0000)
+- `league_weight.I2`: 0.0 → **0.62** — backtest ligi I2: optymalna waga modelu 0.00 (n=120, Δlog-loss +0.0000)
+- `league_weight.F1`: 0.0 → **0.71** — backtest ligi F1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000)
+- `league_weight.F2`: 0.53 → **1.19** — backtest ligi F2: optymalna waga modelu 0.10 (n=72, Δlog-loss +0.0001)
+- `league_weight.I1`: 0.0 → **0.67** — backtest ligi I1: optymalna waga modelu 0.00 (n=100, Δlog-loss +0.0000)
+- `league_weight.G1`: 0.0 → **0.77** — backtest ligi G1: optymalna waga modelu 0.00 (n=61, Δlog-loss +0.0000)
+- `league_weight.D1`: 0.29 → **0.96** — backtest ligi D1: optymalna waga modelu 0.05 (n=81, Δlog-loss +0.0001)

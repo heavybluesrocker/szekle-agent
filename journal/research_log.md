@@ -77,3 +77,23 @@ _Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.35
 
 Na końcu `journal/komentarz.md` dopisałem sekcję `## 2026-12-19`. Bilans to 2W/1L (saldo 99.92 SZ), ale wszystkie trzy zakłady miały ujemne EV przed meczem, więc wyniki to wariancja. Prawdziwy problem jest systematyczny: rynek jest lepiej skalibrowany od modelu, a walk-forward nie znajduje żadnego zakładu powyżej progów EV (n=0). Parametrów w `config.json` nie zmieniałem, bo żadna zmiana w dozwolonych granicach nie da przewagi przy EV rzędu -5…-15%.
 
+
+## 2026-12-20 06:36 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.353 (Claude Code)_
+
+Dziś nie ma weta: jedyny typ, X1 (Santa Clara – Vitória Guimarães, Poniżej 2.5 @1.69, explore), przechodzi bez zmian. Zapisałem `state/research_2026-12-20.json` i dopisałem sekcję `## 2026-12-20` na końcu `journal/komentarz.md`. Nie zmieniałem żadnych parametrów.
+
+- **Termin i składy:** mecz odbędzie się zgodnie z planem, dziś o 20:30 UTC na Estádio de São Miguel. Zapowiedzi nie podają kontuzji ani zawieszeń, a przewidywane składy są podstawowe.
+- **Co przemawia za Under:** Vitória nie wygrała żadnego z 6 meczów wyjazdowych i w 4 z nich nie strzeliła gola. Santa Clara ma 4 czyste konta w ostatnich 10 meczach. W bezpośrednich meczach pada średnio 2.1 gola.
+- **Niepewność, której model nie zna:** Vitória ma nowego trenera, Álvaro Pacheco. Nie wskazuje to jednak, czy goli będzie więcej, czy mniej, więc nie było podstaw do weta.
+- **Retrospektywa:** bilans to 3W/1L, ale wszystkie cztery zakłady miały ujemne EV przed meczem, więc to wariancja, a nie przewaga. W ledgerze są tylko dwa CLV (-1.8% i +0.5%), a dla B0003 i B0004 ich brakuje. Do tej pory research nie zawetował żadnego typu, więc jego wartości nie da się jeszcze ocenić.
+- **Do sprawdzenia:** dzisiejsza nauka (wersja 8 algorytmu) podniosła wagi modelu w wielu ligach, np. SP1 z 0 do 0.68 i I1 z 0 do 0.67, mimo że backtest w tych ligach daje optymalną wagę 0.00 i zerową poprawę log-loss. Wygląda to na błąd reguły aktualizacji, a nie na sygnał z danych. Zanotowałem to w komentarzu.
+
+Źródła:
+- [SAPO – zapowiedź i przewidywane składy](https://sapo.pt/artigo/santa-clara-x-vitoria-sc-antevisao-ausencias-e-onzes-provaveis-6b2713a01959d570a6588992)
+- [O Minho – Petit przed meczem](https://ominho.pt/petit-quer-resposta-imediata-do-santa-clara-frente-ao-vitoria/)
+- [Gainblers – statystyki](https://gainblers.com/us/bets/football/portugal/primeira-liga/santaclara-vitoriaguimaraes/)
+- [O Jogo – Álvaro Pacheco](https://www.ojogo.pt/futebol/artigo/alvaro-pacheco-temos-de-jogar-com-alma-ambicao-confianca-e-felizes-porque-estamos-a-jogar-pelo-vitoria/18160472)
+- [ESPN – mecz 401885359](https://www.espn.com/soccer/match/_/gameId/401885359)
+
