@@ -42,3 +42,14 @@
 **Stan po rozliczeniu:** saldo 100.29 SZ, zysk +0.29 SZ, ROI +7.2%, bilans 3W/1L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-21 00:50
+
+### B0005 — ✅ WYGRANA (explore, algorytm v8)
+- ✔ Santa Clara – Vitória de Guimaraes **1:1** · Poniżej 2.5 gola @1.69 · p_model 0.70 / p_rynek 0.55 / p_final 0.63
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.48 SZ, wynik **+0.48 SZ**. EV przed meczem -7.6%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 100.77 SZ, zysk +0.77 SZ, ROI +15.4%, bilans 4W/1L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).

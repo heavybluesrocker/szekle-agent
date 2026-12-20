@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-20 06:36 (czas PL) · algorytm v8_
+_Aktualizacja: 2026-12-21 00:50 (czas PL) · algorytm v8_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.29 SZ** | 99.29 | 1.00 | +0.29 | +7.2% | 3W/1L/0V | 0.60 | -0.7% |
+| **100.77 SZ** | 100.77 | 0.00 | +0.77 | +15.4% | 4W/1L/0V | 0.60 | -0.7% |
 
 ## Dzisiejsza selekcja (2026-12-20)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 49 · ocenione selekcje: 336 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0005 | eksploracyjny | Santa Clara – Vitória de Guimaraes: **Poniżej 2.5 gola** @1.69 | 1.69 | 0.63 | -7.6% | 1.00 |  |
+| ✅ | B0005 | eksploracyjny | Santa Clara – Vitória de Guimaraes: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.63 | -7.6% | 1.00 | +0.48 |
 | ✅ | B0004 | eksploracyjny | Liverpool – Tottenham Hotspur: **Poniżej 3.5 gola** @1.571 (2:1) | 1.571 | 0.68 | -6.6% | 1.00 | +0.37 |
 | ❌ | B0003 | eksploracyjny | 1. FC Nürnberg – VfL Osnabruck: **Poniżej 3.5 gola** @1.556 (2:2) | 1.556 | 0.63 | -14.9% | 1.00 | -1.00 |
 | ✅ | B0002 | eksploracyjny | Atromitos – AEK Athens: **2 — wygrana AEK Athens** @1.476 (0:3) | 1.476 | 0.66 | -14.7% | 1.00 | +0.29 |
