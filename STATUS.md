@@ -1,19 +1,20 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-21 00:50 (czas PL) · algorytm v8_
+_Aktualizacja: 2026-12-21 07:11 (czas PL) · algorytm v9_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.77 SZ** | 100.77 | 0.00 | +0.77 | +15.4% | 4W/1L/0V | 0.60 | -0.7% |
+| **100.77 SZ** | 99.77 | 1.00 | +0.77 | +15.4% | 4W/1L/0V | 0.72 | -0.7% |
 
-## Dzisiejsza selekcja (2026-12-20)
+## Dzisiejsza selekcja (2026-12-21)
 
-Mecze w oknie: 49 · ocenione selekcje: 336 · propozycje: 1
+Mecze w oknie: 6 · ocenione selekcje: 35 · propozycje: 1
 
 ## Zakłady (ostatnie 30)
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
+| ⏳ | B0006 | eksploracyjny | Chelsea – Aston Villa: **Powyżej 3.5 gola** @2.25 | 2.25 | 0.45 | -11.5% | 1.00 |  |
 | ✅ | B0005 | eksploracyjny | Santa Clara – Vitória de Guimaraes: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.63 | -7.6% | 1.00 | +0.48 |
 | ✅ | B0004 | eksploracyjny | Liverpool – Tottenham Hotspur: **Poniżej 3.5 gola** @1.571 (2:1) | 1.571 | 0.68 | -6.6% | 1.00 | +0.37 |
 | ❌ | B0003 | eksploracyjny | 1. FC Nürnberg – VfL Osnabruck: **Poniżej 3.5 gola** @1.556 (2:2) | 1.556 | 0.63 | -14.9% | 1.00 | -1.00 |
@@ -22,10 +23,10 @@ Mecze w oknie: 49 · ocenione selekcje: 336 · propozycje: 1
 
 ## Ostatnie zmiany algorytmu
 
+- **v9** (2026-12-21, nauka z historii): `blend.1x2` 0.031→0.036; `blend.ou` 0.247→0.248; `blend.ah` 0.025→0.029; `league_weight.B1` 0.76→0.61; `league_weight.D2` 1.45→1.43; `league_weight.SC0` 0.76→0.61 …
 - **v8** (2026-12-20, nauka z historii): `blend.1x2` 0.004→0.031; `blend.ou` 0.244→0.247; `blend.ah` 0.004→0.025; `league_weight.B1` 0.0→0.76; `league_weight.D2` 0.86→1.45; `league_weight.SC0` 0.0→0.76 …
 - **v7** (2026-12-19, nauka z historii): `blend.1x2` 0.009→0.004; `blend.ou` 0.239→0.244; `blend.ah` 0.007→0.004
 - **v6** (2026-12-18, nauka z historii): `blend.1x2` 0.018→0.009; `blend.ou` 0.228→0.239; `blend.ah` 0.015→0.007
 - **v5** (2026-12-17, nauka z historii): `blend.1x2` 0.037→0.018; `blend.ou` 0.207→0.228; `blend.ah` 0.031→0.015; `league_weight.F2` 0.52→0.53
-- **v4** (2026-12-16, nauka z historii): `blend.1x2` 0.075→0.037; `blend.ou` 0.213→0.207; `blend.ah` 0.062→0.031
 
 Szczegóły: [retrospektywa](journal/retrospektywa.md) · [komentarze agenta](journal/komentarz.md) · [changelog](journal/changelog.md) · pełny panel: `report.html` (pobierz i otwórz w przeglądarce)

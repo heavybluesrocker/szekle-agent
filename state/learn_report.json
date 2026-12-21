@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "secs": 11.0,
+ "date": "2026-12-21",
+ "secs": 10.6,
  "n_test": 1658,
  "grid_logloss": {
   "120d/xg0.0/k0.5": 1.0054,
@@ -24,116 +24,116 @@
  "logloss_market": 0.9807,
  "logloss_model": 0.9966,
  "logloss_blend": null,
- "blend_opt_1x2": 0.058572949946751864,
+ "blend_opt_1x2": 0.04002026342451875,
  "blend_opt_ou": 0.25,
  "league": {
   "B1": {
    "n": 63,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.045
+   "w_shrunk": 0.03
   },
   "D2": {
    "n": 81,
    "improvement": 0.0001,
    "w_opt": 0.15,
-   "w_shrunk": 0.085
+   "w_shrunk": 0.072
   },
   "SC0": {
    "n": 63,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.045
+   "w_shrunk": 0.03
   },
   "E1": {
    "n": 157,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.033
+   "w_shrunk": 0.022
   },
   "E2": {
    "n": 129,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.036
+   "w_shrunk": 0.024
   },
   "E3": {
    "n": 124,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.036
+   "w_shrunk": 0.025
   },
   "N1": {
    "n": 79,
    "improvement": 0.0046,
    "w_opt": 0.55,
-   "w_shrunk": 0.198
+   "w_shrunk": 0.184
   },
   "P1": {
    "n": 63,
    "improvement": 0.0043,
    "w_opt": 0.55,
-   "w_shrunk": 0.176
+   "w_shrunk": 0.162
   },
   "T1": {
    "n": 81,
    "improvement": 0.0047,
    "w_opt": 0.5,
-   "w_shrunk": 0.186
+   "w_shrunk": 0.173
   },
   "SP1": {
    "n": 93,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.04
+   "w_shrunk": 0.027
   },
   "SP2": {
    "n": 110,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.038
+   "w_shrunk": 0.026
   },
   "E0": {
    "n": 100,
    "improvement": 0.0168,
    "w_opt": 0.8,
-   "w_shrunk": 0.306
+   "w_shrunk": 0.293
   },
   "I2": {
    "n": 120,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.037
+   "w_shrunk": 0.025
   },
   "F1": {
    "n": 81,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.042
+   "w_shrunk": 0.028
   },
   "F2": {
    "n": 72,
    "improvement": 0.0001,
    "w_opt": 0.1,
-   "w_shrunk": 0.07
+   "w_shrunk": 0.056
   },
   "I1": {
    "n": 100,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.039
+   "w_shrunk": 0.027
   },
   "G1": {
    "n": 61,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.045
+   "w_shrunk": 0.031
   },
   "D1": {
    "n": 81,
    "improvement": 0.0001,
    "w_opt": 0.05,
-   "w_shrunk": 0.056
+   "w_shrunk": 0.043
   }
  },
  "extra_leagues": {
@@ -182,104 +182,104 @@
  "applied": [
   {
    "key": "blend.1x2",
-   "old": 0.004,
-   "new": 0.031,
-   "reason": "optymalna waga modelu vs rynek = 0.06 live1x2 w=0.5 (n=330) liveOU w=0.25 (n=220) (wygładzone 50/50)"
+   "old": 0.031,
+   "new": 0.036,
+   "reason": "optymalna waga modelu vs rynek = 0.04 live1x2 w=0.25 (n=474) liveOU w=0.25 (n=316) (wygładzone 50/50)"
   },
   {
    "key": "blend.ou",
-   "old": 0.244,
-   "new": 0.247,
+   "old": 0.247,
+   "new": 0.248,
    "reason": "optymalna waga O/U = 0.25"
   },
   {
    "key": "blend.ah",
-   "old": 0.004,
-   "new": 0.025,
+   "old": 0.025,
+   "new": 0.029,
    "reason": "AH: 80% wagi 1x2 (brak historii AH)"
   },
   {
    "key": "league_weight.B1",
-   "old": 0.0,
-   "new": 0.76,
+   "old": 0.76,
+   "new": 0.61,
    "reason": "backtest ligi B1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.D2",
-   "old": 0.86,
-   "new": 1.45,
+   "old": 1.45,
+   "new": 1.43,
    "reason": "backtest ligi D2: optymalna waga modelu 0.15 (n=81, Δlog-loss +0.0001)"
   },
   {
    "key": "league_weight.SC0",
-   "old": 0.0,
-   "new": 0.76,
+   "old": 0.76,
+   "new": 0.61,
    "reason": "backtest ligi SC0: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.E1",
-   "old": 0.0,
-   "new": 0.56,
+   "old": 0.56,
+   "new": 0.45,
    "reason": "backtest ligi E1: optymalna waga modelu 0.00 (n=157, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.E2",
-   "old": 0.0,
-   "new": 0.61,
+   "old": 0.61,
+   "new": 0.49,
    "reason": "backtest ligi E2: optymalna waga modelu 0.00 (n=129, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.E3",
-   "old": 0.0,
-   "new": 0.62,
+   "old": 0.62,
+   "new": 0.49,
    "reason": "backtest ligi E3: optymalna waga modelu 0.00 (n=124, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.SP1",
-   "old": 0.0,
-   "new": 0.68,
+   "old": 0.68,
+   "new": 0.55,
    "reason": "backtest ligi SP1: optymalna waga modelu 0.00 (n=93, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.SP2",
-   "old": 0.0,
-   "new": 0.65,
+   "old": 0.65,
+   "new": 0.52,
    "reason": "backtest ligi SP2: optymalna waga modelu 0.00 (n=110, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.I2",
-   "old": 0.0,
-   "new": 0.62,
+   "old": 0.62,
+   "new": 0.5,
    "reason": "backtest ligi I2: optymalna waga modelu 0.00 (n=120, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.F1",
-   "old": 0.0,
-   "new": 0.71,
+   "old": 0.71,
+   "new": 0.57,
    "reason": "backtest ligi F1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.F2",
-   "old": 0.53,
-   "new": 1.19,
+   "old": 1.19,
+   "new": 1.12,
    "reason": "backtest ligi F2: optymalna waga modelu 0.10 (n=72, Δlog-loss +0.0001)"
   },
   {
    "key": "league_weight.I1",
-   "old": 0.0,
-   "new": 0.67,
+   "old": 0.67,
+   "new": 0.53,
    "reason": "backtest ligi I1: optymalna waga modelu 0.00 (n=100, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.G1",
-   "old": 0.0,
-   "new": 0.77,
+   "old": 0.77,
+   "new": 0.61,
    "reason": "backtest ligi G1: optymalna waga modelu 0.00 (n=61, Δlog-loss +0.0000)"
   },
   {
    "key": "league_weight.D1",
-   "old": 0.29,
-   "new": 0.96,
+   "old": 0.96,
+   "new": 0.86,
    "reason": "backtest ligi D1: optymalna waga modelu 0.05 (n=81, Δlog-loss +0.0001)"
   }
  ],

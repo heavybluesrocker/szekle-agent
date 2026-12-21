@@ -97,3 +97,29 @@ Dziś nie ma weta: jedyny typ, X1 (Santa Clara – Vitória Guimarães, Poniżej
 - [O Jogo – Álvaro Pacheco](https://www.ojogo.pt/futebol/artigo/alvaro-pacheco-temos-de-jogar-com-alma-ambicao-confianca-e-felizes-porque-estamos-a-jogar-pelo-vitoria/18160472)
 - [ESPN – mecz 401885359](https://www.espn.com/soccer/match/_/gameId/401885359)
 
+
+## 2026-12-21 07:11 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.353 (Claude Code)_
+
+Dziś był tylko jeden typ i nie zawetowałem go: X1, Chelsea–Aston Villa (Premier League, 21.12 o 20:00 GMT), Powyżej 3.5 gola @2.25. To zakład eksploracyjny z EV -11.5%.
+
+- **Termin:** podglądy z 20–21 grudnia potwierdzają mecz w poniedziałek na Stamford Bridge. Nie ma informacji o przełożeniu ani odwołaniu.
+- **Kadry:** Chelsea zagra bez Emeghi (uraz ścięgna), Caicedo jest gotowy do gry. Villa nie ma Lindelöfa i Goretzki (według części źródeł także Onany). Chelsea miała tydzień przerwy, więc rotacja jest mało prawdopodobna.
+- **Gole:** dane raczej wspierają Over. Mecze Chelsea dały najwięcej goli w lidze (57), a Villa strzeliła najwięcej goli na wyjazdach (16). Ostatnie wyniki to 3:2 Chelsea z Manchesterem City i 6:0 Villi z Coventry, a kilku typerów przewiduje 2:2.
+- **Uwaga do źródeł:** przewidywane składy są w różnych serwisach niespójne, np. ci sami zawodnicy przypisywani są do różnych klubów. Traktuję je ostrożnie, ale nie dają powodu do weta.
+
+W komentarzu retrospektywnym zapisałem, że bilans 4W/1L to wariancja, a nie przewaga: wszystkie pięć zakładów miało ujemne EV, a CLV jest znane tylko dla dwóch z nich. Model nadal przegrywa z rynkiem w kalibracji (log-loss 0.9966 wobec 0.9807 rynku), a test na danych historycznych nie znalazł ani jednego zakładu powyżej progów EV. Wagi lig podniesione wczoraj bez podstaw w danych dziś częściowo spadły (np. SP1 z 0.68 na 0.55), ale nadal są daleko od zera, więc regułę ich aktualizacji trzeba sprawdzić w kodzie. Parametrów nie zmieniałem, bo żadna dozwolona zmiana nie da przewagi przy EV -11.5%.
+
+Pliki:
+- `state/research_2026-12-21.json` (zapisany, bez wet)
+- `journal/komentarz.md` (dopisana sekcja `## 2026-12-21`)
+
+Źródła:
+- [The Analyst – Chelsea vs Aston Villa Prediction](https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026)
+- [Khel Now – preview](https://khelnow.com/football/chelsea-vs-aston-villa-preview-premier-league-202612)
+- [The Football Faithful – prediction 21.12](https://thefootballfaithful.com/chelsea-vs-aston-villa-prediction-odds-21-12-2026/)
+- [The Hard Tackle – preview](https://thehardtackle.com/round-up/2026/12/21/chelsea-vs-aston-villa-preview-prediction-probable-lineups-tactics-team-news-key-stats-2/)
+- [7M Sport – preview](https://news.7msport.com/news/newsdata/20261220/278200.shtml)
+- [Football Whispers – prediction](https://footballwhispers.com/blog/chelsea-vs-aston-villa-prediction-21-12-2026/)
+
