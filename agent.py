@@ -1422,6 +1422,7 @@ def cmd_learn(cfg, led, weeks=10, force=False):
         roi_tab[thr] = {"n": nb, "roi": round(pnl / nb, 4) if nb else None,
                         "clv": round(float(np.mean(clv)), 4) if clv else None}
     # aktualizacja parametrów
+    new_b1 = round(0.5 * cfg["blend"]["1x2"] + 0.5 * w1, 3)
     changes = [("model.half_life_days", best_k[0], f"walk-forward: najniższy log-loss modelu ({scores[best_k]:.4f})"),
                ("model.xg_weight", best_k[1], "walk-forward: najlepsza mieszanka gole/xG"),
                ("model.shrink_k", best_k[2], "walk-forward: najlepsza siła ściągania ratingów do średniej"),
@@ -1431,7 +1432,8 @@ def cmd_learn(cfg, led, weeks=10, force=False):
                ("blend.ah", round(0.5 * cfg["blend"]["ah"] + 0.5 * w1 * 0.8, 3), "AH: 80% wagi 1x2 (brak historii AH)")]
     for lg, v in lw.items():
         changes.append((f"league_weight.{lg}", v, f"backtest ligi {lg}: optymalna waga modelu {lg_report[lg]['w_opt']:.2f} "
-                                                  f"(n={lg_report[lg]['n']}, Δlog-loss {lg_report[lg]['improvement']:+.4f})"))
+                                                  f"(n={lg_report[lg]['n']}, Δlog-loss {lg_report[lg]['improvement']:+.4f}); "
+                                                  f"mnożnik wagi ogólnej, efektywnie 1X2 ≈ {v * new_b1:.3f}"))
     if len(ex) >= EXTRA_MIN_MATCHES:
         for lg in EXTRA_LEAGUES:
             changes.append((f"league_weight.{lg}", extra_rep["weight"],

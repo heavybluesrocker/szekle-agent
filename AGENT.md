@@ -33,6 +33,8 @@ Pracujesz w sklonowanym repozytorium GitHub — **repo jest jedynym źródłem s
    z ostatniej doby oraz `state/learn_report.json`. Dopisz na końcu `journal/komentarz.md` sekcję
    `## RRRR-MM-DD` z 3–8 zdaniami analizy: co zadziałało, co nie, czy wynik to wariancja czy błąd procesu
    (patrz CLV i kalibracja, nie sam wynik), oraz czy research z poprzednich dni miał wartość.
+   Uwaga: `league_weight.<liga>` to mnożnik wagi ogólnej (efektywnie `blend` × mnożnik), a brak CLV
+   dla zakładów z ostatnich dni wynika z opóźnienia kursów zamknięcia w football-data — szczegóły w RESEARCH.md.
 7. Opcjonalnie — strojenie algorytmu przez agenta: jeśli analiza wskazuje na systematyczny problem
    (nie pojedynczy wynik!), możesz zmienić jeden parametr w dozwolonych granicach:
    `python agent.py tune <klucz> <wartość> --reason "uzasadnienie oparte na danych"`

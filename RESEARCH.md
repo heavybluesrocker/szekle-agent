@@ -30,6 +30,14 @@ Ty NIE stawiasz zakładów i NIE robisz commitów — zrobi to workflow po Tobie
    `python agent.py tune <klucz> <wartość> --reason "uzasadnienie oparte na danych"`
 
 ## Zasady
+- `league_weight.<liga>` to **mnożnik** wagi ogólnej (`blend.1x2`, `blend.ou`), nie osobna waga modelu.
+  Efektywny udział modelu w lidze = `blend.<rynek>` × `league_weight.<liga>` (np. 0.036 × 0.6 ≈ 0.02).
+  Liga z małą próbą jest ściągana do średniej, więc mnożnik bliski 0.5–1 przy `w_opt` 0 to zamierzone
+  zachowanie, a nie błąd reguły aktualizacji. Ligi dodatkowe (`EXTRA_LEAGUES`) mają mnożnik 0, dopóki
+  nie zbiorą 75 meczów O/U na żywo.
+- CLV liczy się z kursów zamknięcia z football-data.co.uk, które dochodzą z kilkudniowym opóźnieniem
+  (zwykle po weekendzie). Brak CLV dla zakładów z ostatnich ~5 dni to opóźnienie źródła, nie błąd;
+  agent przelicza CLV za ostatnie 21 dni przy każdym rozliczeniu.
 - Zakłady eksploracyjne (`explore`) zostają włączone — to decyzja użytkownika (materiał do nauki). Nie wetuj ich
   z powodu samego ujemnego EV, tylko z konkretnego powodu z researchu (np. mecz odwołany, błędny kurs).
 - Nie edytuj ręcznie `state/ledger.json`, `state/candidates.json` ani `config.json`.
