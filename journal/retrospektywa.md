@@ -53,3 +53,14 @@
 **Stan po rozliczeniu:** saldo 100.77 SZ, zysk +0.77 SZ, ROI +15.4%, bilans 4W/1L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-22 03:23
+
+### B0006 — ❌ PRZEGRANA (explore, algorytm v9)
+- ✘ Chelsea – Aston Villa **0:2** · Powyżej 3.5 gola @2.25 · p_model 0.49 / p_rynek 0.42 / p_final 0.45
+- Stawka 1.0 SZ (podatek 0.12), wypłata 0.0 SZ, wynik **-1.00 SZ**. EV przed meczem -11.5%.
+- Diagnoza: Porażka w granicach wariancji (szansa porażki 55%).
+
+**Stan po rozliczeniu:** saldo 99.77 SZ, zysk -0.23 SZ, ROI -3.8%, bilans 4W/2L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
