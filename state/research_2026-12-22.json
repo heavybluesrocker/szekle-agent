@@ -1,0 +1,4 @@
+{
+ "vetoes": [],
+ "notes": "brak typów — w oknie tylko 3 mecze (P1: Braga–Académico de Viseu, Sporting–Estoril; E2: Mansfield–Leyton Orient), 21 ocenionych selekcji, najlepsze EV to -14.1% (Sporting 1 @1.182, dodatkowo kurs poza zakresem), pozostałe -16…-19% wobec progu min_ev 4%. Model w tych meczach jest blisko rynku (p_final ≈ p_market, edge przed podatkiem -2…-7%), więc przy progu rentowności 1.136 (podatek) żadna selekcja nie ma przewagi. Nie było też typu explore. Research nie miał czego wetować."
+}

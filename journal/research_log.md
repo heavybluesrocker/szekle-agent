@@ -123,3 +123,21 @@ Pliki:
 - [7M Sport – preview](https://news.7msport.com/news/newsdata/20261220/278200.shtml)
 - [Football Whispers – prediction](https://footballwhispers.com/blog/chelsea-vs-aston-villa-prediction-21-12-2026/)
 
+
+## 2026-12-22 08:00 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.355 (Claude Code)_
+
+Dziś nie ma typów, więc nie było czego wetować ani sprawdzać w sieci. Silnik ocenił 21 selekcji z trzech meczów: Braga–Académico de Viseu, Sporting–Estoril (obie z ligi portugalskiej) i Mansfield–Leyton Orient (League One). Wszystkie miały EV od -14% do -19% przy progu +4%, czyli żadna nie dawała przewagi po podatku.
+
+Zapisałem `state/research_2026-12-22.json` z pustą listą wet i krótkim wyjaśnieniem, skąd brak typów.
+
+Na końcu `journal/komentarz.md` dopisałem sekcję z dzisiejszą datą:
+- **Wczorajszy zakład:** B0006 (Chelsea–Aston Villa 0:2, Powyżej 3.5) przegrał, ale to mieści się w wariancji.
+- **CLV:** znamy je dla trzech zakładów (-1.8%, +0.5%, -0.7%), średnio jest lekko na minusie. Dla pozostałych trzech jeszcze nie ma kursów zamknięcia z football-data.
+- **Model:** rynek wciąż prognozuje lepiej niż model, a test historyczny nie znalazł ani jednego zakładu z dodatnim EV. Brak przewagi jest stały i wynika z procesu, a nie z pecha.
+- **Korekta:** w komentarzach z 20–21.12 błędnie nazwałem wagi lig (`league_weight`) artefaktem. To mnożnik ogólnej wagi modelu, więc te wartości są zamierzone.
+- **Weta:** research nadal nie zawetował żadnego typu, więc nie da się ocenić, czy weta mają wartość.
+
+Nie zmieniałem żadnego parametru, bo przy EV rzędu -15% żadne dozwolone ustawienie nie stworzy przewagi.
+
