@@ -26258,6 +26258,146 @@
    "algo_version": 10,
    "slug": "por.1",
    "result": 1
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.87,
+   "p_model": 0.4263,
+   "p_market": 0.5156,
+   "p_final": 0.5132,
+   "ev": -0.1635,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "1x2",
+   "sel": "D",
+   "line": null,
+   "odds": 3.65,
+   "p_model": 0.3093,
+   "p_market": 0.2539,
+   "p_final": 0.2554,
+   "ev": -0.1915,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 4.0,
+   "p_model": 0.2644,
+   "p_market": 0.2305,
+   "p_final": 0.2314,
+   "ev": -0.1977,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "ou",
+   "sel": "O",
+   "line": 2.5,
+   "odds": 1.909,
+   "p_model": 0.3537,
+   "p_market": 0.4888,
+   "p_final": 0.4723,
+   "ev": -0.2141,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "ou",
+   "sel": "U",
+   "line": 2.5,
+   "odds": 1.833,
+   "p_model": 0.6463,
+   "p_market": 0.5112,
+   "p_final": 0.5277,
+   "ev": -0.1564,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "ah",
+   "sel": "H",
+   "line": -0.5,
+   "odds": 1.833,
+   "p_model": 0.4263,
+   "p_market": 0.5055,
+   "p_final": 0.5038,
+   "ev": -0.1946,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
+  },
+  {
+   "event_id": "401896717",
+   "league": "G1",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fd_home": "Olympiakos",
+   "fd_away": "AEK",
+   "market": "ah",
+   "sel": "A",
+   "line": 0.5,
+   "odds": 1.87,
+   "p_model": 0.5737,
+   "p_market": 0.4945,
+   "p_final": 0.4962,
+   "ev": -0.1912,
+   "status": "open",
+   "algo_version": 11,
+   "slug": "gre.1"
   }
  ],
  "vetoed": [],
@@ -26354,6 +26494,11 @@
   },
   {
    "ts": "2026-12-22T07:00:52.717366+00:00",
+   "bankroll": 99.77,
+   "event": "postawiono 0"
+  },
+  {
+   "ts": "2026-12-23T06:29:05.379537+00:00",
    "bankroll": 99.77,
    "event": "postawiono 0"
   }
@@ -26979,6 +27124,103 @@
      "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.031"
     }
    ]
+  },
+  {
+   "version": 11,
+   "ts": "2026-12-23T06:28:17.264500+00:00",
+   "source": "nauka z historii",
+   "changes": [
+    {
+     "key": "blend.1x2",
+     "old": 0.043,
+     "new": 0.042,
+     "reason": "optymalna waga modelu vs rynek = 0.04 live1x2 w=0.25 (n=498) liveOU w=0.3 (n=332) (wygładzone 50/50)"
+    },
+    {
+     "key": "blend.ou",
+     "old": 0.207,
+     "new": 0.191,
+     "reason": "optymalna waga O/U = 0.18"
+    },
+    {
+     "key": "league_weight.B1",
+     "old": 0.75,
+     "new": 0.64,
+     "reason": "backtest ligi B1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.027"
+    },
+    {
+     "key": "league_weight.SC0",
+     "old": 0.75,
+     "new": 0.64,
+     "reason": "backtest ligi SC0: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.027"
+    },
+    {
+     "key": "league_weight.E1",
+     "old": 0.56,
+     "new": 0.47,
+     "reason": "backtest ligi E1: optymalna waga modelu 0.00 (n=157, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.020"
+    },
+    {
+     "key": "league_weight.E2",
+     "old": 0.6,
+     "new": 0.51,
+     "reason": "backtest ligi E2: optymalna waga modelu 0.00 (n=129, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.021"
+    },
+    {
+     "key": "league_weight.E3",
+     "old": 1.38,
+     "new": 1.28,
+     "reason": "backtest ligi E3: optymalna waga modelu 0.10 (n=124, Δlog-loss +0.0002); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.054"
+    },
+    {
+     "key": "league_weight.SP1",
+     "old": 0.68,
+     "new": 0.57,
+     "reason": "backtest ligi SP1: optymalna waga modelu 0.00 (n=93, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.024"
+    },
+    {
+     "key": "league_weight.SP2",
+     "old": 0.63,
+     "new": 0.54,
+     "reason": "backtest ligi SP2: optymalna waga modelu 0.00 (n=113, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023"
+    },
+    {
+     "key": "league_weight.I2",
+     "old": 0.62,
+     "new": 0.52,
+     "reason": "backtest ligi I2: optymalna waga modelu 0.00 (n=120, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.022"
+    },
+    {
+     "key": "league_weight.F1",
+     "old": 0.73,
+     "new": 0.62,
+     "reason": "backtest ligi F1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.026"
+    },
+    {
+     "key": "league_weight.F2",
+     "old": 1.96,
+     "new": 1.85,
+     "reason": "backtest ligi F2: optymalna waga modelu 0.25 (n=64, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.078"
+    },
+    {
+     "key": "league_weight.I1",
+     "old": 0.66,
+     "new": 0.56,
+     "reason": "backtest ligi I1: optymalna waga modelu 0.00 (n=102, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.024"
+    },
+    {
+     "key": "league_weight.G1",
+     "old": 0.75,
+     "new": 0.64,
+     "reason": "backtest ligi G1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.027"
+    },
+    {
+     "key": "league_weight.D1",
+     "old": 0.71,
+     "new": 0.6,
+     "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.025"
+    }
+   ]
   }
  ],
  "placed_dates": [
@@ -26990,7 +27232,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "learned_dates": [
   "2026-12-14",
@@ -27001,7 +27244,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "alias_sync": {}
 }

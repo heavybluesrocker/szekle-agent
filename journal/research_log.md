@@ -141,3 +141,16 @@ Na końcu `journal/komentarz.md` dopisałem sekcję z dzisiejszą datą:
 
 Nie zmieniałem żadnego parametru, bo przy EV rzędu -15% żadne dozwolone ustawienie nie stworzy przewagi.
 
+
+## 2026-12-23 07:29 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.357 (Claude Code)_
+
+Dziś nie ma żadnych typów, więc nie było czego badać ani wetować. Jedynym meczem w oknie jest Olympiacos–AEK Ateny (liga grecka, 23.12, 18:00 UTC). Najlepsza z 7 selekcji, Poniżej 2.5 @1.833, ma EV -15.6%, a reszta od -16.4% do -21.4%. Wszystkie są daleko poniżej progu 4%. Plik `state/research_2026-12-23.json` zawiera puste weta i krótkie uzasadnienie.
+
+Od wczoraj nie rozliczono nowych zakładów: bilans nadal 4W/2L, saldo 99.77 SZ. Wszystkie sześć zakładów miało ujemne EV przed meczem, więc wynik to wariancja, a nie przewaga. Znane CLV są średnio lekko ujemne. Brakujące CLV dla B0003, B0004 i B0006 to opóźnienie football-data.co.uk, a nie błąd.
+
+Nauka v11 pokazuje to samo co wcześniej: rynek przewiduje lepiej niż model, a test na historii nie znalazł ani jednego zakładu powyżej progów EV 0–12%. Brak przewagi jest więc systematyczny. Wyraźniejszy sygnał model daje tylko w lidze angielskiej (E0) i tureckiej (T1).
+
+Dopisałem sekcję `## 2026-12-23` na końcu `journal/komentarz.md`, bez zmian we wcześniejszych wpisach. Nie zmieniłem żadnego parametru, bo żadna wartość w dozwolonych granicach nie da przewagi przy EV rzędu -15%.
+

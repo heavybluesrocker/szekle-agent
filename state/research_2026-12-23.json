@@ -1,0 +1,4 @@
+{
+ "vetoes": [],
+ "notes": "brak typów — w oknie był tylko jeden mecz: Olympiacos–AEK Ateny (G1, 23.12 18:00 UTC), 7 selekcji. Najlepsza z nich, Poniżej 2.5 @1.833, ma EV -15.6% (p_model 0.646, ale p_final 0.528 po zmieszaniu z rynkiem, bo efektywna waga modelu w G1 to ok. 0.027 dla 1X2 i ok. 0.12 dla O/U). Pozostałe mają EV od -16.4% do -21.4%. Żadna nie zbliża się do progu min_ev 4% przy progu rentowności 1.136 wynikającym z podatku. Nie było czego badać ani wetować."
+}
