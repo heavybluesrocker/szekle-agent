@@ -26275,9 +26275,10 @@
    "p_market": 0.5156,
    "p_final": 0.5132,
    "ev": -0.1635,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896717",
@@ -26295,9 +26296,10 @@
    "p_market": 0.2539,
    "p_final": 0.2554,
    "ev": -0.1915,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896717",
@@ -26315,9 +26317,10 @@
    "p_market": 0.2305,
    "p_final": 0.2314,
    "ev": -0.1977,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896717",
@@ -26335,9 +26338,10 @@
    "p_market": 0.4888,
    "p_final": 0.4723,
    "ev": -0.2141,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896717",
@@ -26355,9 +26359,10 @@
    "p_market": 0.5112,
    "p_final": 0.5277,
    "ev": -0.1564,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   },
   {
    "event_id": "401896717",
@@ -26375,9 +26380,10 @@
    "p_market": 0.5055,
    "p_final": 0.5038,
    "ev": -0.1946,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 0
   },
   {
    "event_id": "401896717",
@@ -26395,9 +26401,10 @@
    "p_market": 0.4945,
    "p_final": 0.4962,
    "ev": -0.1912,
-   "status": "open",
+   "status": "settled",
    "algo_version": 11,
-   "slug": "gre.1"
+   "slug": "gre.1",
+   "result": 1
   }
  ],
  "vetoed": [],
