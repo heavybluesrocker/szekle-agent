@@ -26508,6 +26508,11 @@
    "ts": "2026-12-23T06:29:05.379537+00:00",
    "bankroll": 99.77,
    "event": "postawiono 0"
+  },
+  {
+   "ts": "2026-12-24T06:40:28.564341+00:00",
+   "bankroll": 99.77,
+   "event": "postawiono 0"
   }
  ],
  "algo_history": [
@@ -27228,6 +27233,109 @@
      "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.025"
     }
    ]
+  },
+  {
+   "version": 12,
+   "ts": "2026-12-24T06:39:50.377552+00:00",
+   "source": "nauka z historii",
+   "changes": [
+    {
+     "key": "blend.1x2",
+     "old": 0.042,
+     "new": 0.046,
+     "reason": "optymalna waga modelu vs rynek = 0.05 live1x2 w=0.3 (n=501) liveOU w=0.35 (n=334) (wygładzone 50/50)"
+    },
+    {
+     "key": "blend.ou",
+     "old": 0.191,
+     "new": 0.187,
+     "reason": "optymalna waga O/U = 0.18"
+    },
+    {
+     "key": "blend.ah",
+     "old": 0.034,
+     "new": 0.037,
+     "reason": "AH: 80% wagi 1x2 (brak historii AH)"
+    },
+    {
+     "key": "league_weight.B1",
+     "old": 0.64,
+     "new": 0.76,
+     "reason": "backtest ligi B1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.035"
+    },
+    {
+     "key": "league_weight.SC0",
+     "old": 0.64,
+     "new": 0.76,
+     "reason": "backtest ligi SC0: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.035"
+    },
+    {
+     "key": "league_weight.E1",
+     "old": 0.47,
+     "new": 0.56,
+     "reason": "backtest ligi E1: optymalna waga modelu 0.00 (n=157, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.026"
+    },
+    {
+     "key": "league_weight.E2",
+     "old": 0.51,
+     "new": 0.61,
+     "reason": "backtest ligi E2: optymalna waga modelu 0.00 (n=129, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.028"
+    },
+    {
+     "key": "league_weight.E3",
+     "old": 1.28,
+     "new": 1.37,
+     "reason": "backtest ligi E3: optymalna waga modelu 0.10 (n=124, Δlog-loss +0.0002); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.063"
+    },
+    {
+     "key": "league_weight.SP1",
+     "old": 0.57,
+     "new": 0.68,
+     "reason": "backtest ligi SP1: optymalna waga modelu 0.00 (n=93, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.031"
+    },
+    {
+     "key": "league_weight.SP2",
+     "old": 0.54,
+     "new": 0.64,
+     "reason": "backtest ligi SP2: optymalna waga modelu 0.00 (n=113, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.029"
+    },
+    {
+     "key": "league_weight.I2",
+     "old": 0.52,
+     "new": 0.62,
+     "reason": "backtest ligi I2: optymalna waga modelu 0.00 (n=120, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.029"
+    },
+    {
+     "key": "league_weight.F1",
+     "old": 0.62,
+     "new": 0.74,
+     "reason": "backtest ligi F1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.034"
+    },
+    {
+     "key": "league_weight.F2",
+     "old": 1.85,
+     "new": 1.95,
+     "reason": "backtest ligi F2: optymalna waga modelu 0.25 (n=64, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.090"
+    },
+    {
+     "key": "league_weight.I1",
+     "old": 0.56,
+     "new": 0.66,
+     "reason": "backtest ligi I1: optymalna waga modelu 0.00 (n=102, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.030"
+    },
+    {
+     "key": "league_weight.G1",
+     "old": 0.64,
+     "new": 0.76,
+     "reason": "backtest ligi G1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.035"
+    },
+    {
+     "key": "league_weight.D1",
+     "old": 0.6,
+     "new": 0.71,
+     "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.033"
+    }
+   ]
   }
  ],
  "placed_dates": [
@@ -27240,7 +27348,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "learned_dates": [
   "2026-12-14",
@@ -27252,7 +27361,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "alias_sync": {}
 }

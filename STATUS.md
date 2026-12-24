@@ -1,14 +1,14 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-24 01:46 (czas PL) · algorytm v11_
+_Aktualizacja: 2026-12-24 07:40 (czas PL) · algorytm v12_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
 | **99.77 SZ** | 99.77 | 0.00 | -0.23 | -3.8% | 4W/2L/0V | 0.72 | -0.7% |
 
-## Dzisiejsza selekcja (2026-12-23)
+## Dzisiejsza selekcja (2026-12-24)
 
-Mecze w oknie: 1 · ocenione selekcje: 7 · propozycje: 0
+Mecze w oknie: 0 · ocenione selekcje: 0 · propozycje: 0
 
 ## Zakłady (ostatnie 30)
 
@@ -23,10 +23,10 @@ Mecze w oknie: 1 · ocenione selekcje: 7 · propozycje: 0
 
 ## Ostatnie zmiany algorytmu
 
+- **v12** (2026-12-24, nauka z historii): `blend.1x2` 0.042→0.046; `blend.ou` 0.191→0.187; `blend.ah` 0.034→0.037; `league_weight.B1` 0.64→0.76; `league_weight.SC0` 0.64→0.76; `league_weight.E1` 0.47→0.56 …
 - **v11** (2026-12-23, nauka z historii): `blend.1x2` 0.043→0.042; `blend.ou` 0.207→0.191; `league_weight.B1` 0.75→0.64; `league_weight.SC0` 0.75→0.64; `league_weight.E1` 0.56→0.47; `league_weight.E2` 0.6→0.51 …
 - **v10** (2026-12-22, nauka z historii): `blend.1x2` 0.036→0.043; `blend.ou` 0.248→0.207; `blend.ah` 0.029→0.034; `league_weight.B1` 0.61→0.75; `league_weight.D2` 1.43→2.0; `league_weight.SC0` 0.61→0.75 …
 - **v9** (2026-12-21, nauka z historii): `blend.1x2` 0.031→0.036; `blend.ou` 0.247→0.248; `blend.ah` 0.025→0.029; `league_weight.B1` 0.76→0.61; `league_weight.D2` 1.45→1.43; `league_weight.SC0` 0.76→0.61 …
 - **v8** (2026-12-20, nauka z historii): `blend.1x2` 0.004→0.031; `blend.ou` 0.244→0.247; `blend.ah` 0.004→0.025; `league_weight.B1` 0.0→0.76; `league_weight.D2` 0.86→1.45; `league_weight.SC0` 0.0→0.76 …
-- **v7** (2026-12-19, nauka z historii): `blend.1x2` 0.009→0.004; `blend.ou` 0.239→0.244; `blend.ah` 0.007→0.004
 
 Szczegóły: [retrospektywa](journal/retrospektywa.md) · [komentarze agenta](journal/komentarz.md) · [changelog](journal/changelog.md) · pełny panel: `report.html` (pobierz i otwórz w przeglądarce)

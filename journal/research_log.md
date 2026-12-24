@@ -154,3 +154,15 @@ Nauka v11 pokazuje to samo co wcześniej: rynek przewiduje lepiej niż model, a 
 
 Dopisałem sekcję `## 2026-12-23` na końcu `journal/komentarz.md`, bez zmian we wcześniejszych wpisach. Nie zmieniłem żadnego parametru, bo żadna wartość w dozwolonych granicach nie da przewagi przy EV rzędu -15%.
 
+
+## 2026-12-24 07:40 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie było żadnych typów, więc nikt nic nie wetował. W oknie silnika nie było ani jednego meczu: liczba meczów 0, lista bliskich typów pusta. To Wigilia i przerwa świąteczna, więc nie było czego sprawdzać w sieci.
+
+- **Plik researchu:** zapisałem `state/research_2026-12-24.json` z pustą listą wet i notatką o braku meczów.
+- **Komentarz:** dopisałem na końcu `journal/komentarz.md` sekcję `## 2026-12-24`, wcześniejszych wpisów nie zmieniałem. Od wczoraj nie rozliczono żadnych zakładów: bilans 4W/2L, saldo 99.77 SZ. Znane CLV jest średnio lekko ujemne, a dla B0003, B0004 i B0006 dalej go brakuje, bo kursy zamknięcia dochodzą z opóźnieniem.
+- **Wnioski z nauki modelu (wersja 12):** rynek nadal jest lepiej skalibrowany od modelu. Test na historii nie znalazł żadnego zakładu powyżej progów EV, więc brak przewagi wynika z procesu, a nie z pecha. Model coś dodaje tylko w lidze angielskiej (E0) i tureckiej (T1).
+- **Parametry:** niczego nie stroiłem, bo nie ma nowych danych, a żadna zmiana w dozwolonych granicach nie da przewagi.
+
