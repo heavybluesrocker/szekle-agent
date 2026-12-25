@@ -26513,6 +26513,11 @@
    "ts": "2026-12-24T06:40:28.564341+00:00",
    "bankroll": 99.77,
    "event": "postawiono 0"
+  },
+  {
+   "ts": "2026-12-25T06:54:36.446196+00:00",
+   "bankroll": 99.77,
+   "event": "postawiono 0"
   }
  ],
  "algo_history": [
@@ -27336,6 +27341,67 @@
      "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=81, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.033"
     }
    ]
+  },
+  {
+   "version": 13,
+   "ts": "2026-12-25T06:53:49.746109+00:00",
+   "source": "nauka z historii",
+   "changes": [
+    {
+     "key": "blend.1x2",
+     "old": 0.046,
+     "new": 0.048,
+     "reason": "optymalna waga modelu vs rynek = 0.05 live1x2 w=0.3 (n=501) liveOU w=0.35 (n=334) (wygładzone 50/50)"
+    },
+    {
+     "key": "blend.ou",
+     "old": 0.187,
+     "new": 0.206,
+     "reason": "optymalna waga O/U = 0.23"
+    },
+    {
+     "key": "blend.ah",
+     "old": 0.037,
+     "new": 0.039,
+     "reason": "AH: 80% wagi 1x2 (brak historii AH)"
+    },
+    {
+     "key": "league_weight.E1",
+     "old": 0.56,
+     "new": 0.57,
+     "reason": "backtest ligi E1: optymalna waga modelu 0.00 (n=149, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.027"
+    },
+    {
+     "key": "league_weight.E3",
+     "old": 1.37,
+     "new": 2.0,
+     "reason": "backtest ligi E3: optymalna waga modelu 0.20 (n=124, Δlog-loss +0.0006); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.096"
+    },
+    {
+     "key": "league_weight.P1",
+     "old": 2.0,
+     "new": 1.94,
+     "reason": "backtest ligi P1: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0008); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.093"
+    },
+    {
+     "key": "league_weight.SP2",
+     "old": 0.64,
+     "new": 0.65,
+     "reason": "backtest ligi SP2: optymalna waga modelu 0.00 (n=110, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.031"
+    },
+    {
+     "key": "league_weight.F2",
+     "old": 1.95,
+     "new": 1.94,
+     "reason": "backtest ligi F2: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.093"
+    },
+    {
+     "key": "league_weight.I1",
+     "old": 0.66,
+     "new": 0.67,
+     "reason": "backtest ligi I1: optymalna waga modelu 0.00 (n=100, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.032"
+    }
+   ]
   }
  ],
  "placed_dates": [
@@ -27349,7 +27415,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "learned_dates": [
   "2026-12-14",
@@ -27362,7 +27429,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "alias_sync": {}
 }

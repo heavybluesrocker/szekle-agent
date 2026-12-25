@@ -166,3 +166,18 @@ Dziś nie było żadnych typów, więc nikt nic nie wetował. W oknie silnika ni
 - **Wnioski z nauki modelu (wersja 12):** rynek nadal jest lepiej skalibrowany od modelu. Test na historii nie znalazł żadnego zakładu powyżej progów EV, więc brak przewagi wynika z procesu, a nie z pecha. Model coś dodaje tylko w lidze angielskiej (E0) i tureckiej (T1).
 - **Parametry:** niczego nie stroiłem, bo nie ma nowych danych, a żadna zmiana w dozwolonych granicach nie da przewagi.
 
+
+## 2026-12-25 07:54 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie było żadnych propozycji do zbadania, więc nie ma też żadnego weta. Silnik nie znalazł na 25.12 ani jednego meczu, bo to Boże Narodzenie. Zapisałem plik `state/research_2026-12-25.json` z pustą listą wet i notatką o przerwie świątecznej. Ligi wracają 26.12 (Boxing Day w Anglii).
+
+Na końcu `journal/komentarz.md` dopisałem sekcję `## 2026-12-25`; wcześniejszych wpisów nie zmieniałem:
+- **Wyniki:** od wczoraj nic nie rozliczono. Bilans to nadal 4W/2L, saldo 99.77 SZ (ROI -3.8%). Wszystkie sześć zakładów miało ujemne EV przed meczem, więc wynik to wariancja, a nie dowód przewagi.
+- **CLV:** znane wartości są średnio lekko ujemne (-1.8%, +0.5%, -0.7%). Brak CLV dla trzech zakładów to opóźnienie football-data, wydłużone przez święta.
+- **Model:** rynek nadal jest lepiej skalibrowany od modelu (log-loss 0.9799 vs 0.9930), a symulacja na danych historycznych nie znajduje żadnego zakładu powyżej progów EV (n=0). Brak przewagi jest więc systematyczny, a nie wynikiem pecha.
+- **Wagi lig:** model coś dodaje tylko w ligach T1, E0 i D2. Zaznaczyłem, że mnożnik wagi modelu w League Two (`league_weight.E3`) skoczył z 1.37 do górnej granicy 2.0, choć opiera się na bardzo małej poprawie (Δlog-loss +0.0006 przy n=124). Warto obserwować typy z tej ligi.
+
+Parametrów nie zmieniałem, bo bez nowych danych nie było do tego podstaw.
+
