@@ -181,3 +181,20 @@ Na końcu `journal/komentarz.md` dopisałem sekcję `## 2026-12-25`; wcześniejs
 
 Parametrów nie zmieniałem, bo bez nowych danych nie było do tego podstaw.
 
+
+## 2026-12-26 07:34 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Nie zawetowałem dzisiejszego jedynego typu. To X1 (explore): Chesterfield–Northampton, Poniżej 2.5 gola po kursie 2.05, EV -8.2%. Zapisałem plik `state/research_2026-12-26.json` z pustą listą wet i dopisałem komentarz `## 2026-12-26` na końcu `journal/komentarz.md`.
+
+- **Termin:** mecz jest zaplanowany na dziś, 15:00, na Proact Stadium. Nie znalazłem żadnej informacji o przełożeniu ani inspekcji boiska.
+- **Forma:** Chesterfield jest 3. w tabeli, ma 34 pkt i rzadko przegrywa u siebie. Northampton jest 20. i słabo strzela na wyjazdach. Zapowiedź Squawki typuje 1-0, co raczej wspiera Under.
+- **Słabe punkty researchu:** nie znalazłem potwierdzonych informacji o kontuzjach ani zawieszeniach w żadnej z drużyn. Strona Squawki zwróciła błąd 403, więc te dane pochodzą tylko z opisu w wynikach wyszukiwania, a nie z pełnego artykułu.
+- **Na co uważać:** typ pochodzi z League Two (E3), gdzie mnożnik wagi ligi wczoraj skoczył do górnej granicy 2.0, choć poprawa log-loss była minimalna. Dlatego dużą różnicę między modelem (0.60) a rynkiem (0.45) trzeba czytać ostrożnie. Ten zakład będzie dobrym testem CLV dla tej ligi.
+- **Strojenie:** nie zmieniłem żadnego parametru, bo jeden typ to za mało, by mówić o problemie systematycznym. Rynek nadal jest lepiej skalibrowany od modelu (log-loss 0.9799 vs 0.9930), a walk-forward wciąż nie znajduje żadnego zakładu powyżej progów EV.
+
+Źródła:
+- [Squawka – zapowiedź Chesterfield vs Northampton, 26.12.2026](https://www.squawka.com/en/news/previews/chesterfield-vs-northampton-predictions-saturday-26-12-2026/)
+- [The Stats Zone – zapowiedź](https://www.thestatszone.com/chesterfield-vs-northampton-preview-team-news-prediction-254329)
+

@@ -160,3 +160,8 @@
 - `league_weight.SP2`: 0.64 → **0.65** — backtest ligi SP2: optymalna waga modelu 0.00 (n=110, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.031
 - `league_weight.F2`: 1.95 → **1.94** — backtest ligi F2: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.093
 - `league_weight.I1`: 0.66 → **0.67** — backtest ligi I1: optymalna waga modelu 0.00 (n=100, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.032
+
+## v14 — 2026-12-26 07:33 (nauka z historii)
+- `blend.1x2`: 0.048 → **0.049** — optymalna waga modelu vs rynek = 0.05 live1x2 w=0.3 (n=501) liveOU w=0.35 (n=334) (wygładzone 50/50)
+- `blend.ou`: 0.206 → **0.216** — optymalna waga O/U = 0.23
+- `blend.ah`: 0.039 → **0.04** — AH: 80% wagi 1x2 (brak historii AH)
