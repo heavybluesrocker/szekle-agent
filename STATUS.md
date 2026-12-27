@@ -1,6 +1,6 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-27 07:25 (czas PL) · algorytm v15_
+_Aktualizacja: 2026-12-27 14:53 (czas PL) · algorytm v15_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
