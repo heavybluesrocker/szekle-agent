@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "secs": 10.9,
+ "date": "2026-12-27",
+ "secs": 18.9,
  "n_test": 1634,
  "grid_logloss": {
   "120d/xg0.0/k0.5": 1.0027,
@@ -24,116 +24,116 @@
  "logloss_market": 0.9799,
  "logloss_model": 0.993,
  "logloss_blend": null,
- "blend_opt_1x2": 0.05091463414634147,
- "blend_opt_ou": 0.22545731707317074,
+ "blend_opt_1x2": 0.0958092485549133,
+ "blend_opt_ou": 0.2319364161849711,
  "league": {
   "B1": {
    "n": 63,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.039
+   "w_shrunk": 0.073
   },
   "D2": {
    "n": 81,
    "improvement": 0.0032,
    "w_opt": 0.7,
-   "w_shrunk": 0.238
+   "w_shrunk": 0.27
   },
   "SC0": {
    "n": 63,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.039
+   "w_shrunk": 0.073
   },
   "E1": {
    "n": 149,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.029
+   "w_shrunk": 0.055
   },
   "E2": {
    "n": 130,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.031
+   "w_shrunk": 0.058
   },
   "E3": {
    "n": 124,
    "improvement": 0.0006,
    "w_opt": 0.2,
-   "w_shrunk": 0.108
+   "w_shrunk": 0.136
   },
   "N1": {
    "n": 79,
    "improvement": 0.0009,
    "w_opt": 0.25,
-   "w_shrunk": 0.107
+   "w_shrunk": 0.139
   },
   "P1": {
    "n": 63,
    "improvement": 0.0008,
    "w_opt": 0.25,
-   "w_shrunk": 0.099
+   "w_shrunk": 0.133
   },
   "T1": {
    "n": 81,
    "improvement": 0.0192,
    "w_opt": 0.8,
-   "w_shrunk": 0.267
+   "w_shrunk": 0.299
   },
   "SP1": {
    "n": 93,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.035
+   "w_shrunk": 0.065
   },
   "SP2": {
    "n": 110,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.033
+   "w_shrunk": 0.062
   },
   "E0": {
    "n": 100,
    "improvement": 0.0184,
    "w_opt": 0.8,
-   "w_shrunk": 0.301
+   "w_shrunk": 0.331
   },
   "I2": {
    "n": 120,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.032
+   "w_shrunk": 0.06
   },
   "F1": {
    "n": 72,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.037
+   "w_shrunk": 0.07
   },
   "F2": {
    "n": 63,
    "improvement": 0.0009,
    "w_opt": 0.25,
-   "w_shrunk": 0.099
+   "w_shrunk": 0.133
   },
   "I1": {
    "n": 100,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.034
+   "w_shrunk": 0.064
   },
   "G1": {
    "n": 62,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.039
+   "w_shrunk": 0.073
   },
   "D1": {
    "n": 81,
    "improvement": 0.0,
    "w_opt": 0.0,
-   "w_shrunk": 0.036
+   "w_shrunk": 0.068
   }
  },
  "extra_leagues": {
@@ -182,21 +182,45 @@
  "applied": [
   {
    "key": "blend.1x2",
-   "old": 0.048,
-   "new": 0.049,
-   "reason": "optymalna waga modelu vs rynek = 0.05 live1x2 w=0.3 (n=501) liveOU w=0.35 (n=334) (wygładzone 50/50)"
+   "old": 0.049,
+   "new": 0.072,
+   "reason": "optymalna waga modelu vs rynek = 0.10 live1x2 w=0.45 (n=663) liveOU w=0.35 (n=442) (wygładzone 50/50)"
   },
   {
    "key": "blend.ou",
-   "old": 0.206,
-   "new": 0.216,
+   "old": 0.216,
+   "new": 0.224,
    "reason": "optymalna waga O/U = 0.23"
   },
   {
    "key": "blend.ah",
-   "old": 0.039,
-   "new": 0.04,
+   "old": 0.04,
+   "new": 0.058,
    "reason": "AH: 80% wagi 1x2 (brak historii AH)"
+  },
+  {
+   "key": "league_weight.E3",
+   "old": 2.0,
+   "new": 1.42,
+   "reason": "backtest ligi E3: optymalna waga modelu 0.20 (n=124, Δlog-loss +0.0006); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.102"
+  },
+  {
+   "key": "league_weight.N1",
+   "old": 2.0,
+   "new": 1.46,
+   "reason": "backtest ligi N1: optymalna waga modelu 0.25 (n=79, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.105"
+  },
+  {
+   "key": "league_weight.P1",
+   "old": 1.94,
+   "new": 1.39,
+   "reason": "backtest ligi P1: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0008); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.100"
+  },
+  {
+   "key": "league_weight.F2",
+   "old": 1.94,
+   "new": 1.39,
+   "reason": "backtest ligi F2: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.100"
   }
  ],
  "breakeven_factor": 1.1364

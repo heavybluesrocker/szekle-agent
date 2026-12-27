@@ -198,3 +198,18 @@ Nie zawetowałem dzisiejszego jedynego typu. To X1 (explore): Chesterfield–Nor
 - [Squawka – zapowiedź Chesterfield vs Northampton, 26.12.2026](https://www.squawka.com/en/news/previews/chesterfield-vs-northampton-predictions-saturday-26-12-2026/)
 - [The Stats Zone – zapowiedź](https://www.thestatszone.com/chesterfield-vs-northampton-preview-team-news-prediction-254329)
 
+
+## 2026-12-27 07:25 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie zawetowałem żadnego typu. Jedyna propozycja, explore X1 (Coventry–Chelsea, Powyżej 2.5 @1.714, EV -10.6%), przechodzi dalej. Mecz odbędzie się zgodnie z planem 27.12 o 14:00 UTC. Chelsea zagra bez zawieszonego Colwilla, a osłabiona obrona raczej sprzyja typowi na Over. Coventry nie ma Awoniyiego i Ecclesa (obaj z kontuzją kostki). Zapowiedzi obstawiają wygraną Chelsea, przy której gole strzelają obie drużyny (1-2 albo 1-3), co pasuje do typu.
+
+Zapisałem `state/research_2026-12-27.json` i dopisałem na końcu `journal/komentarz.md` sekcję `## 2026-12-27`. Porażka B0007 w E3 mieści się w wariancji. Model nadal nie ma przewagi: rynek trafniej szacuje prawdopodobieństwa (log-loss 0.9799 wobec 0.9930 modelu), a test historyczny nie znalazł żadnego zakładu powyżej progów EV (n=0). Nie stroiłem parametrów, bo learn v15 sam już obniżył wagę E3 z 2.0 do 1.42.
+
+Źródła:
+- [Football365](https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points)
+- [Squawka](https://www.squawka.com/en/news/previews/coventry-vs-chelsea-predictions-sunday-27-12-2026/)
+- [Britbrief](https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html)
+- [Onside Arena](https://onsidearena.com/match/coventry-city-vs-chelsea-gw17-162)
+

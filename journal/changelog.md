@@ -165,3 +165,12 @@
 - `blend.1x2`: 0.048 → **0.049** — optymalna waga modelu vs rynek = 0.05 live1x2 w=0.3 (n=501) liveOU w=0.35 (n=334) (wygładzone 50/50)
 - `blend.ou`: 0.206 → **0.216** — optymalna waga O/U = 0.23
 - `blend.ah`: 0.039 → **0.04** — AH: 80% wagi 1x2 (brak historii AH)
+
+## v15 — 2026-12-27 07:24 (nauka z historii)
+- `blend.1x2`: 0.049 → **0.072** — optymalna waga modelu vs rynek = 0.10 live1x2 w=0.45 (n=663) liveOU w=0.35 (n=442) (wygładzone 50/50)
+- `blend.ou`: 0.216 → **0.224** — optymalna waga O/U = 0.23
+- `blend.ah`: 0.04 → **0.058** — AH: 80% wagi 1x2 (brak historii AH)
+- `league_weight.E3`: 2.0 → **1.42** — backtest ligi E3: optymalna waga modelu 0.20 (n=124, Δlog-loss +0.0006); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.102
+- `league_weight.N1`: 2.0 → **1.46** — backtest ligi N1: optymalna waga modelu 0.25 (n=79, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.105
+- `league_weight.P1`: 1.94 → **1.39** — backtest ligi P1: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0008); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.100
+- `league_weight.F2`: 1.94 → **1.39** — backtest ligi F2: optymalna waga modelu 0.25 (n=63, Δlog-loss +0.0009); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.100
