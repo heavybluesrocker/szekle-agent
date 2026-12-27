@@ -64,3 +64,14 @@
 **Stan po rozliczeniu:** saldo 99.77 SZ, zysk -0.23 SZ, ROI -3.8%, bilans 4W/2L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-27 01:00
+
+### B0007 — ❌ PRZEGRANA (explore, algorytm v14)
+- ✘ Chesterfield – Northampton Town **3:0** · Poniżej 2.5 gola @2.05 · p_model 0.60 / p_rynek 0.45 / p_final 0.51
+- Stawka 1.0 SZ (podatek 0.12), wypłata 0.0 SZ, wynik **-1.00 SZ**. EV przed meczem -8.2%.
+- Diagnoza: Porażka w granicach wariancji (szansa porażki 49%). Model był wyraźnie bardziej optymistyczny niż rynek (0.60 vs 0.45) na Poniżej 2.5 gola — sygnał do sprawdzenia, czy rynek miał informacje, których model nie ma (kontuzje, rotacja).
+
+**Stan po rozliczeniu:** saldo 98.77 SZ, zysk -1.23 SZ, ROI -17.6%, bilans 4W/3L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).

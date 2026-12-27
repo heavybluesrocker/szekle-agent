@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-26 07:35 (czas PL) · algorytm v14_
+_Aktualizacja: 2026-12-27 01:00 (czas PL) · algorytm v14_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **99.77 SZ** | 98.77 | 1.00 | -0.23 | -3.8% | 4W/2L/0V | 0.84 | -0.7% |
+| **98.77 SZ** | 98.77 | 0.00 | -1.23 | -17.6% | 4W/3L/0V | 0.84 | -0.7% |
 
 ## Dzisiejsza selekcja (2026-12-26)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 54 · ocenione selekcje: 378 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0007 | eksploracyjny | Chesterfield – Northampton Town: **Poniżej 2.5 gola** @2.05 | 2.05 | 0.51 | -8.2% | 1.00 |  |
+| ❌ | B0007 | eksploracyjny | Chesterfield – Northampton Town: **Poniżej 2.5 gola** @2.05 (3:0) | 2.05 | 0.51 | -8.2% | 1.00 | -1.00 |
 | ❌ | B0006 | eksploracyjny | Chelsea – Aston Villa: **Powyżej 3.5 gola** @2.25 (0:2) | 2.25 | 0.45 | -11.5% | 1.00 | -1.00 |
 | ✅ | B0005 | eksploracyjny | Santa Clara – Vitória de Guimaraes: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.63 | -7.6% | 1.00 | +0.48 |
 | ✅ | B0004 | eksploracyjny | Liverpool – Tottenham Hotspur: **Poniżej 3.5 gola** @1.571 (2:1) | 1.571 | 0.68 | -6.6% | 1.00 | +0.37 |
