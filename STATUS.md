@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-27 14:53 (czas PL) · algorytm v15_
+_Aktualizacja: 2026-12-28 01:13 (czas PL) · algorytm v15_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **98.77 SZ** | 97.77 | 1.00 | -1.23 | -17.6% | 4W/3L/0V | 0.96 | -0.7% |
+| **99.27 SZ** | 99.27 | 0.00 | -0.73 | -9.1% | 5W/3L/0V | 0.96 | -0.7% |
 
 ## Dzisiejsza selekcja (2026-12-27)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 18 · ocenione selekcje: 126 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0008 | eksploracyjny | Coventry City – Chelsea: **Powyżej 2.5 gola** @1.714 | 1.714 | 0.60 | -10.6% | 1.00 |  |
+| ✅ | B0008 | eksploracyjny | Coventry City – Chelsea: **Powyżej 2.5 gola** @1.714 (1:3) | 1.714 | 0.60 | -10.6% | 1.00 | +0.50 |
 | ❌ | B0007 | eksploracyjny | Chesterfield – Northampton Town: **Poniżej 2.5 gola** @2.05 (3:0) | 2.05 | 0.51 | -8.2% | 1.00 | -1.00 |
 | ❌ | B0006 | eksploracyjny | Chelsea – Aston Villa: **Powyżej 3.5 gola** @2.25 (0:2) | 2.25 | 0.45 | -11.5% | 1.00 | -1.00 |
 | ✅ | B0005 | eksploracyjny | Santa Clara – Vitória de Guimaraes: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.63 | -7.6% | 1.00 | +0.48 |

@@ -75,3 +75,14 @@
 **Stan po rozliczeniu:** saldo 98.77 SZ, zysk -1.23 SZ, ROI -17.6%, bilans 4W/3L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-28 01:13
+
+### B0008 — ✅ WYGRANA (explore, algorytm v15)
+- ✔ Coventry City – Chelsea **1:3** · Powyżej 2.5 gola @1.714 · p_model 0.64 / p_rynek 0.56 / p_final 0.60
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.5 SZ, wynik **+0.50 SZ**. EV przed meczem -10.6%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 99.27 SZ, zysk -0.73 SZ, ROI -9.1%, bilans 5W/3L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
