@@ -213,3 +213,17 @@ Zapisałem `state/research_2026-12-27.json` i dopisałem na końcu `journal/kome
 - [Britbrief](https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html)
 - [Onside Arena](https://onsidearena.com/match/coventry-city-vs-chelsea-gw17-162)
 
+
+## 2026-12-28 08:20 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie ma weta: jedyny typ, X1 (Gil Vicente–Arouca, Poniżej 2.5 @1.69, explore), przechodzi bez zmian. ESPN potwierdza termin: 28.12 o 18:45 UTC w Barcelos, bez informacji o przełożeniu. To mecz środka tabeli: Gil Vicente jest 5., Arouca 7. Arouca nie wygrała w 5 ostatnich meczach, w tym trzy remisy (1:1, 1:1, 0:0). Nie znalazłem aktualnych informacji o kontuzjach, zawieszeniach ani składach na ten mecz — wyszukiwania zwracały tylko poprzednie sezony — więc nie ma konkretnej podstawy do weta.
+
+Wynik researchu zapisałem w `state/research_2026-12-28.json`. Na końcu `journal/komentarz.md` dopisałem sekcję `## 2026-12-28`. Wygrana B0008 (+0.50 SZ) to wariancja: wszystkie 8 zakładów miało ujemne EV przed meczem. CLV znamy wciąż tylko dla trzech zakładów i jest średnio lekko ujemne; dla pozostałych pięciu brakuje go przez opóźnienie football-data. Walk-forward nadal nie znajduje żadnego zakładu powyżej progów EV (n=0), więc brak przewagi jest systematyczny. Parametrów nie stroiłem, bo nie widać nowego systematycznego problemu.
+
+Źródła:
+- [ESPN – Gil Vicente v Arouca](https://www.espn.com/soccer/match/_/gameId/401885355)
+- [ESPN – Arouca v Gil Vicente, 28.12.2025](https://global.espn.com/football/match/_/gameId/750381/gil-vicente-arouca)
+- [FotMob – Gil Vicente vs Arouca](https://www.fotmob.com/ar/matches/gil-vicente-vs-arouca/6gyvnwh)
+
