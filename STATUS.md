@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-28 08:20 (czas PL) · algorytm v16_
+_Aktualizacja: 2026-12-29 04:12 (czas PL) · algorytm v16_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **99.27 SZ** | 98.27 | 1.00 | -0.73 | -9.1% | 5W/3L/0V | 1.08 | -0.7% |
+| **99.75 SZ** | 99.75 | 0.00 | -0.25 | -2.8% | 6W/3L/0V | 1.08 | -2.5% |
 
 ## Dzisiejsza selekcja (2026-12-28)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 3 · ocenione selekcje: 21 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0009 | eksploracyjny | Gil Vicente – Arouca: **Poniżej 2.5 gola** @1.69 | 1.69 | 0.58 | -14.1% | 1.00 |  |
+| ✅ | B0009 | eksploracyjny | Gil Vicente – Arouca: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.58 | -14.1% | 1.00 | +0.48 |
 | ✅ | B0008 | eksploracyjny | Coventry City – Chelsea: **Powyżej 2.5 gola** @1.714 (1:3) | 1.714 | 0.60 | -10.6% | 1.00 | +0.50 |
 | ❌ | B0007 | eksploracyjny | Chesterfield – Northampton Town: **Poniżej 2.5 gola** @2.05 (3:0) | 2.05 | 0.51 | -8.2% | 1.00 | -1.00 |
 | ❌ | B0006 | eksploracyjny | Chelsea – Aston Villa: **Powyżej 3.5 gola** @2.25 (0:2) | 2.25 | 0.45 | -11.5% | 1.00 | -1.00 |

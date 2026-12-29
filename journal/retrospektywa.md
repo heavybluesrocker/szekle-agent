@@ -86,3 +86,14 @@
 **Stan po rozliczeniu:** saldo 99.27 SZ, zysk -0.73 SZ, ROI -9.1%, bilans 5W/3L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-29 04:12
+
+### B0009 — ✅ WYGRANA (explore, algorytm v16)
+- ✔ Gil Vicente – Arouca **1:1** · Poniżej 2.5 gola @1.69 · p_model 0.63 / p_rynek 0.56 / p_final 0.58 · CLV -8.7%
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.48 SZ, wynik **+0.48 SZ**. EV przed meczem -14.1%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu. CLV -8.7%: rynek poszedł przeciw nam — typ prawdopodobnie bez realnej przewagi.
+
+**Stan po rozliczeniu:** saldo 99.75 SZ, zysk -0.25 SZ, ROI -2.8%, bilans 6W/3L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).

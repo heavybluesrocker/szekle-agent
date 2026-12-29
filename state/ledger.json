@@ -1,5 +1,5 @@
 {
- "bankroll": 98.27,
+ "bankroll": 99.75,
  "start_bankroll": 100.0,
  "peak": 100.92,
  "created": "2026-12-14T11:17:00.069224+00:00",
@@ -269,7 +269,7 @@
      "slug": "eng.4",
      "result": 0,
      "score": "3:0",
-     "clv": null
+     "clv": -0.0535
     }
    ],
    "research_note": "X1 Chesterfield–Northampton (E3, Poniżej 2.5 @2.05, explore, EV -8.2%): mecz potwierdzony na sob. 26.12 15:00 (Proact Stadium), brak doniesień o przełożeniu lub inspekcji boiska (https://www.squawka.com/en/news/previews/chesterfield-vs-northampton-predictions-saturday-26-12-2026/). Kontekst: Chesterfield 3. w tabeli (34 pkt, bilans bramek +10), rzadko przegrywa u siebie; Northampton 20., słaby w ataku na wyjazdach. Zapowiedź Squawki typuje 1-0 i czyste konto gospodarzy, co raczej wspiera Under. ",
@@ -308,7 +308,7 @@
      "slug": "eng.1",
      "result": 1,
      "score": "1:3",
-     "clv": null
+     "clv": 0.013
     }
    ],
    "research_note": "X1 (explore) Coventry City – Chelsea, Powyżej 2.5 @1.714 (E0, 27.12 14:00 UTC): mecz potwierdzony w terminie (Coventry Building Society Arena, transmisja Sky). Chelsea bez zawieszonego Colwilla (5 żółtych kartek) — osłabienie obrony, co raczej wspiera Over; Neto o jedną kartkę od pauzy. Coventry bez Awoniyiego i Ecclesa (kontuzje kostki), według jednego źródła także bez Hajiego Wrighta — mniej opcji w ataku gospodarzy, ale bez przesądzenia o charakterze meczu. Prognozy przewidują wygraną Chelsea",
@@ -345,12 +345,15 @@
      "p_final": 0.5822,
      "label": "Poniżej 2.5 gola",
      "slug": "por.1",
-     "result": null
+     "result": 1,
+     "score": "1:1",
+     "clv": -0.0868
     }
    ],
    "research_note": "X1 (explore) Gil Vicente–Arouca, Poniżej 2.5 @1.69, P1: ESPN potwierdza termin 28.12.2026, 18:45 UTC, Estádio Cidade de Barcelos, status: nierozegrany; nie ma informacji o przełożeniu (https://www.espn.com/soccer/match/_/gameId/401885355). Tabela po 15 kolejkach: Gil Vicente 5. (24 pkt, bilans bramek +1), Arouca 7. (23 pkt, +4). To mecz środka tabeli o miejsca w czołowej szóstce, bez szczególnej motywacji ani derbowego charakteru. Forma: Gil Vicente W-L-L-W-W (1:0, 0:4, 0:1, 4:1, 3:1), Arouca be",
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 1.48,
+   "settled_at": "2026-12-29T03:12:14.836934+00:00"
   }
  ],
  "observations": [
@@ -37120,9 +37123,10 @@
    "p_market": 0.186,
    "p_final": 0.1868,
    "ev": -0.2072,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885354",
@@ -37140,9 +37144,10 @@
    "p_market": 0.2401,
    "p_final": 0.2396,
    "ev": -0.2003,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885354",
@@ -37160,9 +37165,10 @@
    "p_market": 0.574,
    "p_final": 0.5736,
    "ev": -0.1541,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885354",
@@ -37180,9 +37186,10 @@
    "p_market": 0.5224,
    "p_final": 0.5323,
    "ev": -0.1643,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885354",
@@ -37200,9 +37207,10 @@
    "p_market": 0.4776,
    "p_final": 0.4677,
    "ev": -0.2043,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885354",
@@ -37220,9 +37228,10 @@
    "p_market": 0.4217,
    "p_final": 0.4224,
    "ev": -0.2094,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885354",
@@ -37240,9 +37249,10 @@
    "p_market": 0.5783,
    "p_final": 0.5776,
    "ev": -0.1804,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885355",
@@ -37260,9 +37270,10 @@
    "p_market": 0.4569,
    "p_final": 0.4517,
    "ev": -0.174,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885355",
@@ -37280,9 +37291,10 @@
    "p_market": 0.2882,
    "p_final": 0.2901,
    "ev": -0.1818,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885355",
@@ -37300,9 +37312,10 @@
    "p_market": 0.2549,
    "p_final": 0.2582,
    "ev": -0.1827,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885355",
@@ -37320,9 +37333,10 @@
    "p_market": 0.4402,
    "p_final": 0.4178,
    "ev": -0.236,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885355",
@@ -37340,9 +37354,10 @@
    "p_market": 0.5598,
    "p_final": 0.5822,
    "ev": -0.1414,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885355",
@@ -37360,9 +37375,10 @@
    "p_market": 0.4565,
    "p_final": 0.4524,
    "ev": -0.2118,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885355",
@@ -37380,9 +37396,10 @@
    "p_market": 0.5435,
    "p_final": 0.5476,
    "ev": -0.1807,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885352",
@@ -37400,9 +37417,10 @@
    "p_market": 0.8974,
    "p_final": 0.8829,
    "ev": -0.1469,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885352",
@@ -37420,9 +37438,10 @@
    "p_market": 0.0693,
    "p_final": 0.0799,
    "ev": -0.275,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885352",
@@ -37440,9 +37459,10 @@
    "p_market": 0.0333,
    "p_final": 0.0372,
    "ev": -0.3575,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885352",
@@ -37460,9 +37480,10 @@
    "p_market": 0.5112,
    "p_final": 0.452,
    "ev": -0.2775,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   },
   {
    "event_id": "401885352",
@@ -37480,9 +37501,10 @@
    "p_market": 0.4888,
    "p_final": 0.548,
    "ev": -0.088,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885352",
@@ -37500,9 +37522,10 @@
    "p_market": 0.5055,
    "p_final": 0.4879,
    "ev": -0.22,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 0
   },
   {
    "event_id": "401885352",
@@ -37520,9 +37543,10 @@
    "p_market": 0.4945,
    "p_final": 0.5121,
    "ev": -0.1654,
-   "status": "open",
+   "status": "settled",
    "algo_version": 16,
-   "slug": "por.1"
+   "slug": "por.1",
+   "result": 1
   }
  ],
  "vetoed": [],
@@ -37661,6 +37685,11 @@
    "ts": "2026-12-28T07:20:28.169597+00:00",
    "bankroll": 98.27,
    "event": "postawiono 1"
+  },
+  {
+   "ts": "2026-12-29T03:12:14.836934+00:00",
+   "bankroll": 99.75,
+   "event": "rozliczono 1"
   }
  ],
  "algo_history": [
