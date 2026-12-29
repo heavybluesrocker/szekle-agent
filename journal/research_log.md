@@ -227,3 +227,18 @@ Wynik researchu zapisałem w `state/research_2026-12-28.json`. Na końcu `journa
 - [ESPN – Arouca v Gil Vicente, 28.12.2025](https://global.espn.com/football/match/_/gameId/750381/gil-vicente-arouca)
 - [FotMob – Gil Vicente vs Arouca](https://www.fotmob.com/ar/matches/gil-vicente-vs-arouca/6gyvnwh)
 
+
+## 2026-12-29 08:38 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie zawetowałem żadnego typu, a plik `state/research_2026-12-29.json` ma pustą listę `vetoes`. Jedyny typ to zakład eksploracyjny X1: Tottenham–Brighton, Poniżej 2.5 gola @2.05. Według Sports Mole mecz odbędzie się zgodnie z planem, dziś o 19:30 GMT. Kontuzje są znane od dawna i rynek je już wycenia. Po stronie Spurs wypadają m.in. Simons, Odobert, Savio, Mudryk i Dubravka, a Marmoush jest niepewny. W Brighton nie zagrają Dunk, Mitoma i Ferguson.
+
+Dane działają w obie strony. Za Underem przemawia to, że Spurs strzelili tylko 18 goli w 17 meczach, a Brighton straciło najmniej w lidze (11) i ma 4 czyste konta w ostatnich 5 meczach. Przeciw niemu: Brighton strzeliło najwięcej goli w lidze (36), dwa ostatnie mecze wygrało po 4:0, a Sports Mole typuje 1:3. Nie znalazłem konkretnej informacji, której model nie zna, więc nie było podstaw do weta.
+
+W `journal/komentarz.md` dopisałem sekcję `## 2026-12-29`. Główny wniosek: znanych jest już sześć wartości CLV i średnio wynoszą ok. -2,5%, a najsłabsze są przy Underach z E3 i P1. Bilans 6W/3L to więc wariancja, a nie przewaga. Learn v17 nadal pokazuje, że rynek jest lepiej skalibrowany od modelu (log-loss 0.9872 vs 0.9998). Parametrów nie zmieniałem, bo v17 sam ściągnął wagę ligi E3 z 1.58 do 0.62.
+
+Źródła:
+- [Sports Mole – zapowiedź Tottenham vs Brighton](https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html)
+- [Dave.sport – kontuzje przed meczem Tottenham vs Brighton](https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/)
+
