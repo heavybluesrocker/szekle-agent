@@ -97,3 +97,14 @@
 **Stan po rozliczeniu:** saldo 99.75 SZ, zysk -0.25 SZ, ROI -2.8%, bilans 6W/3L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-30 02:35
+
+### B0010 — ✅ WYGRANA (explore, algorytm v17)
+- ✔ Tottenham Hotspur – Brighton & Hove Albion **1:1** · Poniżej 2.5 gola @2.05 · p_model 0.59 / p_rynek 0.46 / p_final 0.51
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.79 SZ, wynik **+0.79 SZ**. EV przed meczem -8.1%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 100.54 SZ, zysk +0.54 SZ, ROI +5.4%, bilans 7W/3L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
