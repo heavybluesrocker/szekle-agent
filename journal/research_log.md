@@ -242,3 +242,22 @@ W `journal/komentarz.md` dopisałem sekcję `## 2026-12-29`. Główny wniosek: z
 - [Sports Mole – zapowiedź Tottenham vs Brighton](https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html)
 - [Dave.sport – kontuzje przed meczem Tottenham vs Brighton](https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/)
 
+
+## 2026-12-30 08:10 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie ma weta. Jedyny typ to X1 Ipswich–Chelsea (Premier League, 30.12 o 20:15 UTC, Powyżej 2.5 gola @1.769, explore) i zostaje bez zmian. Termin meczu jest potwierdzony.
+
+- **Argumenty przeciw Overowi:** Chelsea nie ma Emeghi, a jej najskuteczniejszy napastnik João Pedro (8 goli w 8 meczach) ma uraz kolana i jego występ stoi pod dużym znakiem zapytania. Do tego Ipswich nie strzelił gola w 4 z ostatnich 5 meczów.
+- **Dlaczego bez weta:** Pedro jest tylko niepewny, nie wykluczony, a wiadomość o urazie krąży od 28.12, więc rynek już ją uwzględnia. To prawdopodobnie wyjaśnia część różnicy między modelem (0.63) a rynkiem (0.54). Po stronie Overa przemawia to, że Chelsea traci dużo goli: jedno czyste konto w 8 meczach.
+- **Komentarz retrospektywny:** Bilans 7W/3L to wariancja, bo wszystkie zakłady miały ujemne EV przed meczem. Średnie CLV ze znanych sześciu zakładów wynosi ok. -2,5%, więc proces nie bije kursu zamknięcia. Learn v18 obniżył `blend.1x2` do 0.059, co jest zgodne z danymi. Weta wciąż nie było, więc ich wartości nie da się ocenić.
+- **Parametry:** niczego nie stroiłem. Nie widać systematycznego problemu, którego learn by sam nie korygował.
+
+Zapisałem `state/research_2026-12-30.json` i dopisałem sekcję `## 2026-12-30` na końcu `journal/komentarz.md`.
+
+Źródła:
+- [Sports Mole – zapowiedź Ipswich vs Chelsea](https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html)
+- [LiveScore – uraz kolana João Pedro](https://www.livescore.com/en/news/football/premier-league/joao-pedro-knee-doubt-clouds-coventry-hat-trick-as-chelsea-head-to-ipswich-short-of-strikers-chelsea-news/)
+- [Sports Mole – lista kontuzji Chelsea](https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html)
+

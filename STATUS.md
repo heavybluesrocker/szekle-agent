@@ -1,19 +1,20 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-30 02:35 (czas PL) · algorytm v17_
+_Aktualizacja: 2026-12-30 08:10 (czas PL) · algorytm v18_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.54 SZ** | 100.54 | 0.00 | +0.54 | +5.4% | 7W/3L/0V | 1.20 | -2.5% |
+| **100.54 SZ** | 99.54 | 1.00 | +0.54 | +5.4% | 7W/3L/0V | 1.32 | -2.5% |
 
-## Dzisiejsza selekcja (2026-12-29)
+## Dzisiejsza selekcja (2026-12-30)
 
-Mecze w oknie: 41 · ocenione selekcje: 287 · propozycje: 1
+Mecze w oknie: 14 · ocenione selekcje: 98 · propozycje: 1
 
 ## Zakłady (ostatnie 30)
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
+| ⏳ | B0011 | eksploracyjny | Ipswich Town – Chelsea: **Powyżej 2.5 gola** @1.769 | 1.769 | 0.58 | -10.5% | 1.00 |  |
 | ✅ | B0010 | eksploracyjny | Tottenham Hotspur – Brighton & Hove Albion: **Poniżej 2.5 gola** @2.05 (1:1) | 2.05 | 0.51 | -8.1% | 1.00 | +0.79 |
 | ✅ | B0009 | eksploracyjny | Gil Vicente – Arouca: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.58 | -14.1% | 1.00 | +0.48 |
 | ✅ | B0008 | eksploracyjny | Coventry City – Chelsea: **Powyżej 2.5 gola** @1.714 (1:3) | 1.714 | 0.60 | -10.6% | 1.00 | +0.50 |
@@ -27,10 +28,10 @@ Mecze w oknie: 41 · ocenione selekcje: 287 · propozycje: 1
 
 ## Ostatnie zmiany algorytmu
 
+- **v18** (2026-12-30, nauka z historii): `blend.1x2` 0.079→0.059; `blend.ou` 0.217→0.215; `blend.ah` 0.064→0.048; `league_weight.B1` 0.74→0.59; `league_weight.SC0` 0.76→0.61; `league_weight.E1` 0.58→0.46 …
 - **v17** (2026-12-29, nauka z historii): `blend.1x2` 0.076→0.079; `blend.ou` 0.223→0.217; `blend.ah` 0.061→0.064; `league_weight.B1` 0.76→0.74; `league_weight.E1` 0.57→0.58; `league_weight.E3` 1.58→0.62 …
 - **v16** (2026-12-28, nauka z historii): `blend.1x2` 0.072→0.076; `blend.ou` 0.224→0.223; `blend.ah` 0.058→0.061; `league_weight.E3` 1.42→1.58; `league_weight.N1` 1.46→1.61; `league_weight.P1` 1.39→1.52 …
 - **v15** (2026-12-27, nauka z historii): `blend.1x2` 0.049→0.072; `blend.ou` 0.216→0.224; `blend.ah` 0.04→0.058; `league_weight.E3` 2.0→1.42; `league_weight.N1` 2.0→1.46; `league_weight.P1` 1.94→1.39 …
 - **v14** (2026-12-26, nauka z historii): `blend.1x2` 0.048→0.049; `blend.ou` 0.206→0.216; `blend.ah` 0.039→0.04
-- **v13** (2026-12-25, nauka z historii): `blend.1x2` 0.046→0.048; `blend.ou` 0.187→0.206; `blend.ah` 0.037→0.039; `league_weight.E1` 0.56→0.57; `league_weight.E3` 1.37→2.0; `league_weight.P1` 2.0→1.94 …
 
 Szczegóły: [retrospektywa](journal/retrospektywa.md) · [komentarze agenta](journal/komentarz.md) · [changelog](journal/changelog.md) · pełny panel: `report.html` (pobierz i otwórz w przeglądarce)
