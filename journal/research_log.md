@@ -261,3 +261,16 @@ Zapisałem `state/research_2026-12-30.json` i dopisałem sekcję `## 2026-12-30`
 - [LiveScore – uraz kolana João Pedro](https://www.livescore.com/en/news/football/premier-league/joao-pedro-knee-doubt-clouds-coventry-hat-trick-as-chelsea-head-to-ipswich-short-of-strikers-chelsea-news/)
 - [Sports Mole – lista kontuzji Chelsea](https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html)
 
+
+## 2026-12-31 08:11 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś nie było żadnego typu do sprawdzenia, więc nie ma też wet. W oknie nie było meczów (Sylwester): `fixtures` 0, lista propozycji (`picks`) pusta, brak typów blisko progu (`near_misses`), dlatego nie robiłem researchu w sieci. Zapisałem `state/research_2026-12-31.json` z pustą listą wet i krótką notatką, skąd brak typów.
+
+- **Wynik:** B0011 (Ipswich–Chelsea 0:4, Powyżej 2.5) wygrał +0.54 SZ. Bilans to 8W/3L, saldo 101.08 SZ (ROI +9.8%). Wszystkie 11 zakładów miało jednak ujemne EV przed meczem, więc plus na koncie to wariancja, a nie przewaga.
+- **CLV:** sześć znanych wartości daje średnio ok. -2.5%, czyli proces nie bije kursu zamknięcia. Dla B0003, B0004, B0006, B0010 i B0011 CLV jeszcze nie ma, co wynika z opóźnienia football-data.
+- **Model:** po nauce z historii (v19) rynek nadal jest lepiej skalibrowany od modelu. Udział modelu w 1X2 (`blend.1x2`) spadł do 0.036. Model daje realny sygnał tylko w O/U oraz w ligach E0 i T1.
+
+Dopisałem na końcu `journal/komentarz.md` sekcję `## 2026-12-31`. Parametrów nie zmieniałem, bo nie widać systematycznego problemu, a learn sam koryguje wagi.
+

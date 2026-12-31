@@ -45873,6 +45873,11 @@
    "ts": "2026-12-31T01:18:04.597928+00:00",
    "bankroll": 101.08,
    "event": "rozliczono 1"
+  },
+  {
+   "ts": "2026-12-31T07:11:52.441768+00:00",
+   "bankroll": 101.08,
+   "event": "postawiono 0"
   }
  ],
  "algo_history": [
@@ -47086,6 +47091,115 @@
      "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.035"
     }
    ]
+  },
+  {
+   "version": 19,
+   "ts": "2026-12-31T07:11:01.922583+00:00",
+   "source": "nauka z historii",
+   "changes": [
+    {
+     "key": "blend.1x2",
+     "old": 0.059,
+     "new": 0.036,
+     "reason": "optymalna waga modelu vs rynek = 0.01 live1x2 w=0.05 (n=891) liveOU w=0.25 (n=594) (wygładzone 50/50)"
+    },
+    {
+     "key": "blend.ou",
+     "old": 0.215,
+     "new": 0.214,
+     "reason": "optymalna waga O/U = 0.21"
+    },
+    {
+     "key": "blend.ah",
+     "old": 0.048,
+     "new": 0.03,
+     "reason": "AH: 80% wagi 1x2 (brak historii AH)"
+    },
+    {
+     "key": "league_weight.B1",
+     "old": 0.59,
+     "new": 0.2,
+     "reason": "backtest ligi B1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.007"
+    },
+    {
+     "key": "league_weight.SC0",
+     "old": 0.61,
+     "new": 0.21,
+     "reason": "backtest ligi SC0: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.008"
+    },
+    {
+     "key": "league_weight.E1",
+     "old": 0.46,
+     "new": 0.16,
+     "reason": "backtest ligi E1: optymalna waga modelu 0.00 (n=145, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.006"
+    },
+    {
+     "key": "league_weight.E2",
+     "old": 0.48,
+     "new": 0.17,
+     "reason": "backtest ligi E2: optymalna waga modelu 0.00 (n=130, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.006"
+    },
+    {
+     "key": "league_weight.E3",
+     "old": 0.49,
+     "new": 0.17,
+     "reason": "backtest ligi E3: optymalna waga modelu 0.00 (n=124, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.006"
+    },
+    {
+     "key": "league_weight.P1",
+     "old": 1.58,
+     "new": 1.18,
+     "reason": "backtest ligi P1: optymalna waga modelu 0.20 (n=64, Δlog-loss +0.0005); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.042"
+    },
+    {
+     "key": "league_weight.SP1",
+     "old": 0.56,
+     "new": 0.19,
+     "reason": "backtest ligi SP1: optymalna waga modelu 0.00 (n=84, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.007"
+    },
+    {
+     "key": "league_weight.SP2",
+     "old": 0.53,
+     "new": 0.18,
+     "reason": "backtest ligi SP2: optymalna waga modelu 0.00 (n=100, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.006"
+    },
+    {
+     "key": "league_weight.I2",
+     "old": 0.5,
+     "new": 0.17,
+     "reason": "backtest ligi I2: optymalna waga modelu 0.00 (n=120, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.006"
+    },
+    {
+     "key": "league_weight.F1",
+     "old": 0.61,
+     "new": 0.21,
+     "reason": "backtest ligi F1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.008"
+    },
+    {
+     "key": "league_weight.F2",
+     "old": 1.06,
+     "new": 0.65,
+     "reason": "backtest ligi F2: optymalna waga modelu 0.10 (n=55, Δlog-loss +0.0001); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023"
+    },
+    {
+     "key": "league_weight.I1",
+     "old": 0.55,
+     "new": 0.19,
+     "reason": "backtest ligi I1: optymalna waga modelu 0.00 (n=92, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.007"
+    },
+    {
+     "key": "league_weight.G1",
+     "old": 0.62,
+     "new": 0.21,
+     "reason": "backtest ligi G1: optymalna waga modelu 0.00 (n=57, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.008"
+    },
+    {
+     "key": "league_weight.D1",
+     "old": 0.59,
+     "new": 0.2,
+     "reason": "backtest ligi D1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.007"
+    }
+   ]
   }
  ],
  "placed_dates": [
@@ -47105,7 +47219,8 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "learned_dates": [
   "2026-12-14",
@@ -47124,7 +47239,8 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "alias_sync": {}
 }
