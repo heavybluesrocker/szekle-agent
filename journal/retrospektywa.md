@@ -108,3 +108,14 @@
 **Stan po rozliczeniu:** saldo 100.54 SZ, zysk +0.54 SZ, ROI +5.4%, bilans 7W/3L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2026-12-31 02:18
+
+### B0011 — ✅ WYGRANA (explore, algorytm v18)
+- ✔ Ipswich Town – Chelsea **0:4** · Powyżej 2.5 gola @1.769 · p_model 0.63 / p_rynek 0.54 / p_final 0.58
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.54 SZ, wynik **+0.54 SZ**. EV przed meczem -10.5%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 101.08 SZ, zysk +1.08 SZ, ROI +9.8%, bilans 8W/3L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).

@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2026-12-30 08:10 (czas PL) · algorytm v18_
+_Aktualizacja: 2026-12-31 02:18 (czas PL) · algorytm v18_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **100.54 SZ** | 99.54 | 1.00 | +0.54 | +5.4% | 7W/3L/0V | 1.32 | -2.5% |
+| **101.08 SZ** | 101.08 | 0.00 | +1.08 | +9.8% | 8W/3L/0V | 1.32 | -2.5% |
 
 ## Dzisiejsza selekcja (2026-12-30)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 14 · ocenione selekcje: 98 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0011 | eksploracyjny | Ipswich Town – Chelsea: **Powyżej 2.5 gola** @1.769 | 1.769 | 0.58 | -10.5% | 1.00 |  |
+| ✅ | B0011 | eksploracyjny | Ipswich Town – Chelsea: **Powyżej 2.5 gola** @1.769 (0:4) | 1.769 | 0.58 | -10.5% | 1.00 | +0.54 |
 | ✅ | B0010 | eksploracyjny | Tottenham Hotspur – Brighton & Hove Albion: **Poniżej 2.5 gola** @2.05 (1:1) | 2.05 | 0.51 | -8.1% | 1.00 | +0.79 |
 | ✅ | B0009 | eksploracyjny | Gil Vicente – Arouca: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.58 | -14.1% | 1.00 | +0.48 |
 | ✅ | B0008 | eksploracyjny | Coventry City – Chelsea: **Powyżej 2.5 gola** @1.714 (1:3) | 1.714 | 0.60 | -10.6% | 1.00 | +0.50 |
