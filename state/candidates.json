@@ -1,12 +1,311 @@
 {
- "date": "2026-12-31",
- "created": "2026-12-31T07:11:08.951342+00:00",
- "algo_version": 19,
+ "date": "2027-01-01",
+ "created": "2027-01-01T07:32:48.917295+00:00",
+ "algo_version": 20,
  "bankroll": 101.08,
- "fixtures": 0,
- "evaluated": 0,
- "picks": [],
+ "fixtures": 32,
+ "evaluated": 224,
+ "picks": [
+  {
+   "id": "X1",
+   "type": "explore",
+   "legs": [
+    {
+     "event_id": "401880665",
+     "league": "E3",
+     "kickoff": "2027-01-01T15:00:00+00:00",
+     "home": "York City",
+     "away": "Salford City",
+     "fd_home": "York",
+     "fd_away": "Salford",
+     "market": "ou",
+     "sel": "U",
+     "line": 3.5,
+     "odds": 1.556,
+     "p_model": 0.7075,
+     "p_market": 0.6125,
+     "p_final": 0.6314,
+     "ev": -0.1419,
+     "edge_pre_tax": -0.0178,
+     "lambda": [
+      1.499,
+      1.231
+     ],
+     "label": "Poniżej 3.5 gola",
+     "reject": [
+      "EV -14.2% < 4%"
+     ]
+    }
+   ],
+   "odds": 1.556,
+   "p": 0.6314,
+   "ev": -0.1419,
+   "stake": 1.0,
+   "kelly_raw": 0.0
+  }
+ ],
  "unmapped": [],
- "near_misses": [],
+ "near_misses": [
+  {
+   "event_id": "401879661",
+   "league": "E1",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "fd_home": "Middlesbrough",
+   "fd_away": "Preston",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.323,
+   "p_model": 0.6451,
+   "p_market": 0.7425,
+   "p_final": 0.7421,
+   "ev": -0.1405,
+   "edge_pre_tax": -0.0185,
+   "lambda": [
+    2.061,
+    0.865
+   ],
+   "label": "1 — wygrana Middlesbrough",
+   "reject": [
+    "EV -14.1% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880665",
+   "league": "E3",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "York City",
+   "away": "Salford City",
+   "fd_home": "York",
+   "fd_away": "Salford",
+   "market": "ou",
+   "sel": "U",
+   "line": 3.5,
+   "odds": 1.556,
+   "p_model": 0.7075,
+   "p_market": 0.6125,
+   "p_final": 0.6314,
+   "ev": -0.1419,
+   "edge_pre_tax": -0.0178,
+   "lambda": [
+    1.499,
+    1.231
+   ],
+   "label": "Poniżej 3.5 gola",
+   "reject": [
+    "EV -14.2% < 4%"
+   ]
+  },
+  {
+   "event_id": "401879664",
+   "league": "E1",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "fd_home": "Bristol City",
+   "fd_away": "West Ham",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 1.69,
+   "p_model": 0.6226,
+   "p_market": 0.5771,
+   "p_final": 0.5772,
+   "ev": -0.1487,
+   "edge_pre_tax": -0.0246,
+   "lambda": [
+    0.926,
+    2.024
+   ],
+   "label": "2 — wygrana West Ham United",
+   "reject": [
+    "EV -14.9% < 4%"
+   ]
+  },
+  {
+   "event_id": "401879657",
+   "league": "E1",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "fd_home": "Swansea",
+   "fd_away": "Charlton",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.556,
+   "p_model": 0.5323,
+   "p_market": 0.6266,
+   "p_final": 0.6263,
+   "ev": -0.1488,
+   "edge_pre_tax": -0.0258,
+   "lambda": [
+    1.667,
+    0.962
+   ],
+   "label": "1 — wygrana Swansea City",
+   "reject": [
+    "EV -14.9% < 4%"
+   ]
+  },
+  {
+   "event_id": "401879182",
+   "league": "E0",
+   "kickoff": "2027-01-01T20:00:00+00:00",
+   "home": "Leeds United",
+   "away": "Everton",
+   "fd_home": "Leeds",
+   "fd_away": "Everton",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.833,
+   "p_model": 0.5765,
+   "p_market": 0.5297,
+   "p_final": 0.532,
+   "ev": -0.1495,
+   "edge_pre_tax": -0.0247,
+   "lambda": [
+    1.638,
+    0.761
+   ],
+   "label": "1 — wygrana Leeds United",
+   "reject": [
+    "EV -14.9% < 4%"
+   ]
+  },
+  {
+   "event_id": "401879659",
+   "league": "E1",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "fd_home": "Norwich",
+   "fd_away": "Lincoln",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.69,
+   "p_model": 0.5988,
+   "p_market": 0.5763,
+   "p_final": 0.5764,
+   "ev": -0.15,
+   "edge_pre_tax": -0.0261,
+   "lambda": [
+    1.89,
+    0.905
+   ],
+   "label": "1 — wygrana Norwich City",
+   "reject": [
+    "EV -15.0% < 4%"
+   ]
+  },
+  {
+   "event_id": "401879665",
+   "league": "E1",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "fd_home": "Birmingham",
+   "fd_away": "Portsmouth",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.769,
+   "p_model": 0.5161,
+   "p_market": 0.5507,
+   "p_final": 0.5506,
+   "ev": -0.1503,
+   "edge_pre_tax": -0.0259,
+   "lambda": [
+    1.669,
+    1.03
+   ],
+   "label": "1 — wygrana Birmingham City",
+   "reject": [
+    "EV -15.0% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880666",
+   "league": "E3",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "fd_home": "Walsall",
+   "fd_away": "Cheltenham",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 1.526,
+   "p_model": 0.6315,
+   "p_market": 0.6357,
+   "p_final": 0.6356,
+   "ev": -0.1521,
+   "edge_pre_tax": -0.0298,
+   "lambda": [
+    2.207,
+    1.046
+   ],
+   "label": "1 — wygrana Walsall",
+   "reject": [
+    "EV -15.2% < 4%"
+   ]
+  },
+  {
+   "event_id": "401880668",
+   "league": "E3",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Rochdale",
+   "away": "Chesterfield",
+   "fd_home": "Rochdale",
+   "fd_away": "Chesterfield",
+   "market": "1x2",
+   "sel": "A",
+   "line": null,
+   "odds": 1.606,
+   "p_model": 0.5468,
+   "p_market": 0.6052,
+   "p_final": 0.6039,
+   "ev": -0.153,
+   "edge_pre_tax": -0.0301,
+   "lambda": [
+    1.089,
+    1.857
+   ],
+   "label": "2 — wygrana Chesterfield",
+   "reject": [
+    "EV -15.3% < 4%"
+   ]
+  },
+  {
+   "event_id": "401879658",
+   "league": "E1",
+   "kickoff": "2027-01-01T15:00:00+00:00",
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "fd_home": "Southampton",
+   "fd_away": "Cardiff",
+   "market": "1x2",
+   "sel": "H",
+   "line": null,
+   "odds": 2.0,
+   "p_model": 0.5252,
+   "p_market": 0.4848,
+   "p_final": 0.4849,
+   "ev": -0.1551,
+   "edge_pre_tax": -0.0302,
+   "lambda": [
+    2.452,
+    1.779
+   ],
+   "label": "1 — wygrana Southampton",
+   "reject": [
+    "EV -15.5% < 4%"
+   ]
+  }
+ ],
  "placed": true
 }

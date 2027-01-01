@@ -274,3 +274,21 @@ Dziś nie było żadnego typu do sprawdzenia, więc nie ma też wet. W oknie nie
 
 Dopisałem na końcu `journal/komentarz.md` sekcję `## 2026-12-31`. Parametrów nie zmieniałem, bo nie widać systematycznego problemu, a learn sam koryguje wagi.
 
+
+## 2027-01-01 08:34 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś jest tylko jeden typ i nie zawetowałem go. To zakład eksploracyjny X1: York City–Salford City (League Two, 1.01, godz. 15:00), Poniżej 3.5 gola @1.556. Wynik researchu zapisałem w `state/research_2027-01-01.json`.
+
+- **Termin meczu:** potwierdzony w dwóch zapowiedziach ([TheStatsZone](https://www.thestatszone.com/york-city-vs-salford-preview-team-news-prediction-257884), [Sportsgambler](https://www.sportsgambler.com/betting-tips/football/york-city-vs-salford-prediction-lineups-odds-2027-01-01/)).
+- **Składy:** York nie zagra bez Williamsa i Fallowfielda, Salford bez Rose'a i Bondsa, a Scarr jest niepewny. Najlepsi strzelcy obu drużyn (Pearce i Langstaff) są dostępni, więc braki nie dotyczą kluczowych graczy.
+- **Dlaczego bez weta:** York ma Over 2.5 w 8 z ostatnich 10 meczów, ale to dane z wyników, które model już zna. Nie znalazłem konkretnej informacji spoza modelu, która podważałaby typ. Jedyne ryzyko dla Undera to trzeci mecz w 6 dni, co może oznaczać rotację i zmęczenie.
+
+W `journal/komentarz.md` dopisałem sekcję `## 2027-01-01`:
+- **CLV:** doszły dwie nowe wartości: B0010 -2.2% i B0011 -6.2%. Osiem znanych daje średnio ok. -2.9%, więc proces systematycznie nie bije kursu zamknięcia. Dodatni bilans 8W/3L to wariancja.
+- **Wartość researchu:** przy B0011 wczorajsza uwaga o niepewnym występie João Pedro zgadzała się z kierunkiem ruchu kursu. To pierwszy, słaby sygnał, że research wyłapuje informacje, które rynek później wycenia.
+- **Waga ligi E3:** `league_weight.E3` mocno się waha (2.0 → 1.42 → 0.62 → 0.17, dziś 0.93) przy prawie zerowej poprawie log-loss. Wygląda to na szum reguły aktualizacji, a dzisiejszy typ pochodzi właśnie z E3.
+
+Nie zmieniłem żadnego parametru. Ręczną zmianę wagi E3 nadpisałby następny przebieg `learn`.
+
