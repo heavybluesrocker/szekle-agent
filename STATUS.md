@@ -1,10 +1,10 @@
 # SZEKLE — stan agenta
 
-_Aktualizacja: 2027-01-01 16:59 (czas PL) · algorytm v20_
+_Aktualizacja: 2027-01-02 02:37 (czas PL) · algorytm v20_
 
 | Kapitał | Gotówka | W grze | Zysk | ROI | Bilans | Podatek zapłacony | CLV śr. |
 |---|---|---|---|---|---|---|---|
-| **101.08 SZ** | 100.08 | 1.00 | +1.08 | +9.8% | 8W/3L/0V | 1.44 | -2.9% |
+| **101.44 SZ** | 101.44 | 0.00 | +1.44 | +12.0% | 9W/3L/0V | 1.44 | -2.9% |
 
 ## Dzisiejsza selekcja (2027-01-01)
 
@@ -14,7 +14,7 @@ Mecze w oknie: 32 · ocenione selekcje: 224 · propozycje: 1
 
 | | ID | Typ | Zdarzenie | Kurs | p | EV | Stawka | Wynik SZ |
 |---|---|---|---|---|---|---|---|---|
-| ⏳ | B0012 | eksploracyjny | York City – Salford City: **Poniżej 3.5 gola** @1.556 | 1.556 | 0.63 | -14.2% | 1.00 |  |
+| ✅ | B0012 | eksploracyjny | York City – Salford City: **Poniżej 3.5 gola** @1.556 (1:2) | 1.556 | 0.63 | -14.2% | 1.00 | +0.36 |
 | ✅ | B0011 | eksploracyjny | Ipswich Town – Chelsea: **Powyżej 2.5 gola** @1.769 (0:4) | 1.769 | 0.58 | -10.5% | 1.00 | +0.54 |
 | ✅ | B0010 | eksploracyjny | Tottenham Hotspur – Brighton & Hove Albion: **Poniżej 2.5 gola** @2.05 (1:1) | 2.05 | 0.51 | -8.1% | 1.00 | +0.79 |
 | ✅ | B0009 | eksploracyjny | Gil Vicente – Arouca: **Poniżej 2.5 gola** @1.69 (1:1) | 1.69 | 0.58 | -14.1% | 1.00 | +0.48 |

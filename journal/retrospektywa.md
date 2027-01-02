@@ -119,3 +119,14 @@
 **Stan po rozliczeniu:** saldo 101.08 SZ, zysk +1.08 SZ, ROI +9.8%, bilans 8W/3L.
 
 - Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
+
+## Rozliczenie 2027-01-02 02:37
+
+### B0012 — ✅ WYGRANA (explore, algorytm v20)
+- ✔ York City – Salford City **1:2** · Poniżej 3.5 gola @1.556 · p_model 0.71 / p_rynek 0.61 / p_final 0.63
+- Stawka 1.0 SZ (podatek 0.12), wypłata 1.36 SZ, wynik **+0.36 SZ**. EV przed meczem -14.2%.
+- Diagnoza: Wygrana zgodna z oczekiwaniem modelu.
+
+**Stan po rozliczeniu:** saldo 101.44 SZ, zysk +1.44 SZ, ROI +12.0%, bilans 9W/3L.
+
+- Brak podstaw statystycznych do zmiany algorytmu (za mała próba lub wyniki w normie).
