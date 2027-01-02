@@ -246,3 +246,22 @@
 - `league_weight.E3`: 0.17 → **0.93** — backtest ligi E3: optymalna waga modelu 0.10 (n=124, Δlog-loss +0.0001); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023
 - `league_weight.P1`: 1.18 → **0.2** — backtest ligi P1: optymalna waga modelu 0.00 (n=68, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.005
 - `league_weight.F2`: 0.65 → **0.43** — backtest ligi F2: optymalna waga modelu 0.05 (n=54, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.011
+
+## v21 — 2027-01-02 07:59 (nauka z historii)
+- `blend.1x2`: 0.025 → **0.035** — optymalna waga modelu vs rynek = 0.04 live1x2 w=0.15 (n=981) liveOU w=0.2 (n=654) (wygładzone 50/50)
+- `blend.ou`: 0.214 → **0.207** — optymalna waga O/U = 0.20
+- `blend.ah`: 0.02 → **0.028** — AH: 80% wagi 1x2 (brak historii AH)
+- `league_weight.B1`: 0.2 → **0.65** — backtest ligi B1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023
+- `league_weight.SC0`: 0.21 → **0.67** — backtest ligi SC0: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023
+- `league_weight.E1`: 0.15 → **0.5** — backtest ligi E1: optymalna waga modelu 0.00 (n=156, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.018
+- `league_weight.E2`: 0.17 → **0.53** — backtest ligi E2: optymalna waga modelu 0.00 (n=131, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.019
+- `league_weight.E3`: 0.93 → **1.31** — backtest ligi E3: optymalna waga modelu 0.10 (n=124, Δlog-loss +0.0001); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.046
+- `league_weight.P1`: 0.2 → **0.66** — backtest ligi P1: optymalna waga modelu 0.00 (n=68, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023
+- `league_weight.SP1`: 0.19 → **0.62** — backtest ligi SP1: optymalna waga modelu 0.00 (n=83, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.022
+- `league_weight.SP2`: 0.18 → **0.59** — backtest ligi SP2: optymalna waga modelu 0.00 (n=99, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.021
+- `league_weight.I2`: 0.17 → **0.55** — backtest ligi I2: optymalna waga modelu 0.00 (n=120, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.019
+- `league_weight.F1`: 0.21 → **0.67** — backtest ligi F1: optymalna waga modelu 0.00 (n=63, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023
+- `league_weight.F2`: 0.43 → **0.91** — backtest ligi F2: optymalna waga modelu 0.05 (n=54, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.032
+- `league_weight.I1`: 0.19 → **0.61** — backtest ligi I1: optymalna waga modelu 0.00 (n=90, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.021
+- `league_weight.G1`: 0.21 → **0.69** — backtest ligi G1: optymalna waga modelu 0.00 (n=57, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.024
+- `league_weight.D1`: 0.2 → **0.65** — backtest ligi D1: optymalna waga modelu 0.00 (n=72, Δlog-loss +0.0000); mnożnik wagi ogólnej, efektywnie 1X2 ≈ 0.023

@@ -292,3 +292,23 @@ W `journal/komentarz.md` dopisałem sekcję `## 2027-01-01`:
 
 Nie zmieniłem żadnego parametru. Ręczną zmianę wagi E3 nadpisałby następny przebieg `learn`.
 
+
+## 2027-01-02 08:00 — research Claude (kod wyjścia 0)
+
+_Uwierzytelnianie: sekret CLAUDE_CODE_OAUTH_TOKEN, długość 108; claude 2.1.358 (Claude Code)_
+
+Dziś jest tylko jeden typ i nie wetowałem go: X1 Brentford–Crystal Palace (Powyżej 2.5 @1.645, explore). Plik researchu zapisałem jako `state/research_2027-01-02.json`, a komentarz z 2027-01-02 dopisałem na końcu `journal/komentarz.md`.
+
+- **Termin:** mecz potwierdzony na 2.01.2027, 15:00 GMT, na Gtech Community Stadium.
+- **Kadry:** w Brentford brakuje tylko Hickeya. Palace nie ma Mateta, Sarra, Chilwella i Riada, a Kamada pauzuje za kartki.
+- **Dlaczego bez weta:** braki w ataku Palace są jedynym argumentem przeciw Overowi. Rynek je jednak zna, bo kurs 1.64 w źródłach zgadza się z naszym. Reszta raczej wspiera typ: Palace jest 19. i traci 41 goli w 18 meczach, a w 3 z 4 ostatnich meczów H2H padło powyżej 2.5 gola.
+- **Komentarz:** bilans 9W/3L przy ujemnym EV wszystkich zakładów to wariancja. Średnie CLV z ośmiu znanych zakładów wynosi ok. -2.9%, więc proces nie bije kursu zamknięcia.
+- **Wagi lig:** mnożniki lig z optymalną wagą modelu 0 wahają się między kolejnymi wersjami (ok. 0.6 → 0.2 → 0.6), choć backtest się nie zmienia. Efektywne wagi to tylko 0.02–0.05, więc wpływ na typy jest mały. Nie stroiłem parametrów, bo learn nadpisałby ręczną zmianę.
+
+Źródła:
+- [Toffeeweb](https://www.toffeeweb.com/brentford-v-crystal-palace-betting-tips-premier-league-02-01-2027/)
+- [The Hard Tackle](https://thehardtackle.com/round-up/2027/01/02/brentford-vs-crystal-palace-preview-prediction-probable-lineups-tactics-team-news-key-stats/)
+- [Squawka](https://www.squawka.com/en/news/previews/brentford-vs-crystal-palace-predictions-today-02-01-2027/)
+- [WhoScored](https://www.whoscored.com/matches/1983696/preview/england-premier-league-2026-2027-brentford-crystal-palace)
+- [Ladbrokes](https://www.ladbrokes.com/en/news/brentford-crystal-palace-premier-league-predictions-2027-01-02/)
+
